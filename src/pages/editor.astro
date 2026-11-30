@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import TopNav from "../components/TopNav.astro";
 import "../styles/editor.css";
 
 const presets = ["#ff4d6d", "#3b9cff", "#f5a524", "#2fbf71", "#19c3b1", "#a855f7", "#ff7a3d"];
@@ -7,18 +8,7 @@ const presets = ["#ff4d6d", "#3b9cff", "#f5a524", "#2fbf71", "#19c3b1", "#a855f7
 
 <Base title="редактор іконок · entiny icons" bodyClass="gallery-page editor-page" description="Редактор SVG-іконок entinyGram із налаштуванням розміру, кольору й фону." preloadFont>
   <a class="skip" href="#main">до вмісту</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="wordmark" href="/">
-        <span class="pack-mark" aria-hidden="true"></span>
-        <span>entiny<span class="wordmark-suffix"> icons</span></span>
-      </a>
-      <nav class="top-nav" aria-label="розділи">
-        <a class="top-link" href="/">бібліотека</a>
-        <a class="top-link" href="/editor" aria-current="page">редактор</a>
-      </nav>
-    </div>
-  </header>
+  <TopNav current="editor" />
 
   <main class="wrap" id="main">
     <div class="intro" data-enter>
@@ -44,10 +34,6 @@ const presets = ["#ff4d6d", "#3b9cff", "#f5a524", "#2fbf71", "#19c3b1", "#a855f7
             <label>
               <input type="radio" name="style" value="outline" checked />
               <span class="edit-style"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>контур</span>
-            </label>
-            <label>
-              <input type="radio" name="style" value="filled" />
-              <span class="edit-style"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" fill="currentColor"/></svg>заливка</span>
             </label>
           </fieldset>
         </div>

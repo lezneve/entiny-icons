@@ -1,0 +1,68 @@
+---
+import Base from "../layouts/Base.astro";
+import TopNav from "../components/TopNav.astro";
+import "../styles/review.css";
+---
+
+<Base title="перегляд іконок · entiny icons" bodyClass="gallery-page review-page" description="Швидка оцінка іконок entiny icons.">
+  <a class="skip" href="#main">до вмісту</a>
+  <TopNav current="review" />
+
+  <main class="wrap review-main" id="main">
+    <div class="review-heading">
+      <div>
+        <p class="review-kicker">entiny icons · outline</p>
+        <h1>розбір іконок</h1>
+        <p class="lede">Гортай набір, відмічай вдалі й ті, які треба перемалювати.</p>
+      </div>
+      <div class="review-tools">
+        <button class="review-tool" id="import-json" type="button">імпорт JSON</button>
+        <button class="review-tool review-tool--accent" id="export-json" type="button">завантажити JSON</button>
+        <input id="json-file" type="file" accept="application/json,.json" hidden>
+      </div>
+    </div>
+
+    <section class="review-session" aria-labelledby="current-title">
+      <div class="session-top">
+        <div>
+          <p class="technical" id="progress">завантажую колекцію…</p>
+          <h2 id="current-title">підготовка</h2>
+        </div>
+        <button class="review-tool" id="skip" type="button">пропустити <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="review-stage" id="review-stage" data-surface="light">
+        <span class="review-grid" aria-hidden="true"></span>
+        <span id="current-icon" aria-hidden="true"></span>
+        <p id="empty-state" hidden>усі іконки вже оцінені</p>
+      </div>
+      <form class="rating-form" id="rating-form">
+        <label class="screen-reader-only" for="rating-note">коментар до іконки</label>
+        <input id="rating-note" type="text" maxlength="240" autocomplete="off" placeholder="напиши, що не так, якщо іконку треба перемалювати">
+        <button class="decision" id="submit-rating" type="submit">норм · Enter</button>
+      </form>
+      <p class="keyboard-hint">Можеш писати будь-де: Enter без коментаря — норм, із коментарем — говно.</p>
+    </section>
+
+    <section class="ratings-section" aria-labelledby="ratings-title">
+      <div class="ratings-heading">
+        <div>
+          <p class="review-kicker">твій відбір</p>
+          <h2 id="ratings-title">оцінені іконки <span class="rating-count" id="rating-count">0</span></h2>
+        </div>
+        <div class="rating-filters" role="group" aria-label="фільтр оцінок">
+          <button type="button" data-filter="all" aria-pressed="true">усі</button>
+          <button type="button" data-filter="good" aria-pressed="false">норм</button>
+          <button type="button" data-filter="junk" aria-pressed="false">говно</button>
+        </div>
+      </div>
+      <div class="rating-list" id="rating-list"></div>
+      <button class="review-tool rating-more" id="show-more" type="button" hidden>показати ще</button>
+      <p class="rating-empty" id="rating-empty">Тут з’являться оцінені іконки.</p>
+    </section>
+    <p class="review-feedback" id="feedback" role="status" aria-live="polite"></p>
+  </main>
+</Base>
+
+<script>
+  import "../scripts/review.js";
+</script>

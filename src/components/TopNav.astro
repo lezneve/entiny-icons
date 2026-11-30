@@ -1,0 +1,32 @@
+---
+interface Props {
+  current: "library" | "editor" | "review";
+  withLanguage?: boolean;
+}
+
+const { current, withLanguage = false } = Astro.props;
+---
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="wordmark" href="/">
+      <svg class="pack-mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 11a7 7 0 0 1 14 0v7a1.78 1.78 0 0 1-3.1 1.4a1.65 1.65 0 0 0-2.6 0a1.65 1.65 0 0 1-2.6 0a1.65 1.65 0 0 0-2.6 0A1.78 1.78 0 0 1 5 18z"/>
+        <path d="M10 10h0.01M14 10h0.01"/>
+        <path d="M10 14a3.5 3.5 0 0 0 4 0"/>
+      </svg>
+      <span>entiny<span class="wordmark-suffix"> icons</span></span>
+    </a>
+    <nav class="top-nav" aria-label="розділи" data-en-aria-label={withLanguage ? "navigation" : undefined}>
+      <a class="top-link" href="/" aria-current={current === "library" ? "page" : undefined} data-en={withLanguage ? "library" : undefined}>бібліотека</a>
+      <a class="top-link" href="/editor" aria-current={current === "editor" ? "page" : undefined} data-en={withLanguage ? "editor" : undefined}>редактор</a>
+      <a class="top-link" href="/review" aria-current={current === "review" ? "page" : undefined} data-en={withLanguage ? "review" : undefined}>перегляд</a>
+      {withLanguage && (
+        <select class="language" id="language" aria-label="мова галереї" data-en-aria-label="gallery language">
+          <option value="uk" lang="uk">uk</option>
+          <option value="en" lang="en">en</option>
+        </select>
+      )}
+    </nav>
+  </div>
+</header>

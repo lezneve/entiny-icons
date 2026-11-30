@@ -328,9 +328,9 @@ Assign exactly one semantic category to each icon:
 
 `logos`, `chat`, `media`, `people`, `privacy`, `ai`, `network`, `files`, `settings`, `text`, `arrows`, `numbers`, `money`, `interface`.
 
-Add new categories only when necessary. Update both `src/lib/catalog.js` and the corresponding category key in `catalog.json`.
+Add new categories only when necessary. Update both `src/lib/catalog.js` and add the corresponding `catalog/<category>.json` file.
 
-Maintain each icon's name, keywords, category, and available styles in `catalog.json`.
+Maintain each icon's name and `uk`/`en` search keywords in `catalog/<category>.json`.
 
 Approved outline icons belong in `icons/outline/`.
 

@@ -2,7 +2,7 @@
 .editor-layout { display: grid; grid-template-columns: minmax(235px, 1fr) minmax(0, 1.45fr); gap: clamp(14px, 2.5vw, 28px); align-items: start; }
 .picker { display: grid; gap: 11px; min-width: 0; }
 .picker-head, .edit-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px 14px; }
-.picker-head h2 { font-size: 1.03rem; font-weight: 600; }
+.picker-head h2 { font-size: 1.03rem; font-weight: 500; }
 .picker-head p { color: var(--muted); }
 .picker .catalog {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 196px), 1fr));
@@ -22,16 +22,11 @@
   scroll-margin-top: 0;
   text-align: start;
 }
-.picker .swatch { width: 22px; height: 22px; }
+.picker .glyph { width: 22px; height: 22px; display: block; flex: none; }
 .picker .catalog-name { font-size: .84rem; color: inherit; }
+.picker .picker-check { width: 13px; height: 13px; opacity: 0; color: currentColor; flex: none; }
 .picker .catalog-item[aria-pressed="true"] { box-shadow: none; }
-.picker .catalog-item[aria-pressed="true"]::after {
-  content: "";
-  width: 13px;
-  height: 13px;
-  background: currentColor;
-  mask: url("../../icons/outline/check.svg") center / contain no-repeat;
-}
+.picker .catalog-item[aria-pressed="true"] .picker-check { opacity: 1; }
 .picker-empty { padding: 14px; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: var(--r-m); }
 .panel { display: grid; gap: 14px; padding: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-l); min-width: 0; }
 .edit-head h2 { font-size: 1.45rem; line-height: 1.15; letter-spacing: -.03em; overflow-wrap: anywhere; }
@@ -77,9 +72,9 @@
 .pack-preview { margin-top: 44px; margin-bottom: 60px; }
 .pack-preview h2 { margin-bottom: 16px; font-size: 1.2rem; letter-spacing: -.02em; }
 .pack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; }
-.pack-cell { display: grid; place-items: center; padding: 8px; background: #211b17; border: 1px solid var(--line); border-radius: var(--r-m); }
+.pack-cell { display: grid; place-items: center; padding: 8px; background: #191c23; border: 1px solid var(--line); border-radius: var(--r-m); }
 .pack-cell svg { display: block; width: 64px; height: 64px; }
-.editor-layout:has([name="surface"][value="light"]:checked) ~ .pack-preview .pack-cell { background: #efe7dc; }
+.editor-layout:has([name="surface"][value="light"]:checked) ~ .pack-preview .pack-cell { background: #eef0f6; }
 
 @media (max-width: 680px) {
   .editor-layout { grid-template-columns: minmax(0, 1fr); }

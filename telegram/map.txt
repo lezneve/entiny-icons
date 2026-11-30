@@ -87,7 +87,7 @@ filled_poll_add_24 poll
 filled_poll_correct_24 circle-check
 filled_poll_deadline_24 timer
 filled_poll_multiple_24 list-checks
-filled_poll_revote_24 refresh-cw
+filled_poll_revote_24 refresh
 filled_poll_shuffle_24 shuffle
 filled_poll_view_24 poll
 filled_premium_away clock
@@ -180,8 +180,8 @@ ic_action_next skip-next
 ic_action_pause pause
 ic_action_play play
 ic_action_previous skip-previous
-ic_again refresh-cw
-ic_againinline refresh-cw
+ic_again refresh
+ic_againinline refresh
 ic_arrow_drop_down chevron-down
 ic_call phone
 ic_call_end_white_24dp call-end
@@ -225,18 +225,18 @@ input_clear close
 input_done check
 input_forward forward
 input_gift_s gift
-input_keyboard keyboard
+input_keyboard keyboard -1.5 -1.5 27 27
 input_message message
-input_mic mic
-input_mic_pressed mic
-input_notify_off mute
-input_notify_on volume
+input_mic mic -1.25 -1.25 26.75 26.75
+input_mic_pressed mic -1.25 -1.25 26.75 26.75
+input_notify_off bell-off -1 -0.75 26.25 26.25
+input_notify_on @notify-bell -1 -0.25 26 26
 input_reply reply
 input_schedule alarm-clock
-input_smile smile
+input_smile smile -1 -1 26.25 26.25
 input_suggest_paid_24 currency-dollar
-input_video video
-input_video_pressed video
+input_video video -0.75 -0.5 25.25 25.25
+input_video_pressed video -0.75 -0.5 25.25 25.25
 input_video_story story-add
 input_video_story_remove trash
 leave logout
@@ -425,7 +425,7 @@ msg2_smile_status smile
 msg2_sticker sticker
 msg2_trending trending-up
 msg2_videocall video
-msg_actions options-menu
+msg_actions dots-vertical
 msg_add add
 msg_addbio info
 msg_addbot bot
@@ -562,7 +562,7 @@ msg_help help
 msg_home home
 msg_hybrid map
 msg_info info
-msg_input_attach2 attach
+msg_input_attach2 attach 1.75 1.75 20.5 20.5
 msg_input_gift gift
 msg_input_like thumbs-up
 msg_inputarrow chevron-down
@@ -673,7 +673,7 @@ msg_pollstop stop
 msg_premium_avatar user
 msg_premium_emoji smile
 msg_premium_icons appearance
-msg_premium_limits sliders-3
+msg_premium_limits sliders
 msg_premium_lock2 lock
 msg_premium_reactions heart
 msg_premium_speed speed
@@ -737,7 +737,7 @@ msg_spoiler spoiler
 msg_spoiler_off spoiler-off
 msg_stats stats
 msg_stealth_locked lock
-msg_sticker sticker
+msg_sticker sticker 0.25 0.25 23.5 23.5
 msg_stories_add story-add
 msg_stories_archive archive
 msg_stories_caption text-tool
@@ -759,7 +759,7 @@ msg_tone_off mute
 msg_tone_on volume
 msg_topic_close lock
 msg_topic_create topic
-msg_topic_restart refresh-cw
+msg_topic_restart refresh
 msg_topics topic
 msg_translate translator
 msg_unarchive archive-restore

@@ -1,0 +1,20 @@
+{
+  "digit-0": {"uk":["цифра 0","число","номер"],"en":["digit 0","number 0","numeral","0"]},
+  "digit-1": {"uk":["цифра 1","число","номер"],"en":["digit 1","number 1","numeral","1"]},
+  "digit-2": {"uk":["цифра 2","число","номер"],"en":["digit 2","number 2","numeral","2"]},
+  "digit-3": {"uk":["цифра 3","число","номер"],"en":["digit 3","number 3","numeral","3"]},
+  "digit-4": {"uk":["цифра 4","число","номер"],"en":["digit 4","number 4","numeral","4"]},
+  "digit-5": {"uk":["цифра 5","число","номер"],"en":["digit 5","number 5","numeral","5"]},
+  "digit-6": {"uk":["цифра 6","число","номер"],"en":["digit 6","number 6","numeral","6"]},
+  "digit-7": {"uk":["цифра 7","число","номер"],"en":["digit 7","number 7","numeral","7"]},
+  "digit-8": {"uk":["цифра 8","число","номер"],"en":["digit 8","number 8","numeral","8"]},
+  "digit-9": {"uk":["цифра 9","число","номер"],"en":["digit 9","number 9","numeral","9"]},
+  "percent": {"uk":["відсоток","знижка"],"en":["percent","percentage","discount"]},
+  "minus": {"uk":["мінус","відняти","мінус"],"en":["minus","subtract","remove","dash"]},
+  "equal": {"uk":["дорівнює","рівно"],"en":["equal","equals","same"]},
+  "calculator": {"uk":["калькулятор"],"en":["calculator","math"]},
+  "plus-minus": {"uk":["плюс мінус","математика"],"en":["plus minus","math"]},
+  "not-equal": {"uk":["не дорівнює","математика"],"en":["not equal","math"]},
+  "approx": {"uk":["приблизно","математика"],"en":["approximately","math"]},
+  "tally-marks": {"uk":["лічильник","рисочки"],"en":["tally marks","counting"]}
+}
