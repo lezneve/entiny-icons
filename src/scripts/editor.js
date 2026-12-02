@@ -1,6 +1,6 @@
 import { entries } from "../lib/catalog.js";
 import { compose, defaults } from "../lib/compose.js";
-import { getPackedEntry, loadPack } from "../lib/pack.js";
+import { getPackedEntry, hasStyle, loadPack } from "../lib/pack.js";
 import { svgFromMarkup, unpackIcon } from "../lib/svg/index.js";
 import { createExporter } from "./editor/export.js";
 import { createPicker } from "./editor/picker.js";
@@ -25,10 +25,10 @@ const options = () => ({
 });
 
 const rawFallback = new Map();
-async function getSource(name) {
-  const entry = getPackedEntry(name);
+async function getSource(name, style = state.style) {
+  const entry = getPackedEntry(name, style);
   if (entry) return entry;
-  const url = `/outline/${name}.svg`;
+  const url = `/${style}/${name}.svg`;
   if (!rawFallback.has(url)) {
     rawFallback.set(
       url,
@@ -71,15 +71,20 @@ async function renderStage() {
   const icon = entries.find((item) => item.name === state.name) ?? entries[0];
   if (!icon) return;
   state.name = icon.name;
+  const hasFilled = hasStyle(icon.name, "filled");
+  if (state.style === "filled" && !hasFilled) state.style = "outline";
+  $("#styles").hidden = !hasFilled;
+  const styleRadio = $("#styles").querySelector(`[value="${state.style}"]`);
+  if (styleRadio) styleRadio.checked = true;
 
   $("#edit-title").textContent = icon.name;
-  $("#file-name").textContent = `outline/${icon.name}.svg`;
+  $("#file-name").textContent = `${state.style}/${icon.name}.svg`;
   $("#api-url").textContent = apiUrl();
   $("#stage").dataset.surface = state.surface;
   syncUrl();
 
   try {
-    const entry = await getSource(icon.name);
+    const entry = await getSource(icon.name, state.style);
     if (id !== request) return;
     const { usesStroke } = unpackIcon(entry);
     $("#weight").disabled = !usesStroke;
@@ -96,7 +101,8 @@ async function renderPack() {
   const cells = await Promise.all(
     packPreview.map(async (icon) => {
       try {
-        return [icon.name, compose(await getSource(icon.name), { ...options(), size: 64 })];
+        const s = state.style === "filled" && hasStyle(icon.name, "filled") ? "filled" : "outline";
+        return [icon.name, compose(await getSource(icon.name, s), { ...options(), size: 64 })];
       } catch {
         return null;
       }
@@ -153,6 +159,7 @@ for (const [id, [key, convert, label]] of Object.entries(ranges)) {
 }
 
 $("#bg").addEventListener("change", (e) => { state.bg = e.target.value; render(); });
+$("#styles").addEventListener("change", (e) => { state.style = e.target.value === "filled" ? "filled" : "outline"; render(); });
 $("#surface").addEventListener("change", (e) => { state.surface = e.target.value; render(); });
 $("#color").addEventListener("input", (e) => setColor(e.target.value));
 $("#hex").addEventListener("input", (e) => {
@@ -172,6 +179,7 @@ $("#api-url").addEventListener("click", () => copyText(apiUrl(), "посилан
 
 const params = new URLSearchParams(location.search);
 if (entries.some((icon) => icon.name === params.get("icon"))) state.name = params.get("icon");
+if (params.get("style") === "filled") state.style = "filled";
 if (/^[0-9a-f]{6}$/i.test(params.get("color") ?? "")) {
   state.color = `#${params.get("color").toLowerCase()}`;
   $("#color").value = state.color;

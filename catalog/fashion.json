@@ -1,0 +1,337 @@
+{
+  "apron": {
+    "uk": [
+      "фартух",
+      "одяг"
+    ],
+    "en": [
+      "apron",
+      "clothing"
+    ]
+  },
+  "hairbrush": {
+    "uk": [
+      "щітка для волосся",
+      "догляд за волоссям"
+    ],
+    "en": [
+      "hairbrush",
+      "hair care"
+    ]
+  },
+  "hair-clip": {
+    "uk": [
+      "заколка",
+      "шпилька для волосся"
+    ],
+    "en": [
+      "hair clip",
+      "barrette"
+    ]
+  },
+  "makeup-brush": {
+    "uk": [
+      "пензлик для макіяжу",
+      "косметика"
+    ],
+    "en": [
+      "makeup brush",
+      "cosmetics"
+    ]
+  },
+  "perfume": {
+    "uk": [
+      "парфуми",
+      "флакон парфумів"
+    ],
+    "en": [
+      "perfume",
+      "fragrance"
+    ]
+  },
+  "overalls": {
+    "uk": [
+      "комбінезон",
+      "одяг"
+    ],
+    "en": [
+      "overalls",
+      "coveralls"
+    ]
+  },
+  "raincoat": {
+    "uk": [
+      "дощовик",
+      "плащ"
+    ],
+    "en": [
+      "raincoat",
+      "outerwear"
+    ]
+  },
+  "shorts": {
+    "uk": [
+      "шорти",
+      "одяг"
+    ],
+    "en": [
+      "shorts",
+      "clothing"
+    ]
+  },
+  "skirt": {
+    "uk": [
+      "спідниця",
+      "одяг"
+    ],
+    "en": [
+      "skirt",
+      "clothing"
+    ]
+  },
+  "cufflinks": {
+    "uk": [
+      "запонки",
+      "аксесуар"
+    ],
+    "en": [
+      "cufflinks",
+      "formal accessory"
+    ]
+  },
+  "baseball-cap": {
+    "uk": [
+      "бейсболка",
+      "кепка",
+      "головний убір"
+    ],
+    "en": [
+      "baseball cap",
+      "cap",
+      "headwear"
+    ]
+  },
+  "belt": {
+    "uk": [
+      "ремінь",
+      "пряжка"
+    ],
+    "en": [
+      "belt",
+      "buckle"
+    ]
+  },
+  "bracelet": {
+    "uk": [
+      "браслет",
+      "прикраса"
+    ],
+    "en": [
+      "bracelet",
+      "jewelry",
+      "wristband"
+    ]
+  },
+  "bow-tie": {
+    "uk": [
+      "метелик",
+      "краватка-метелик"
+    ],
+    "en": [
+      "bow tie",
+      "formal"
+    ]
+  },
+  "dress": {
+    "uk": [
+      "сукня",
+      "одяг"
+    ],
+    "en": [
+      "dress",
+      "clothing"
+    ]
+  },
+  "earring": {
+    "uk": [
+      "сережка",
+      "прикраса"
+    ],
+    "en": [
+      "earring",
+      "jewelry"
+    ]
+  },
+  "gloves": {
+    "uk": [
+      "рукавички",
+      "одяг"
+    ],
+    "en": [
+      "gloves",
+      "clothing"
+    ]
+  },
+  "glasses": {
+    "uk": [
+      "окуляри"
+    ],
+    "en": [
+      "glasses",
+      "sunglasses"
+    ]
+  },
+  "handbag": {
+    "uk": [
+      "жіноча сумка",
+      "аксесуар"
+    ],
+    "en": [
+      "handbag",
+      "purse",
+      "accessory"
+    ]
+  },
+  "jacket": {
+    "uk": [
+      "куртка",
+      "одяг"
+    ],
+    "en": [
+      "jacket",
+      "clothing",
+      "outerwear"
+    ]
+  },
+  "lipstick": {
+    "uk": [
+      "помада",
+      "косметика"
+    ],
+    "en": [
+      "lipstick",
+      "makeup"
+    ]
+  },
+  "nail-polish": {
+    "uk": [
+      "лак для нігтів",
+      "манікюр"
+    ],
+    "en": [
+      "nail polish",
+      "manicure"
+    ]
+  },
+  "necklace": {
+    "uk": [
+      "намисто",
+      "прикраса"
+    ],
+    "en": [
+      "necklace",
+      "jewelry"
+    ]
+  },
+  "pants": {
+    "uk": [
+      "штани",
+      "одяг"
+    ],
+    "en": [
+      "pants",
+      "trousers"
+    ]
+  },
+  "ring": {
+    "uk": [
+      "каблучка",
+      "прикраса"
+    ],
+    "en": [
+      "ring",
+      "jewelry"
+    ]
+  },
+  "scarf": {
+    "uk": [
+      "шарф",
+      "одяг"
+    ],
+    "en": [
+      "scarf",
+      "clothing"
+    ]
+  },
+  "shirt": {
+    "uk": [
+      "футболка",
+      "одяг"
+    ],
+    "en": [
+      "shirt",
+      "clothes"
+    ]
+  },
+  "shoe": {
+    "uk": [
+      "взуття",
+      "кросівок"
+    ],
+    "en": [
+      "shoe",
+      "sneaker"
+    ]
+  },
+  "sock": {
+    "uk": [
+      "шкарпетка",
+      "одяг"
+    ],
+    "en": [
+      "sock",
+      "clothing"
+    ]
+  },
+  "sunglasses": {
+    "uk": [
+      "сонцезахисні окуляри",
+      "літо"
+    ],
+    "en": [
+      "sunglasses",
+      "summer"
+    ]
+  },
+  "sweater": {
+    "uk": [
+      "светр",
+      "одяг"
+    ],
+    "en": [
+      "sweater",
+      "jumper",
+      "clothing"
+    ]
+  },
+  "tie": {
+    "uk": [
+      "краватка",
+      "одяг"
+    ],
+    "en": [
+      "tie",
+      "necktie"
+    ]
+  },
+  "top-hat": {
+    "uk": [
+      "циліндр",
+      "капелюх"
+    ],
+    "en": [
+      "top hat",
+      "hat"
+    ]
+  }
+}

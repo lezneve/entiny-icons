@@ -1,119 +1,979 @@
 {
-  "message": {"uk":["повідомлення","бульбашка"],"en":["message","bubble","chat","text"]},
-  "chat-header": {"uk":["заголовок чату","аватар"],"en":["chat header"]},
-  "message-design": {"uk":["вигляд повідомлень","бульбашка"],"en":["message design"]},
-  "chats": {"uk":["чати та повідомлення","розмова"],"en":["chats"]},
-  "chat-menu": {"uk":["меню чату","порядок","сортування"],"en":["chat menu"]},
-  "message-menu": {"uk":["меню повідомлень","дії"],"en":["message menu"]},
-  "pinned-reactions": {"uk":["закріплені реакції","серце","шпилька"],"en":["pinned reactions"]},
-  "hidden-senders": {"uk":["приховані відправники","приховування","блокування"],"en":["hidden senders"]},
-  "typing-status": {"uk":["статус набору тексту","клавіатура"],"en":["typing status"]},
-  "saved-messages": {"uk":["збереження повідомлень","закладка"],"en":["saved messages","bookmark","chat"]},
-  "chat-list": {"uk":["список чатів","бульбашки"],"en":["chat list"]},
-  "chat-more": {"uk":["чат","три крапки","повідомлення з крапками"],"en":["chat more","message dots"]},
-  "chat-list-title": {"uk":["текст заголовка","список чатів"],"en":["chat list title"]},
-  "start-tab": {"uk":["стартова вкладка","нижня панель"],"en":["start tab"]},
-  "recent-chat-limit": {"uk":["ліміт історії","недавні чати"],"en":["recent chat limit"]},
-  "clear-recent-chats": {"uk":["очистити недавні чати","історія"],"en":["clear recent chats"]},
-  "mention-separator": {"uk":["розділювач після згадки"],"en":["mention separator"]},
-  "hidden-chats": {"uk":["приховані чати","видимість"],"en":["hidden chats"]},
-  "unread-alphabetical": {"uk":["непрочитані","за алфавітом","сортування"],"en":["unread alphabetical","sort","a-z","chats"]},
-  "pull-down-action": {"uk":["дія при потягуванні вниз","жест"],"en":["pull down action"]},
-  "side-menu": {"uk":["бічне меню","висувна панель"],"en":["side menu"]},
-  "options-menu": {"uk":["меню опцій","порядок","сортування"],"en":["options menu"]},
-  "folders-on-tabs": {"uk":["показ на вкладках","папки"],"en":["folders on tabs"]},
-  "compact-view": {"uk":["список","компактний вигляд"],"en":["compact view"]},
-  "reply": {"uk":["відповісти"],"en":["reply","answer"]},
-  "forward": {"uk":["переслати"],"en":["forward","share message"]},
-  "send": {"uk":["надіслати","літак"],"en":["send","share","message"]},
-  "pin": {"uk":["закріпити","кнопка"],"en":["pin","pinned","attach"]},
-  "mute": {"uk":["без звуку","вимкнути сповіщення","без сповіщень","скасувати сповіщення"],"en":["mute","silent","bell off","volume off","mute speaker","volume-off","notifications","cancel notification","speaker-x","speaker x"]},
-  "mention": {"uk":["згадка","собака"],"en":["mention","at","username"]},
-  "seen": {"uk":["прочитано","галочки"],"en":["seen","read","double check"]},
-  "poll": {"uk":["опитування","діаграма"],"en":["poll","chart","bars","vote"]},
-  "sticker": {"uk":["стікер","наліпка"],"en":["sticker","emoji"]},
-  "flag": {"uk":["прапор","поскаржитись","віха проєкту"],"en":["flag","report","milestone"]},
-  "bookmarks": {"uk":["закладки","збережене"],"en":["bookmarks","favorite","save","reading"]},
-  "feed": {"uk":["стрічка","публікації"],"en":["feed"]},
-  "mark-unread": {"uk":["позначити непрочитаним"],"en":["mark unread","unread"]},
-  "mark-read": {"uk":["позначити прочитаним"],"en":["mark read","read"]},
-  "new-message": {"uk":["нове повідомлення","написати"],"en":["new message","compose","write"]},
-  "thumbs-up": {"uk":["подобається"],"en":["thumbs up","like"]},
-  "thumbs-down": {"uk":["не подобається"],"en":["thumbs down","dislike"]},
-  "topic": {"uk":["тема","гілка"],"en":["topic","thread","forum"]},
-  "quick-reply": {"uk":["швидка відповідь"],"en":["quick reply","fast"]},
-  "chat-add": {"uk":["новий чат"],"en":["new chat","add chat"]},
-  "unpin": {"uk":["відкріпити"],"en":["unpin","pin off"]},
-  "bookmark-off": {"uk":["без закладки"],"en":["bookmark off","unsave"]},
-  "apple": {"uk":["яблуко","їжа"],"en":["apple","food","emoji"]},
-  "leaf": {"uk":["листок","природа"],"en":["leaf","nature","emoji"]},
-  "tree": {"uk":["дерево"],"en":["tree","nature"]},
-  "mountain": {"uk":["гори"],"en":["mountain","travel","emoji"]},
-  "umbrella": {"uk":["парасоля"],"en":["umbrella","rain","weather"]},
-  "snowflake": {"uk":["сніжинка"],"en":["snowflake","winter","cold"]},
-  "thermometer": {"uk":["термометр"],"en":["thermometer","temperature"]},
-  "anchor": {"uk":["якір"],"en":["anchor","sea","travel","anchor-2","anchor 2"]},
-  "sunrise": {"uk":["схід сонця","світанок"],"en":["sunrise","morning","weather"]},
-  "bicycle": {"uk":["велосипед"],"en":["bicycle","bike","travel"]},
-  "bus": {"uk":["автобус"],"en":["bus","transport","travel","transit"]},
-  "location-off": {"uk":["без геолокації"],"en":["location off","stop sharing"]},
-  "sad": {"uk":["сумний","смайлик"],"en":["sad","emoji","face"]},
-  "meh": {"uk":["нейтральний","смайлик"],"en":["meh","neutral","emoji","face"]},
-  "cloud-rain": {"uk":["дощ"],"en":["rain","weather"]},
-  "wind": {"uk":["вітер"],"en":["wind","weather","breeze"]},
-  "wine": {"uk":["вино","келих"],"en":["wine","glass","drink"]},
-  "ice-cream": {"uk":["морозиво"],"en":["ice cream","food"]},
-  "beer": {"uk":["пиво","кухоль"],"en":["beer","drink","mug"]},
-  "tent": {"uk":["намет"],"en":["tent","camping","travel","camp"]},
-  "balloon": {"uk":["повітряна кулька"],"en":["balloon","party"]},
-  "sprout": {"uk":["росток"],"en":["sprout","plant","grow"]},
-  "rainbow": {"uk":["веселка"],"en":["rainbow","weather"]},
-  "scooter": {"uk":["самокат"],"en":["scooter","kick scooter","travel"]},
-  "train": {"uk":["потяг"],"en":["train","transport","travel","rail"]},
-  "fuel": {"uk":["заправка"],"en":["fuel","gas station","car"]},
-  "message-edited": {"uk":["редаговане повідомлення","змінено"],"en":["edited message","edit"]},
-  "message-scheduled": {"uk":["відкладене повідомлення","запланувати"],"en":["scheduled message","send later"]},
-  "message-pinned": {"uk":["закріплене повідомлення"],"en":["pinned message"]},
-  "message-deleted": {"uk":["видалене повідомлення"],"en":["deleted message"]},
-  "message-forwarded": {"uk":["переслане повідомлення"],"en":["forwarded message"]},
-  "message-reply": {"uk":["відповідь на повідомлення"],"en":["reply to message"]},
-  "message-quote": {"uk":["цитата в повідомленні","цитата в чаті"],"en":["quote message","chat quote"]},
-  "message-heart": {"uk":["реакція на повідомлення","вподобане"],"en":["message reaction","liked message"]},
-  "message-search": {"uk":["пошук у чаті"],"en":["search in chat"]},
-  "message-media": {"uk":["медіа в чаті"],"en":["chat media"]},
-  "message-voice": {"uk":["голосове повідомлення"],"en":["voice message"]},
-  "message-warning": {"uk":["помилка повідомлення"],"en":["message error"]},
-  "message-check": {"uk":["доставлене повідомлення"],"en":["delivered message","sent"]},
-  "message-star": {"uk":["платне повідомлення","зірки"],"en":["paid message","stars"]},
-  "message-location": {"uk":["геопозиція в чаті"],"en":["location message"]},
-  "message-hash": {"uk":["хештег у чаті"],"en":["hashtag message"]},
-  "message-code": {"uk":["код у повідомленні"],"en":["code message"]},
-  "message-eye": {"uk":["переглянуте повідомлення"],"en":["viewed message"]},
-  "message-sparkle": {"uk":["розумне повідомлення","ШІ відповідь"],"en":["smart message","ai reply"]},
-  "discussion": {"uk":["обговорення","коментарі"],"en":["discussion","comments"]},
-  "history": {"uk":["історія","недавні дії"],"en":["history","recent actions"]},
-  "inline-keyboard": {"uk":["кнопки бота","інлайн клавіатура"],"en":["bot buttons","inline keyboard"]},
-  "tooltip": {"uk":["підказка"],"en":["tooltip","hint"]},
-  "badge-counter": {"uk":["лічильник непрочитаних"],"en":["unread counter","badge"]},
-  "notification-banner": {"uk":["банер сповіщення"],"en":["notification banner","push preview"]},
-  "vibrate": {"uk":["вібрація"],"en":["vibration","vibrate"]},
-  "mail-plus": {"uk":["додати лист"],"en":["mail plus","new email"]},
-  "mail-check": {"uk":["лист доставлено"],"en":["mail check","email delivered"]},
-  "mail-x": {"uk":["лист не доставлено"],"en":["mail x","email failed"]},
-  "bell-ring": {"uk":["дзвіночок активний"],"en":["bell ring","notification"]},
-  "bell-plus": {"uk":["додати сповіщення"],"en":["bell plus"]},
-  "outbox-tray": {"uk":["вихідні"],"en":["outbox"]},
-  "message-plus": {"uk":["нове повідомлення плюс"],"en":["message plus"]},
-  "message-x": {"uk":["видалити повідомлення"],"en":["message x"]},
-  "bookmark-plus": {"uk":["додати закладку","додати в закладки"],"en":["bookmark plus","bookmark add"]},
-  "deadletter-mail": {"uk":["недоставлені"],"en":["deadletter","dlq"]},
-  "voicemail": {"uk":["голосова пошта"],"en":["voicemail"]},
-  "phone-missed": {"uk":["пропущений дзвінок"],"en":["missed call"]},
-  "mail-star": {"uk":["важливий лист"],"en":["mail star"]},
-  "bell-off": {"uk":["без сповіщень"],"en":["bell muted"]},
-  "bell-snooze": {"uk":["відкласти сповіщення"],"en":["snooze","bell"]},
-  "bell-check": {"uk":["сповіщення прочитано"],"en":["bell check"]},
-  "bell-dot": {"uk":["нове сповіщення"],"en":["unread bell"]},
-  "message-read": {"uk":["повідомлення надіслано"],"en":["message sent"]},
-  "bell": {"uk":["дзвіночок","сповіщення","нагадування"],"en":["bell","notification","alert"]}
+  "message": {
+    "uk": [
+      "повідомлення",
+      "бульбашка"
+    ],
+    "en": [
+      "message",
+      "bubble",
+      "chat",
+      "text"
+    ]
+  },
+  "chat-header": {
+    "uk": [
+      "заголовок чату",
+      "аватар"
+    ],
+    "en": [
+      "chat header"
+    ]
+  },
+  "message-design": {
+    "uk": [
+      "вигляд повідомлень",
+      "бульбашка"
+    ],
+    "en": [
+      "message design"
+    ]
+  },
+  "chats": {
+    "uk": [
+      "чати та повідомлення",
+      "розмова"
+    ],
+    "en": [
+      "chats"
+    ]
+  },
+  "chat-menu": {
+    "uk": [
+      "меню чату",
+      "порядок",
+      "сортування"
+    ],
+    "en": [
+      "chat menu"
+    ]
+  },
+  "message-menu": {
+    "uk": [
+      "меню повідомлень",
+      "дії"
+    ],
+    "en": [
+      "message menu"
+    ]
+  },
+  "pinned-reactions": {
+    "uk": [
+      "закріплені реакції",
+      "серце",
+      "шпилька"
+    ],
+    "en": [
+      "pinned reactions"
+    ]
+  },
+  "hidden-senders": {
+    "uk": [
+      "приховані відправники",
+      "приховування",
+      "блокування"
+    ],
+    "en": [
+      "hidden senders"
+    ]
+  },
+  "typing-status": {
+    "uk": [
+      "статус набору тексту",
+      "клавіатура"
+    ],
+    "en": [
+      "typing status"
+    ]
+  },
+  "saved-messages": {
+    "uk": [
+      "збереження повідомлень",
+      "закладка"
+    ],
+    "en": [
+      "saved messages",
+      "bookmark",
+      "chat"
+    ]
+  },
+  "chat-list": {
+    "uk": [
+      "список чатів",
+      "бульбашки"
+    ],
+    "en": [
+      "chat list"
+    ]
+  },
+  "chat-more": {
+    "uk": [
+      "чат",
+      "три крапки",
+      "повідомлення з крапками"
+    ],
+    "en": [
+      "chat more",
+      "message dots"
+    ]
+  },
+  "chat-list-title": {
+    "uk": [
+      "текст заголовка",
+      "список чатів"
+    ],
+    "en": [
+      "chat list title"
+    ]
+  },
+  "start-tab": {
+    "uk": [
+      "стартова вкладка",
+      "нижня панель"
+    ],
+    "en": [
+      "start tab"
+    ]
+  },
+  "recent-chat-limit": {
+    "uk": [
+      "ліміт історії",
+      "недавні чати"
+    ],
+    "en": [
+      "recent chat limit"
+    ]
+  },
+  "clear-recent-chats": {
+    "uk": [
+      "очистити недавні чати",
+      "історія"
+    ],
+    "en": [
+      "clear recent chats"
+    ]
+  },
+  "mention-separator": {
+    "uk": [
+      "розділювач після згадки"
+    ],
+    "en": [
+      "mention separator"
+    ]
+  },
+  "hidden-chats": {
+    "uk": [
+      "приховані чати",
+      "видимість"
+    ],
+    "en": [
+      "hidden chats"
+    ]
+  },
+  "unread-alphabetical": {
+    "uk": [
+      "непрочитані",
+      "за алфавітом",
+      "сортування"
+    ],
+    "en": [
+      "unread alphabetical",
+      "sort",
+      "a-z",
+      "chats"
+    ]
+  },
+  "pull-down-action": {
+    "uk": [
+      "дія при потягуванні вниз",
+      "жест"
+    ],
+    "en": [
+      "pull down action"
+    ]
+  },
+  "side-menu": {
+    "uk": [
+      "бічне меню",
+      "висувна панель"
+    ],
+    "en": [
+      "side menu"
+    ]
+  },
+  "options-menu": {
+    "uk": [
+      "меню опцій",
+      "порядок",
+      "сортування"
+    ],
+    "en": [
+      "options menu"
+    ]
+  },
+  "folders-on-tabs": {
+    "uk": [
+      "показ на вкладках",
+      "папки"
+    ],
+    "en": [
+      "folders on tabs"
+    ]
+  },
+  "compact-view": {
+    "uk": [
+      "список",
+      "компактний вигляд"
+    ],
+    "en": [
+      "compact view"
+    ]
+  },
+  "reply": {
+    "uk": [
+      "відповісти"
+    ],
+    "en": [
+      "reply",
+      "answer"
+    ]
+  },
+  "forward": {
+    "uk": [
+      "переслати"
+    ],
+    "en": [
+      "forward",
+      "share message"
+    ]
+  },
+  "send": {
+    "uk": [
+      "надіслати",
+      "літак"
+    ],
+    "en": [
+      "send",
+      "share",
+      "message"
+    ]
+  },
+  "pin": {
+    "uk": [
+      "закріпити",
+      "кнопка"
+    ],
+    "en": [
+      "pin",
+      "pinned",
+      "attach"
+    ]
+  },
+  "mute": {
+    "uk": [
+      "без звуку",
+      "вимкнути сповіщення",
+      "без сповіщень",
+      "скасувати сповіщення"
+    ],
+    "en": [
+      "mute",
+      "silent",
+      "bell off",
+      "volume off",
+      "mute speaker",
+      "volume-off",
+      "notifications",
+      "cancel notification",
+      "speaker-x",
+      "speaker x"
+    ]
+  },
+  "mention": {
+    "uk": [
+      "згадка",
+      "собака"
+    ],
+    "en": [
+      "mention",
+      "at",
+      "username"
+    ]
+  },
+  "seen": {
+    "uk": [
+      "прочитано",
+      "галочки"
+    ],
+    "en": [
+      "seen",
+      "read",
+      "double check"
+    ]
+  },
+  "poll": {
+    "uk": [
+      "опитування",
+      "діаграма"
+    ],
+    "en": [
+      "poll",
+      "chart",
+      "bars",
+      "vote"
+    ]
+  },
+  "sticker": {
+    "uk": [
+      "стікер",
+      "наліпка"
+    ],
+    "en": [
+      "sticker",
+      "emoji"
+    ]
+  },
+  "flag": {
+    "uk": [
+      "прапор",
+      "поскаржитись",
+      "віха проєкту"
+    ],
+    "en": [
+      "flag",
+      "report",
+      "milestone"
+    ]
+  },
+  "bookmarks": {
+    "uk": [
+      "закладки",
+      "збережене"
+    ],
+    "en": [
+      "bookmarks",
+      "favorite",
+      "save",
+      "reading"
+    ]
+  },
+  "feed": {
+    "uk": [
+      "стрічка",
+      "публікації"
+    ],
+    "en": [
+      "feed"
+    ]
+  },
+  "mark-unread": {
+    "uk": [
+      "позначити непрочитаним"
+    ],
+    "en": [
+      "mark unread",
+      "unread"
+    ]
+  },
+  "mark-read": {
+    "uk": [
+      "позначити прочитаним"
+    ],
+    "en": [
+      "mark read",
+      "read"
+    ]
+  },
+  "new-message": {
+    "uk": [
+      "нове повідомлення",
+      "написати"
+    ],
+    "en": [
+      "new message",
+      "compose",
+      "write"
+    ]
+  },
+  "thumbs-up": {
+    "uk": [
+      "подобається"
+    ],
+    "en": [
+      "thumbs up",
+      "like"
+    ]
+  },
+  "thumbs-down": {
+    "uk": [
+      "не подобається"
+    ],
+    "en": [
+      "thumbs down",
+      "dislike"
+    ]
+  },
+  "topic": {
+    "uk": [
+      "тема",
+      "гілка"
+    ],
+    "en": [
+      "topic",
+      "thread",
+      "forum"
+    ]
+  },
+  "quick-reply": {
+    "uk": [
+      "швидка відповідь"
+    ],
+    "en": [
+      "quick reply",
+      "fast"
+    ]
+  },
+  "chat-add": {
+    "uk": [
+      "новий чат"
+    ],
+    "en": [
+      "new chat",
+      "add chat"
+    ]
+  },
+  "unpin": {
+    "uk": [
+      "відкріпити"
+    ],
+    "en": [
+      "unpin",
+      "pin off"
+    ]
+  },
+  "bookmark-off": {
+    "uk": [
+      "без закладки"
+    ],
+    "en": [
+      "bookmark off",
+      "unsave"
+    ]
+  },
+  "location-off": {
+    "uk": [
+      "без геолокації"
+    ],
+    "en": [
+      "location off",
+      "stop sharing"
+    ]
+  },
+  "sad": {
+    "uk": [
+      "сумний",
+      "смайлик"
+    ],
+    "en": [
+      "sad",
+      "emoji",
+      "face"
+    ]
+  },
+  "meh": {
+    "uk": [
+      "нейтральний",
+      "смайлик"
+    ],
+    "en": [
+      "meh",
+      "neutral",
+      "emoji",
+      "face"
+    ]
+  },
+  "balloon": {
+    "uk": [
+      "повітряна кулька"
+    ],
+    "en": [
+      "balloon",
+      "party"
+    ]
+  },
+  "message-edited": {
+    "uk": [
+      "редаговане повідомлення",
+      "змінено"
+    ],
+    "en": [
+      "edited message",
+      "edit"
+    ]
+  },
+  "message-scheduled": {
+    "uk": [
+      "відкладене повідомлення",
+      "запланувати"
+    ],
+    "en": [
+      "scheduled message",
+      "send later"
+    ]
+  },
+  "message-pinned": {
+    "uk": [
+      "закріплене повідомлення"
+    ],
+    "en": [
+      "pinned message"
+    ]
+  },
+  "message-deleted": {
+    "uk": [
+      "видалене повідомлення"
+    ],
+    "en": [
+      "deleted message"
+    ]
+  },
+  "message-forwarded": {
+    "uk": [
+      "переслане повідомлення"
+    ],
+    "en": [
+      "forwarded message"
+    ]
+  },
+  "message-reply": {
+    "uk": [
+      "відповідь на повідомлення"
+    ],
+    "en": [
+      "reply to message"
+    ]
+  },
+  "message-quote": {
+    "uk": [
+      "цитата в повідомленні",
+      "цитата в чаті"
+    ],
+    "en": [
+      "quote message",
+      "chat quote"
+    ]
+  },
+  "message-heart": {
+    "uk": [
+      "реакція на повідомлення",
+      "вподобане"
+    ],
+    "en": [
+      "message reaction",
+      "liked message"
+    ]
+  },
+  "message-search": {
+    "uk": [
+      "пошук у чаті"
+    ],
+    "en": [
+      "search in chat"
+    ]
+  },
+  "message-media": {
+    "uk": [
+      "медіа в чаті"
+    ],
+    "en": [
+      "chat media"
+    ]
+  },
+  "message-voice": {
+    "uk": [
+      "голосове повідомлення"
+    ],
+    "en": [
+      "voice message"
+    ]
+  },
+  "message-warning": {
+    "uk": [
+      "помилка повідомлення"
+    ],
+    "en": [
+      "message error"
+    ]
+  },
+  "message-check": {
+    "uk": [
+      "доставлене повідомлення"
+    ],
+    "en": [
+      "delivered message",
+      "sent"
+    ]
+  },
+  "message-star": {
+    "uk": [
+      "платне повідомлення",
+      "зірки"
+    ],
+    "en": [
+      "paid message",
+      "stars"
+    ]
+  },
+  "message-location": {
+    "uk": [
+      "геопозиція в чаті"
+    ],
+    "en": [
+      "location message"
+    ]
+  },
+  "message-hash": {
+    "uk": [
+      "хештег у чаті"
+    ],
+    "en": [
+      "hashtag message"
+    ]
+  },
+  "message-code": {
+    "uk": [
+      "код у повідомленні"
+    ],
+    "en": [
+      "code message"
+    ]
+  },
+  "message-eye": {
+    "uk": [
+      "переглянуте повідомлення"
+    ],
+    "en": [
+      "viewed message"
+    ]
+  },
+  "message-sparkle": {
+    "uk": [
+      "розумне повідомлення",
+      "ШІ відповідь"
+    ],
+    "en": [
+      "smart message",
+      "ai reply"
+    ]
+  },
+  "discussion": {
+    "uk": [
+      "обговорення",
+      "коментарі"
+    ],
+    "en": [
+      "discussion",
+      "comments"
+    ]
+  },
+  "history": {
+    "uk": [
+      "історія",
+      "недавні дії"
+    ],
+    "en": [
+      "history",
+      "recent actions"
+    ]
+  },
+  "inline-keyboard": {
+    "uk": [
+      "кнопки бота",
+      "інлайн клавіатура"
+    ],
+    "en": [
+      "bot buttons",
+      "inline keyboard"
+    ]
+  },
+  "tooltip": {
+    "uk": [
+      "підказка"
+    ],
+    "en": [
+      "tooltip",
+      "hint"
+    ]
+  },
+  "badge-counter": {
+    "uk": [
+      "лічильник непрочитаних"
+    ],
+    "en": [
+      "unread counter",
+      "badge"
+    ]
+  },
+  "notification-banner": {
+    "uk": [
+      "банер сповіщення"
+    ],
+    "en": [
+      "notification banner",
+      "push preview"
+    ]
+  },
+  "vibrate": {
+    "uk": [
+      "вібрація"
+    ],
+    "en": [
+      "vibration",
+      "vibrate"
+    ]
+  },
+  "mail-plus": {
+    "uk": [
+      "додати лист"
+    ],
+    "en": [
+      "mail plus",
+      "new email"
+    ]
+  },
+  "mail-check": {
+    "uk": [
+      "лист доставлено"
+    ],
+    "en": [
+      "mail check",
+      "email delivered"
+    ]
+  },
+  "mail-x": {
+    "uk": [
+      "лист не доставлено"
+    ],
+    "en": [
+      "mail x",
+      "email failed"
+    ]
+  },
+  "bell-ring": {
+    "uk": [
+      "дзвіночок активний"
+    ],
+    "en": [
+      "bell ring",
+      "notification"
+    ]
+  },
+  "bell-plus": {
+    "uk": [
+      "додати сповіщення"
+    ],
+    "en": [
+      "bell plus"
+    ]
+  },
+  "outbox-tray": {
+    "uk": [
+      "вихідні"
+    ],
+    "en": [
+      "outbox"
+    ]
+  },
+  "message-plus": {
+    "uk": [
+      "нове повідомлення плюс"
+    ],
+    "en": [
+      "message plus"
+    ]
+  },
+  "message-x": {
+    "uk": [
+      "видалити повідомлення"
+    ],
+    "en": [
+      "message x"
+    ]
+  },
+  "bookmark-plus": {
+    "uk": [
+      "додати закладку",
+      "додати в закладки"
+    ],
+    "en": [
+      "bookmark plus",
+      "bookmark add"
+    ]
+  },
+  "deadletter-mail": {
+    "uk": [
+      "недоставлені"
+    ],
+    "en": [
+      "deadletter",
+      "dlq"
+    ]
+  },
+  "voicemail": {
+    "uk": [
+      "голосова пошта"
+    ],
+    "en": [
+      "voicemail"
+    ]
+  },
+  "phone-missed": {
+    "uk": [
+      "пропущений дзвінок"
+    ],
+    "en": [
+      "missed call"
+    ]
+  },
+  "mail-star": {
+    "uk": [
+      "важливий лист"
+    ],
+    "en": [
+      "mail star"
+    ]
+  },
+  "bell-off": {
+    "uk": [
+      "без сповіщень"
+    ],
+    "en": [
+      "bell muted"
+    ]
+  },
+  "bell-snooze": {
+    "uk": [
+      "відкласти сповіщення"
+    ],
+    "en": [
+      "snooze",
+      "bell"
+    ]
+  },
+  "bell-check": {
+    "uk": [
+      "сповіщення прочитано"
+    ],
+    "en": [
+      "bell check"
+    ]
+  },
+  "bell-dot": {
+    "uk": [
+      "нове сповіщення"
+    ],
+    "en": [
+      "unread bell"
+    ]
+  },
+  "message-read": {
+    "uk": [
+      "повідомлення надіслано"
+    ],
+    "en": [
+      "message sent"
+    ]
+  },
+  "bell": {
+    "uk": [
+      "дзвіночок",
+      "сповіщення",
+      "нагадування"
+    ],
+    "en": [
+      "bell",
+      "notification",
+      "alert"
+    ]
+  },
+  "slow-mode": {
+    "uk": [
+      "повільний режим чату"
+    ],
+    "en": [
+      "slow mode"
+    ]
+  },
+  "chat-approval": {
+    "uk": [
+      "підтвердження чату"
+    ],
+    "en": [
+      "chat approval"
+    ]
+  },
+  "message-translate": {
+    "uk": [
+      "переклад повідомлення"
+    ],
+    "en": [
+      "translate message"
+    ]
+  },
+  "message-ephemeral": {
+    "uk": [
+      "тимчасове повідомлення"
+    ],
+    "en": [
+      "ephemeral message"
+    ]
+  },
+  "thread-subscribe": {
+    "uk": [
+      "підписка на гілку"
+    ],
+    "en": [
+      "thread subscription"
+    ]
+  },
+  "group-owner": {
+    "uk": [
+      "власник групи"
+    ],
+    "en": [
+      "group owner"
+    ]
+  },
+  "join-request": {
+    "uk": [
+      "запит на приєднання"
+    ],
+    "en": [
+      "join request"
+    ]
+  },
+  "chat-permissions": {
+    "uk": [
+      "дозволи чату"
+    ],
+    "en": [
+      "chat permissions"
+    ]
+  },
+  "chat-guest": {
+    "uk": [
+      "гостьовий доступ"
+    ],
+    "en": [
+      "chat guest"
+    ]
+  },
+  "read-aloud": {
+    "uk": [
+      "читання вголос"
+    ],
+    "en": [
+      "read aloud"
+    ]
+  }
 }

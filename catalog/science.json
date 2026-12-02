@@ -1,0 +1,316 @@
+{
+  "seismograph": {
+    "uk": [
+      "сейсмограф",
+      "землетрус"
+    ],
+    "en": [
+      "seismograph",
+      "earthquake sensor"
+    ]
+  },
+  "spectrometer": {
+    "uk": [
+      "спектрометр",
+      "спектр світла"
+    ],
+    "en": [
+      "spectrometer",
+      "spectrum analysis"
+    ]
+  },
+  "centrifuge": {
+    "uk": [
+      "центрифуга",
+      "лабораторний прилад"
+    ],
+    "en": [
+      "centrifuge",
+      "lab equipment"
+    ]
+  },
+  "microscope-slide": {
+    "uk": [
+      "предметне скло",
+      "мікроскопія"
+    ],
+    "en": [
+      "microscope slide",
+      "specimen slide"
+    ]
+  },
+  "sundial": {
+    "uk": [
+      "сонячний годинник",
+      "час"
+    ],
+    "en": [
+      "sundial",
+      "solar time"
+    ]
+  },
+  "soil-sample": {
+    "uk": [
+      "зразок ґрунту",
+      "аналіз ґрунту"
+    ],
+    "en": [
+      "soil sample",
+      "soil analysis"
+    ]
+  },
+  "pendulum": {
+    "uk": [
+      "маятник",
+      "коливання"
+    ],
+    "en": [
+      "pendulum",
+      "oscillation"
+    ]
+  },
+  "periscope": {
+    "uk": [
+      "перископ",
+      "оптика"
+    ],
+    "en": [
+      "periscope",
+      "optics"
+    ]
+  },
+  "magnetic-field": {
+    "uk": [
+      "магнітне поле",
+      "магнетизм"
+    ],
+    "en": [
+      "magnetic field",
+      "magnetism"
+    ]
+  },
+  "wave-tank": {
+    "uk": [
+      "хвильовий лоток",
+      "гідродинаміка"
+    ],
+    "en": [
+      "wave tank",
+      "wave flume"
+    ]
+  },
+  "atom": {
+    "uk": [
+      "атом",
+      "наука"
+    ],
+    "en": [
+      "atom",
+      "science"
+    ]
+  },
+  "atom-orbit": {
+    "uk": [
+      "атом"
+    ],
+    "en": [
+      "atom",
+      "physics"
+    ]
+  },
+  "bunsen-burner": {
+    "uk": [
+      "пальник Бунзена",
+      "газовий пальник",
+      "лабораторія"
+    ],
+    "en": [
+      "Bunsen burner",
+      "lab burner",
+      "laboratory"
+    ]
+  },
+  "dna": {
+    "uk": [
+      "ДНК",
+      "біологія"
+    ],
+    "en": [
+      "DNA",
+      "biology"
+    ]
+  },
+  "dna-helix": {
+    "uk": [
+      "днк"
+    ],
+    "en": [
+      "dna",
+      "helix"
+    ]
+  },
+  "fossil": {
+    "uk": [
+      "скам’янілість",
+      "викопна рештка",
+      "палеонтологія"
+    ],
+    "en": [
+      "fossil",
+      "paleontology",
+      "ancient life"
+    ]
+  },
+  "flask": {
+    "uk": [
+      "колба"
+    ],
+    "en": [
+      "flask",
+      "lab",
+      "experiment"
+    ]
+  },
+  "flask-round": {
+    "uk": [
+      "колба",
+      "хімія"
+    ],
+    "en": [
+      "round flask",
+      "chemistry"
+    ]
+  },
+  "graduated-cylinder": {
+    "uk": [
+      "мірний циліндр",
+      "мензурка",
+      "вимірювання об’єму"
+    ],
+    "en": [
+      "graduated cylinder",
+      "measuring cylinder",
+      "volume"
+    ]
+  },
+  "geiger-counter": {
+    "uk": [
+      "лічильник Гейгера",
+      "радіація",
+      "дозиметр"
+    ],
+    "en": [
+      "Geiger counter",
+      "radiation detector",
+      "dosimeter"
+    ]
+  },
+  "lab-coat": {
+    "uk": [
+      "лабораторний халат",
+      "науковець"
+    ],
+    "en": [
+      "lab coat",
+      "scientist",
+      "laboratory"
+    ]
+  },
+  "microscope": {
+    "uk": [
+      "мікроскоп",
+      "дослідження"
+    ],
+    "en": [
+      "microscope",
+      "research"
+    ]
+  },
+  "molecule": {
+    "uk": [
+      "молекула"
+    ],
+    "en": [
+      "molecule",
+      "chemistry"
+    ]
+  },
+  "petri-dish": {
+    "uk": [
+      "чашка Петрі",
+      "культура клітин",
+      "лабораторія"
+    ],
+    "en": [
+      "Petri dish",
+      "cell culture",
+      "lab"
+    ]
+  },
+  "pipette": {
+    "uk": [
+      "піпетка",
+      "лабораторний інструмент"
+    ],
+    "en": [
+      "pipette",
+      "dropper",
+      "laboratory tool"
+    ]
+  },
+  "prism": {
+    "uk": [
+      "призма",
+      "оптика",
+      "світло"
+    ],
+    "en": [
+      "prism",
+      "optics",
+      "light"
+    ]
+  },
+  "safety-goggles": {
+    "uk": [
+      "захисні окуляри",
+      "лабораторія"
+    ],
+    "en": [
+      "safety goggles",
+      "lab goggles",
+      "protection"
+    ]
+  },
+  "telescope": {
+    "uk": [
+      "телескоп",
+      "астрономія"
+    ],
+    "en": [
+      "telescope",
+      "astronomy"
+    ]
+  },
+  "test-tube": {
+    "uk": [
+      "пробірка",
+      "лабораторія"
+    ],
+    "en": [
+      "test tube",
+      "lab"
+    ]
+  },
+  "x-ray": {
+    "uk": [
+      "рентген",
+      "рентгенографія",
+      "знімок"
+    ],
+    "en": [
+      "x-ray",
+      "radiograph",
+      "radiography"
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "badminton": {
+    "uk": [
+      "бадмінтон",
+      "ракетка і волан"
+    ],
+    "en": [
+      "badminton",
+      "racket and shuttle"
+    ]
+  },
+  "boxing-glove": {
+    "uk": [
+      "боксерська рукавичка",
+      "бокс"
+    ],
+    "en": [
+      "boxing glove",
+      "boxing"
+    ]
+  },
+  "curling-stone": {
+    "uk": [
+      "камінь для керлінгу",
+      "керлінг"
+    ],
+    "en": [
+      "curling stone",
+      "curling"
+    ]
+  },
+  "fencing-mask": {
+    "uk": [
+      "маска фехтувальника",
+      "фехтування"
+    ],
+    "en": [
+      "fencing mask",
+      "fencing"
+    ]
+  },
+  "gymnastics-rings": {
+    "uk": [
+      "гімнастичні кільця",
+      "гімнастика"
+    ],
+    "en": [
+      "gymnastics rings",
+      "rings"
+    ]
+  },
+  "hockey-puck": {
+    "uk": [
+      "шайба",
+      "хокей"
+    ],
+    "en": [
+      "hockey puck",
+      "ice hockey"
+    ]
+  },
+  "rowing-boat": {
+    "uk": [
+      "веслування",
+      "човен з веслами"
+    ],
+    "en": [
+      "rowing boat",
+      "rowing"
+    ]
+  },
+  "jump-rope": {
+    "uk": [
+      "скакалка",
+      "стрибки"
+    ],
+    "en": [
+      "jump rope",
+      "skipping rope"
+    ]
+  },
+  "weightlifting": {
+    "uk": [
+      "важка атлетика",
+      "штанга"
+    ],
+    "en": [
+      "weightlifting",
+      "barbell"
+    ]
+  },
+  "climbing-wall": {
+    "uk": [
+      "скеледром",
+      "скелелазіння"
+    ],
+    "en": [
+      "climbing wall",
+      "bouldering"
+    ]
+  },
+  "baseball": {
+    "uk": [
+      "бейсбол",
+      "м’яч"
+    ],
+    "en": [
+      "baseball",
+      "ball"
+    ]
+  },
+  "baseball-bat": {
+    "uk": [
+      "бейсбольна бита",
+      "біта"
+    ],
+    "en": [
+      "baseball bat",
+      "bat"
+    ]
+  },
+  "basketball": {
+    "uk": [
+      "баскетбол",
+      "м'яч"
+    ],
+    "en": [
+      "basketball",
+      "hoops"
+    ]
+  },
+  "bowling-ball": {
+    "uk": [
+      "боулінг",
+      "куля"
+    ],
+    "en": [
+      "bowling",
+      "bowling ball"
+    ]
+  },
+  "bowling-pin": {
+    "uk": [
+      "кегля",
+      "боулінг"
+    ],
+    "en": [
+      "bowling pin",
+      "bowling"
+    ]
+  },
+  "dumbbell": {
+    "uk": [
+      "гантеля",
+      "спорт"
+    ],
+    "en": [
+      "dumbbell",
+      "sport",
+      "fitness"
+    ]
+  },
+  "golf": {
+    "uk": [
+      "гольф",
+      "прапорець"
+    ],
+    "en": [
+      "golf",
+      "flag"
+    ]
+  },
+  "hockey-stick": {
+    "uk": [
+      "ключка",
+      "хокей"
+    ],
+    "en": [
+      "hockey stick",
+      "hockey"
+    ]
+  },
+  "ice-skate": {
+    "uk": [
+      "ковзан",
+      "ковзани"
+    ],
+    "en": [
+      "ice skate",
+      "skating"
+    ]
+  },
+  "rugby-ball": {
+    "uk": [
+      "регбі",
+      "американський футбол"
+    ],
+    "en": [
+      "rugby",
+      "football"
+    ]
+  },
+  "shuttlecock": {
+    "uk": [
+      "волан",
+      "бадмінтон"
+    ],
+    "en": [
+      "shuttlecock",
+      "badminton"
+    ]
+  },
+  "skateboard": {
+    "uk": [
+      "скейтборд"
+    ],
+    "en": [
+      "skateboard",
+      "skate"
+    ]
+  },
+  "soccer-field": {
+    "uk": [
+      "футбольне поле",
+      "стадіон"
+    ],
+    "en": [
+      "soccer field",
+      "pitch"
+    ]
+  },
+  "surfboard": {
+    "uk": [
+      "серфінг",
+      "дошка"
+    ],
+    "en": [
+      "surfboard",
+      "surfing"
+    ]
+  },
+  "swimming": {
+    "uk": [
+      "плавання",
+      "плавець"
+    ],
+    "en": [
+      "swimming",
+      "swimmer"
+    ]
+  },
+  "tennis-ball": {
+    "uk": [
+      "теніс",
+      "м'яч"
+    ],
+    "en": [
+      "tennis",
+      "tennis ball"
+    ]
+  },
+  "tennis-racket": {
+    "uk": [
+      "тенісна ракетка",
+      "теніс"
+    ],
+    "en": [
+      "tennis racket",
+      "tennis"
+    ]
+  },
+  "trophy": {
+    "uk": [
+      "кубок",
+      "нагорода"
+    ],
+    "en": [
+      "trophy",
+      "award",
+      "cup",
+      "winner"
+    ]
+  },
+  "volleyball": {
+    "uk": [
+      "волейбол",
+      "м’яч"
+    ],
+    "en": [
+      "volleyball",
+      "ball"
+    ]
+  },
+  "baseball-glove": {
+    "uk": [
+      "бейсбольна рукавиця"
+    ],
+    "en": [
+      "baseball glove"
+    ]
+  },
+  "basketball-hoop": {
+    "uk": [
+      "баскетбольне кільце"
+    ],
+    "en": [
+      "basketball hoop"
+    ]
+  },
+  "cricket-bat": {
+    "uk": [
+      "бита для крикету"
+    ],
+    "en": [
+      "cricket bat"
+    ]
+  },
+  "cricket-wicket": {
+    "uk": [
+      "ворітця для крикету"
+    ],
+    "en": [
+      "cricket wicket"
+    ]
+  },
+  "ping-pong-paddle": {
+    "uk": [
+      "ракетка для пінг-понгу"
+    ],
+    "en": [
+      "ping pong paddle"
+    ]
+  },
+  "table-tennis-net": {
+    "uk": [
+      "сітка для настільного тенісу"
+    ],
+    "en": [
+      "table tennis net"
+    ]
+  },
+  "ski-boot": {
+    "uk": [
+      "лижний черевик"
+    ],
+    "en": [
+      "ski boot"
+    ]
+  },
+  "ski-goggles": {
+    "uk": [
+      "лижна маска"
+    ],
+    "en": [
+      "ski goggles"
+    ]
+  },
+  "lacrosse-stick": {
+    "uk": [
+      "ключка для лакросу"
+    ],
+    "en": [
+      "lacrosse stick"
+    ]
+  },
+  "boxing-ring": {
+    "uk": [
+      "боксерський ринг"
+    ],
+    "en": [
+      "boxing ring"
+    ]
+  }
+}

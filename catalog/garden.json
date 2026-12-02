@@ -1,0 +1,82 @@
+{
+  "greenhouse": {
+    "uk": [
+      "теплиця"
+    ],
+    "en": [
+      "greenhouse"
+    ]
+  },
+  "compost-bin": {
+    "uk": [
+      "компостер"
+    ],
+    "en": [
+      "compost bin"
+    ]
+  },
+  "seed-tray": {
+    "uk": [
+      "лоток для розсади"
+    ],
+    "en": [
+      "seed tray"
+    ]
+  },
+  "pruning-shears": {
+    "uk": [
+      "секатор"
+    ],
+    "en": [
+      "pruning shears"
+    ]
+  },
+  "plant-marker": {
+    "uk": [
+      "маркер для рослин"
+    ],
+    "en": [
+      "plant marker"
+    ]
+  },
+  "garden-hose": {
+    "uk": [
+      "садовий шланг"
+    ],
+    "en": [
+      "garden hose"
+    ]
+  },
+  "watering-spike": {
+    "uk": [
+      "поливальна опора"
+    ],
+    "en": [
+      "watering spike"
+    ]
+  },
+  "raised-bed": {
+    "uk": [
+      "висока грядка"
+    ],
+    "en": [
+      "raised bed"
+    ]
+  },
+  "leaf-rake": {
+    "uk": [
+      "садові граблі"
+    ],
+    "en": [
+      "leaf rake"
+    ]
+  },
+  "plant-pot": {
+    "uk": [
+      "горщик для рослин"
+    ],
+    "en": [
+      "plant pot"
+    ]
+  }
+}

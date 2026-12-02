@@ -1,6 +1,6 @@
 import { serializeSvg } from "./svg/index.js";
 
-export const STYLES = { outline: "outline" };
+export const STYLES = { outline: "outline", filled: "filled" };
 
 export const defaults = {
   color: "#ff4d6d",

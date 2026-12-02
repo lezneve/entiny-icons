@@ -49,11 +49,7 @@
   "arrow-up-down": {"uk":["стрілки вгору вниз"],"en":["arrow up down","sort"]},
   "move-up": {"uk":["перемістити вгору"],"en":["move up"]},
   "move-down": {"uk":["перемістити вниз"],"en":["move down"]},
-  "undo-arrow": {"uk":["скасувати","оновити проти годинникової"],"en":["undo","refresh ccw"]},
-  "rotate-left": {"uk":["повернути вліво"],"en":["rotate left"]},
-  "rotate-right": {"uk":["повернути вправо"],"en":["rotate right"]},
   "rollback-undo": {"uk":["відкат"],"en":["rollback","revert"]},
-  "retry-loop": {"uk":["повторна спроба"],"en":["retry","loop"]},
   "step-over": {"uk":["крок через"],"en":["step over","debug"]},
   "step-into": {"uk":["крок всередину"],"en":["step into","debug"]},
   "step-out": {"uk":["крок назовні"],"en":["step out","debug"]},
@@ -61,5 +57,7 @@
   "arrow-big-up": {"uk":["велика стрілка вгору","широка стрілка","вгору"],"en":["arrow big up","fat arrow","up","arrow-fat-up","arrow fat up"]},
   "arrow-big-down": {"uk":["велика стрілка вниз","широка стрілка","вниз"],"en":["arrow big down","fat arrow","down","arrow-fat-down","arrow fat down"]},
   "arrow-big-left": {"uk":["велика стрілка вліво","широка стрілка","вліво"],"en":["arrow big left","fat arrow","left","arrow-fat-left","arrow fat left"]},
-  "arrow-big-right": {"uk":["велика стрілка вправо","широка стрілка","вправо"],"en":["arrow big right","fat arrow","right","arrow-fat-right","arrow fat right"]}
+  "arrow-big-right": {"uk":["велика стрілка вправо","широка стрілка","вправо"],"en":["arrow big right","fat arrow","right","arrow-fat-right","arrow fat right"]},
+  "rotate-left": {"uk":["повернути вліво","стрілка вліво","скасувати"],"en":["rotate left","left","undo"]},
+  "rotate-right": {"uk":["повернути вправо","стрілка вправо","повторити"],"en":["rotate right","right","retry"]}
 }

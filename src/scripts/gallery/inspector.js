@@ -1,5 +1,5 @@
 import { categoryLabels } from "../../lib/catalog.js";
-import { getUnpackedIcon, renderIconElement, renderIconSource } from "../../lib/pack.js";
+import { getUnpackedIcon, hasStyle, renderIconElement, renderIconSource } from "../../lib/pack.js";
 
 const $ = (s) => document.querySelector(s);
 
@@ -8,6 +8,7 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
   const stageArt = $("#stage-art");
   const workbench = $(".workbench");
   const loadStatus = $("#load-status");
+  const stylesField = $(".preview-tools .styles");
   const size = $("#size");
   const sizeValue = $("#size-value");
   const stroke = $("#stroke");
@@ -25,6 +26,7 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
   const stacked = matchMedia("(max-width: 860px)");
 
   let selected = null;
+  let currentStyle = "outline";
   let request = 0;
   let usesStroke = true;
   let strokeDefault = "1.5";
@@ -45,7 +47,7 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
       size: Number(size.value),
       ...(usesStroke && strokeTouched ? { strokeWidth: Number(stroke.value) } : {}),
     };
-    return renderIconSource(selected.name, opts) ?? fallbackSvg;
+    return renderIconSource(selected.name, opts, currentStyle) ?? fallbackSvg;
   };
 
   const refreshDownload = () => {
@@ -73,11 +75,17 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
     (stacked.matches ? dialog : detail).append(detailContent);
   };
 
-  const open = async (icon) => {
+  const open = async (icon, preferredStyle = currentStyle) => {
     selected = icon;
-    onSyncUrl(icon);
+    const hasFilled = hasStyle(icon.name, "filled");
+    currentStyle = preferredStyle === "filled" && hasFilled ? "filled" : "outline";
+    stylesField.hidden = !hasFilled;
+    const activeRadio = stylesField.querySelector(`[value="${currentStyle}"]`);
+    if (activeRadio) activeRadio.checked = true;
+
+    onSyncUrl(icon, currentStyle);
     const id = ++request;
-    const url = `/outline/${icon.name}.svg`;
+    const url = `/${currentStyle}/${icon.name}.svg`;
 
     iconName.textContent = icon.name;
     $("#file-name").textContent = url.slice(1);
@@ -91,11 +99,11 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
         return tag;
       })
     );
-    download.download = `${icon.name}.svg`;
-    $("#edit-icon").href = `/editor?${new URLSearchParams({ icon: icon.name, style: "outline" })}`;
+    download.download = currentStyle === "filled" ? `${icon.name}-filled.svg` : `${icon.name}.svg`;
+    $("#edit-icon").href = `/editor?${new URLSearchParams({ icon: icon.name, style: currentStyle })}`;
 
-    const unpacked = getUnpackedIcon(icon.name);
-    let svg = unpacked ? renderIconElement(icon.name) : null;
+    const unpacked = getUnpackedIcon(icon.name, currentStyle);
+    let svg = unpacked ? renderIconElement(icon.name, {}, currentStyle) : null;
     fallbackSvg = "";
 
     if (svg) {
@@ -164,6 +172,9 @@ export function createInspector(i18n, { onTagClick, onCategoryClick, onSyncUrl }
     if (selected) refreshDownload();
   });
   $(".surfaces").addEventListener("change", (e) => { stage.dataset.surface = e.target.value; });
+  stylesField.addEventListener("change", (e) => {
+    if (selected) open(selected, e.target.value);
+  });
   $("#toggle-guides").addEventListener("click", (e) => {
     const btn = e.currentTarget;
     const on = btn.getAttribute("aria-pressed") === "false";

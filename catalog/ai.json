@@ -1,23 +1,363 @@
 {
-  "ai-translation": {"uk":["ai та переклад","штучний інтелект"],"en":["ai translation"]},
-  "ai-providers": {"uk":["ai-провайдери","моделі"],"en":["ai providers"]},
-  "ai-editor": {"uk":["ai-редактор","олівець"],"en":["ai editor"]},
-  "ai-summary": {"uk":["ai-резюме","підсумок"],"en":["ai summary","ai","summarize","text"]},
-  "add-provider": {"uk":["додати провайдера","ai"],"en":["add provider"]},
-  "translator": {"uk":["перекладач","переклад"],"en":["translator"]},
-  "translation-target": {"uk":["цільова мова","мова перекладу"],"en":["translation target"]},
-  "translation-outgoing": {"uk":["мова вихідних повідомлень","переклад"],"en":["translation outgoing"]},
-  "translation-exclude": {"uk":["не перекладати","винятки"],"en":["translation exclude"]},
-  "translation-provider": {"uk":["провайдер перекладу"],"en":["translation provider"]},
-  "sparkles": {"uk":["іскри","ші"],"en":["sparkles","ai","magic","generate","stars"]},
-  "wand": {"uk":["чарівна паличка"],"en":["wand","magic","auto","magic wand","ai"]},
-  "bot-command": {"uk":["команда бота"],"en":["bot command","slash"]},
-  "mini-app": {"uk":["міні-застосунок"],"en":["mini app","web app"]},
-  "atom": {"uk":["атом","наука"],"en":["atom","science"]},
-  "dna": {"uk":["ДНК","біологія"],"en":["DNA","biology"]},
-  "microscope": {"uk":["мікроскоп","дослідження"],"en":["microscope","research"]},
-  "telescope": {"uk":["телескоп","астрономія"],"en":["telescope","astronomy"]},
-  "sparkles-ai": {"uk":["іскри ші"],"en":["sparkles","ai"]},
-  "brain-circuit": {"uk":["нейромережа"],"en":["brain","ai"]},
-  "grid-sparkle": {"uk":["сітка ші","асистент","розумна сітка","генерація"],"en":["grid sparkle","ai grid","magic grid","apps ai"]}
+  "model-training": {
+    "uk": [
+      "навчання моделі",
+      "тренування ai"
+    ],
+    "en": [
+      "model training",
+      "training"
+    ]
+  },
+  "prompt-template": {
+    "uk": [
+      "шаблон промпту",
+      "інструкція для ai"
+    ],
+    "en": [
+      "prompt template",
+      "prompt"
+    ]
+  },
+  "model-weights": {
+    "uk": [
+      "ваги моделі",
+      "параметри моделі"
+    ],
+    "en": [
+      "model weights",
+      "parameters"
+    ]
+  },
+  "token-window": {
+    "uk": [
+      "контекстне вікно",
+      "токени"
+    ],
+    "en": [
+      "token window",
+      "context window"
+    ]
+  },
+  "inference": {
+    "uk": [
+      "інференс",
+      "запуск моделі"
+    ],
+    "en": [
+      "inference",
+      "model execution"
+    ]
+  },
+  "ai-dataset": {
+    "uk": [
+      "набір даних для ai",
+      "навчальні дані"
+    ],
+    "en": [
+      "ai dataset",
+      "training data"
+    ]
+  },
+  "model-compare": {
+    "uk": [
+      "порівняння моделей",
+      "ai моделі"
+    ],
+    "en": [
+      "model compare",
+      "compare ai"
+    ]
+  },
+  "temperature-control": {
+    "uk": [
+      "температура генерації",
+      "налаштування моделі"
+    ],
+    "en": [
+      "temperature control",
+      "sampling"
+    ]
+  },
+  "agent-workflow": {
+    "uk": [
+      "робочий процес агента",
+      "ai агент"
+    ],
+    "en": [
+      "agent workflow",
+      "ai agent"
+    ]
+  },
+  "content-moderation": {
+    "uk": [
+      "модерація контенту",
+      "перевірка ai"
+    ],
+    "en": [
+      "content moderation",
+      "ai moderation"
+    ]
+  },
+  "ai-translation": {
+    "uk": [
+      "ai та переклад",
+      "штучний інтелект"
+    ],
+    "en": [
+      "ai translation"
+    ]
+  },
+  "ai-providers": {
+    "uk": [
+      "ai-провайдери",
+      "моделі"
+    ],
+    "en": [
+      "ai providers"
+    ]
+  },
+  "ai-editor": {
+    "uk": [
+      "ai-редактор",
+      "олівець"
+    ],
+    "en": [
+      "ai editor"
+    ]
+  },
+  "ai-summary": {
+    "uk": [
+      "ai-резюме",
+      "підсумок"
+    ],
+    "en": [
+      "ai summary",
+      "ai",
+      "summarize",
+      "text"
+    ]
+  },
+  "add-provider": {
+    "uk": [
+      "додати провайдера",
+      "ai"
+    ],
+    "en": [
+      "add provider"
+    ]
+  },
+  "translator": {
+    "uk": [
+      "перекладач",
+      "переклад"
+    ],
+    "en": [
+      "translator"
+    ]
+  },
+  "translation-target": {
+    "uk": [
+      "цільова мова",
+      "мова перекладу"
+    ],
+    "en": [
+      "translation target"
+    ]
+  },
+  "translation-outgoing": {
+    "uk": [
+      "мова вихідних повідомлень",
+      "переклад"
+    ],
+    "en": [
+      "translation outgoing"
+    ]
+  },
+  "translation-exclude": {
+    "uk": [
+      "не перекладати",
+      "винятки"
+    ],
+    "en": [
+      "translation exclude"
+    ]
+  },
+  "translation-provider": {
+    "uk": [
+      "провайдер перекладу"
+    ],
+    "en": [
+      "translation provider"
+    ]
+  },
+  "sparkles": {
+    "uk": [
+      "іскри",
+      "ші"
+    ],
+    "en": [
+      "sparkles",
+      "ai",
+      "magic",
+      "generate",
+      "stars"
+    ]
+  },
+  "wand": {
+    "uk": [
+      "чарівна паличка"
+    ],
+    "en": [
+      "wand",
+      "magic",
+      "auto",
+      "magic wand",
+      "ai"
+    ]
+  },
+  "bot-command": {
+    "uk": [
+      "команда бота"
+    ],
+    "en": [
+      "bot command",
+      "slash"
+    ]
+  },
+  "mini-app": {
+    "uk": [
+      "міні-застосунок"
+    ],
+    "en": [
+      "mini app",
+      "web app"
+    ]
+  },
+  "sparkles-ai": {
+    "uk": [
+      "іскри ші"
+    ],
+    "en": [
+      "sparkles",
+      "ai"
+    ]
+  },
+  "brain-circuit": {
+    "uk": [
+      "нейромережа"
+    ],
+    "en": [
+      "brain",
+      "ai"
+    ]
+  },
+  "grid-sparkle": {
+    "uk": [
+      "сітка ші",
+      "асистент",
+      "розумна сітка",
+      "генерація"
+    ],
+    "en": [
+      "grid sparkle",
+      "ai grid",
+      "magic grid",
+      "apps ai"
+    ]
+  },
+  "tool-call": {
+    "uk": [
+      "виклик інструмента"
+    ],
+    "en": [
+      "tool call"
+    ]
+  },
+  "embedding-vector": {
+    "uk": [
+      "векторне подання"
+    ],
+    "en": [
+      "embedding vector"
+    ]
+  },
+  "reranker": {
+    "uk": [
+      "переранжування"
+    ],
+    "en": [
+      "reranker"
+    ]
+  },
+  "evaluation-suite": {
+    "uk": [
+      "набір оцінювання"
+    ],
+    "en": [
+      "evaluation suite"
+    ]
+  },
+  "batch-inference": {
+    "uk": [
+      "пакетне виведення"
+    ],
+    "en": [
+      "batch inference"
+    ]
+  },
+  "model-router": {
+    "uk": [
+      "маршрутизатор моделей"
+    ],
+    "en": [
+      "model router"
+    ]
+  },
+  "safety-guardrail": {
+    "uk": [
+      "захисний бар'єр ШІ"
+    ],
+    "en": [
+      "safety guardrail"
+    ]
+  },
+  "tokenizer": {
+    "uk": [
+      "токенізатор"
+    ],
+    "en": [
+      "tokenizer"
+    ]
+  },
+  "knowledge-graph": {
+    "uk": [
+      "граф знань"
+    ],
+    "en": [
+      "knowledge graph"
+    ]
+  },
+  "context-cache": {
+    "uk": [
+      "кеш контексту"
+    ],
+    "en": [
+      "context cache"
+    ]
+  },
+  "ai-slop": {
+    "uk": [
+      "ші слоп",
+      "нейросміття",
+      "слоп",
+      "робот"
+    ],
+    "en": [
+      "ai slop",
+      "slop",
+      "ai",
+      "bot"
+    ]
+  }
 }

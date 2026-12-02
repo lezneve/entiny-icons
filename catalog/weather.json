@@ -1,0 +1,488 @@
+{
+  "aurora": {
+    "uk": [
+      "полярне сяйво",
+      "аврора"
+    ],
+    "en": [
+      "aurora",
+      "northern lights"
+    ]
+  },
+  "hail": {
+    "uk": [
+      "град",
+      "градопад"
+    ],
+    "en": [
+      "hail",
+      "hailstones"
+    ]
+  },
+  "heatwave": {
+    "uk": [
+      "спека",
+      "теплова хвиля"
+    ],
+    "en": [
+      "heatwave",
+      "hot weather"
+    ]
+  },
+  "frost": {
+    "uk": [
+      "іній",
+      "мороз"
+    ],
+    "en": [
+      "frost",
+      "hoarfrost"
+    ]
+  },
+  "dew": {
+    "uk": [
+      "роса",
+      "краплі роси"
+    ],
+    "en": [
+      "dew",
+      "dewdrop"
+    ]
+  },
+  "solar-eclipse": {
+    "uk": [
+      "сонячне затемнення",
+      "астрономія"
+    ],
+    "en": [
+      "solar eclipse",
+      "eclipse"
+    ]
+  },
+  "meteor-shower": {
+    "uk": [
+      "метеорний дощ",
+      "зорепад"
+    ],
+    "en": [
+      "meteor shower",
+      "shooting stars"
+    ]
+  },
+  "barometer": {
+    "uk": [
+      "барометр",
+      "атмосферний тиск"
+    ],
+    "en": [
+      "barometer",
+      "air pressure"
+    ]
+  },
+  "wind-vane": {
+    "uk": [
+      "флюгер",
+      "напрямок вітру"
+    ],
+    "en": [
+      "wind vane",
+      "wind direction"
+    ]
+  },
+  "weather-station": {
+    "uk": [
+      "метеостанція",
+      "погодні вимірювання"
+    ],
+    "en": [
+      "weather station",
+      "weather sensor"
+    ]
+  },
+  "cloud": {
+    "uk": [
+      "хмара",
+      "погода"
+    ],
+    "en": [
+      "cloud",
+      "sync",
+      "weather"
+    ]
+  },
+  "cloud-add": {
+    "uk": [
+      "додати в хмару",
+      "хмара"
+    ],
+    "en": [
+      "add to cloud",
+      "cloud"
+    ]
+  },
+  "cloud-check": {
+    "uk": [
+      "хмара готово"
+    ],
+    "en": [
+      "cloud check",
+      "synced"
+    ]
+  },
+  "cloud-download": {
+    "uk": [
+      "хмара завантажити"
+    ],
+    "en": [
+      "cloud download",
+      "restore"
+    ]
+  },
+  "cloud-drizzle": {
+    "uk": [
+      "мряка",
+      "дрібний дощ"
+    ],
+    "en": [
+      "drizzle",
+      "light rain"
+    ]
+  },
+  "cloud-fog": {
+    "uk": [
+      "туман",
+      "хмара"
+    ],
+    "en": [
+      "fog",
+      "mist"
+    ]
+  },
+  "cloud-lightning": {
+    "uk": [
+      "гроза",
+      "блискавка"
+    ],
+    "en": [
+      "thunderstorm",
+      "lightning"
+    ]
+  },
+  "cloud-moon": {
+    "uk": [
+      "хмарно вночі"
+    ],
+    "en": [
+      "cloudy night",
+      "cloud moon"
+    ]
+  },
+  "cloud-off": {
+    "uk": [
+      "хмара вимкнена",
+      "синхронізація"
+    ],
+    "en": [
+      "cloud off"
+    ]
+  },
+  "cloud-rain": {
+    "uk": [
+      "дощ"
+    ],
+    "en": [
+      "rain",
+      "weather"
+    ]
+  },
+  "cloud-rain-wind": {
+    "uk": [
+      "злива з вітром"
+    ],
+    "en": [
+      "storm",
+      "wind"
+    ]
+  },
+  "cloud-snow": {
+    "uk": [
+      "сніг",
+      "хмара"
+    ],
+    "en": [
+      "snow",
+      "snowfall"
+    ]
+  },
+  "cloud-sun": {
+    "uk": [
+      "сонце",
+      "хмарно"
+    ],
+    "en": [
+      "sunny",
+      "partly cloudy"
+    ]
+  },
+  "cloud-sync": {
+    "uk": [
+      "хмарна синхронізація"
+    ],
+    "en": [
+      "cloud sync"
+    ]
+  },
+  "cloud-upload": {
+    "uk": [
+      "хмара вивантажити"
+    ],
+    "en": [
+      "cloud upload",
+      "backup",
+      "sync"
+    ]
+  },
+  "cloud-x": {
+    "uk": [
+      "помилка хмари",
+      "хмара"
+    ],
+    "en": [
+      "cloud error",
+      "cloud failed"
+    ]
+  },
+  "moon": {
+    "uk": [
+      "місяць",
+      "темна тема",
+      "ніч"
+    ],
+    "en": [
+      "moon",
+      "dark mode",
+      "night",
+      "theme"
+    ]
+  },
+  "moon-crescent": {
+    "uk": [
+      "фаза місяця",
+      "молодий місяць"
+    ],
+    "en": [
+      "crescent moon",
+      "moon phase"
+    ]
+  },
+  "moon-gibbous": {
+    "uk": [
+      "фаза місяця",
+      "місяць"
+    ],
+    "en": [
+      "gibbous moon",
+      "moon phase"
+    ]
+  },
+  "moon-quarter": {
+    "uk": [
+      "чверть місяця",
+      "фаза місяця"
+    ],
+    "en": [
+      "first quarter moon",
+      "moon phase"
+    ]
+  },
+  "moon-star": {
+    "uk": [
+      "місяць і зірка",
+      "ніч"
+    ],
+    "en": [
+      "moon and star",
+      "night"
+    ]
+  },
+  "rainbow": {
+    "uk": [
+      "веселка"
+    ],
+    "en": [
+      "rainbow",
+      "weather"
+    ]
+  },
+  "snowflake": {
+    "uk": [
+      "сніжинка"
+    ],
+    "en": [
+      "snowflake",
+      "winter",
+      "cold"
+    ]
+  },
+  "sun": {
+    "uk": [
+      "сонце",
+      "погода",
+      "датчик світла"
+    ],
+    "en": [
+      "sun",
+      "lux",
+      "light sensor"
+    ]
+  },
+  "sun-dim": {
+    "uk": [
+      "низька яскравість"
+    ],
+    "en": [
+      "dim",
+      "brightness"
+    ]
+  },
+  "sunrise": {
+    "uk": [
+      "схід сонця",
+      "світанок"
+    ],
+    "en": [
+      "sunrise",
+      "morning",
+      "weather"
+    ]
+  },
+  "sunset": {
+    "uk": [
+      "захід сонця",
+      "вечір"
+    ],
+    "en": [
+      "sunset",
+      "dusk"
+    ]
+  },
+  "thermometer": {
+    "uk": [
+      "термометр"
+    ],
+    "en": [
+      "thermometer",
+      "temperature"
+    ]
+  },
+  "tornado": {
+    "uk": [
+      "торнадо",
+      "вихор"
+    ],
+    "en": [
+      "tornado",
+      "twister"
+    ]
+  },
+  "umbrella": {
+    "uk": [
+      "парасоля"
+    ],
+    "en": [
+      "umbrella",
+      "rain",
+      "weather"
+    ]
+  },
+  "wind": {
+    "uk": [
+      "вітер"
+    ],
+    "en": [
+      "wind",
+      "weather",
+      "breeze"
+    ]
+  },
+  "rain-gauge": {
+    "uk": [
+      "дощомір"
+    ],
+    "en": [
+      "rain gauge"
+    ]
+  },
+  "hygrometer": {
+    "uk": [
+      "гігрометр"
+    ],
+    "en": [
+      "hygrometer"
+    ]
+  },
+  "weather-balloon": {
+    "uk": [
+      "метеорологічна куля"
+    ],
+    "en": [
+      "weather balloon"
+    ]
+  },
+  "lightning-rod": {
+    "uk": [
+      "блискавковідвід"
+    ],
+    "en": [
+      "lightning rod"
+    ]
+  },
+  "dust-devil": {
+    "uk": [
+      "пиловий вихор"
+    ],
+    "en": [
+      "dust devil"
+    ]
+  },
+  "funnel-cloud": {
+    "uk": [
+      "воронкоподібна хмара"
+    ],
+    "en": [
+      "funnel cloud"
+    ]
+  },
+  "wind-chill": {
+    "uk": [
+      "відчутна температура"
+    ],
+    "en": [
+      "wind chill"
+    ]
+  },
+  "cloud-ceiling": {
+    "uk": [
+      "висота хмар"
+    ],
+    "en": [
+      "cloud ceiling"
+    ]
+  },
+  "rain-shadow": {
+    "uk": [
+      "дощова тінь"
+    ],
+    "en": [
+      "rain shadow"
+    ]
+  },
+  "frost-window": {
+    "uk": [
+      "вікно з інеєм"
+    ],
+    "en": [
+      "frosted window"
+    ]
+  }
+}

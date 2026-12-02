@@ -1,0 +1,899 @@
+{
+  "tea-bag": {
+    "uk": [
+      "чайний пакетик",
+      "чай"
+    ],
+    "en": [
+      "tea bag",
+      "tea"
+    ]
+  },
+  "smoothie": {
+    "uk": [
+      "смузі",
+      "фруктовий напій"
+    ],
+    "en": [
+      "smoothie",
+      "fruit drink"
+    ]
+  },
+  "milkshake": {
+    "uk": [
+      "молочний коктейль",
+      "шейк"
+    ],
+    "en": [
+      "milkshake",
+      "shake"
+    ]
+  },
+  "lemonade": {
+    "uk": [
+      "лимонад",
+      "лимонний напій"
+    ],
+    "en": [
+      "lemonade",
+      "citrus drink"
+    ]
+  },
+  "water-bottle": {
+    "uk": [
+      "пляшка води",
+      "питна вода"
+    ],
+    "en": [
+      "water bottle",
+      "drinking water"
+    ]
+  },
+  "hot-chocolate": {
+    "uk": [
+      "гарячий шоколад",
+      "какао"
+    ],
+    "en": [
+      "hot chocolate",
+      "cocoa"
+    ]
+  },
+  "coconut-water": {
+    "uk": [
+      "кокосова вода",
+      "кокос"
+    ],
+    "en": [
+      "coconut water",
+      "coconut"
+    ]
+  },
+  "soda-can": {
+    "uk": [
+      "банка газованого напою",
+      "лимонад"
+    ],
+    "en": [
+      "soda can",
+      "soft drink"
+    ]
+  },
+  "sake": {
+    "uk": [
+      "саке",
+      "рисове вино"
+    ],
+    "en": [
+      "sake",
+      "rice wine"
+    ]
+  },
+  "espresso-machine": {
+    "uk": [
+      "кавова машина",
+      "еспресо"
+    ],
+    "en": [
+      "espresso machine",
+      "coffee maker"
+    ]
+  },
+  "asparagus": {
+    "uk": [
+      "спаржа",
+      "овочі"
+    ],
+    "en": [
+      "asparagus",
+      "vegetable"
+    ]
+  },
+  "carrot": {
+    "uk": [
+      "морква",
+      "овочі"
+    ],
+    "en": [
+      "carrot",
+      "vegetable"
+    ]
+  },
+  "cucumber": {
+    "uk": [
+      "огірок",
+      "овочі"
+    ],
+    "en": [
+      "cucumber",
+      "vegetable"
+    ]
+  },
+  "eggplant": {
+    "uk": [
+      "баклажан",
+      "овочі"
+    ],
+    "en": [
+      "eggplant",
+      "aubergine"
+    ]
+  },
+  "garlic": {
+    "uk": [
+      "часник",
+      "овочі"
+    ],
+    "en": [
+      "garlic",
+      "vegetable"
+    ]
+  },
+  "onion": {
+    "uk": [
+      "цибуля",
+      "овочі"
+    ],
+    "en": [
+      "onion",
+      "vegetable"
+    ]
+  },
+  "pepper": {
+    "uk": [
+      "перець",
+      "овочі"
+    ],
+    "en": [
+      "pepper",
+      "bell pepper"
+    ]
+  },
+  "pumpkin": {
+    "uk": [
+      "гарбуз",
+      "овочі"
+    ],
+    "en": [
+      "pumpkin",
+      "squash"
+    ]
+  },
+  "potato": {
+    "uk": [
+      "картопля",
+      "овочі"
+    ],
+    "en": [
+      "potato",
+      "vegetable"
+    ]
+  },
+  "corn": {
+    "uk": [
+      "кукурудза",
+      "качан"
+    ],
+    "en": [
+      "corn",
+      "maize"
+    ]
+  },
+  "dumplings": {
+    "uk": [
+      "вареники",
+      "пельмені",
+      "дамплінги"
+    ],
+    "en": [
+      "dumplings",
+      "potstickers"
+    ]
+  },
+  "hot-dog": {
+    "uk": [
+      "хот-дог",
+      "сосиска в тісті"
+    ],
+    "en": [
+      "hot dog",
+      "sausage roll"
+    ]
+  },
+  "ramen": {
+    "uk": [
+      "рамен",
+      "локшина"
+    ],
+    "en": [
+      "ramen",
+      "noodles"
+    ]
+  },
+  "sushi": {
+    "uk": [
+      "суші",
+      "рисова страва"
+    ],
+    "en": [
+      "sushi",
+      "nigiri"
+    ]
+  },
+  "pancakes": {
+    "uk": [
+      "млинці",
+      "панкейки"
+    ],
+    "en": [
+      "pancakes",
+      "stack"
+    ]
+  },
+  "salad": {
+    "uk": [
+      "салат",
+      "зелень"
+    ],
+    "en": [
+      "salad",
+      "greens"
+    ]
+  },
+  "waffle": {
+    "uk": [
+      "вафля",
+      "вафлі"
+    ],
+    "en": [
+      "waffle",
+      "waffles"
+    ]
+  },
+  "taco": {
+    "uk": [
+      "тако",
+      "мексиканська їжа"
+    ],
+    "en": [
+      "taco",
+      "mexican food"
+    ]
+  },
+  "sandwich": {
+    "uk": [
+      "сендвіч",
+      "бутерброд"
+    ],
+    "en": [
+      "sandwich",
+      "sub"
+    ]
+  },
+  "honey-jar": {
+    "uk": [
+      "банка меду",
+      "мед"
+    ],
+    "en": [
+      "honey jar",
+      "honey"
+    ]
+  },
+  "apple": {
+    "uk": [
+      "яблуко",
+      "їжа"
+    ],
+    "en": [
+      "apple",
+      "food",
+      "emoji"
+    ]
+  },
+  "avocado": {
+    "uk": [
+      "авокадо",
+      "фрукт"
+    ],
+    "en": [
+      "avocado",
+      "fruit"
+    ]
+  },
+  "baguette": {
+    "uk": [
+      "багет",
+      "хліб"
+    ],
+    "en": [
+      "baguette",
+      "bread"
+    ]
+  },
+  "banana": {
+    "uk": [
+      "банан",
+      "фрукт"
+    ],
+    "en": [
+      "banana",
+      "fruit"
+    ]
+  },
+  "beer": {
+    "uk": [
+      "пиво",
+      "кухоль"
+    ],
+    "en": [
+      "beer",
+      "drink",
+      "mug"
+    ]
+  },
+  "bread": {
+    "uk": [
+      "хліб",
+      "тост"
+    ],
+    "en": [
+      "bread",
+      "toast"
+    ]
+  },
+  "broccoli": {
+    "uk": [
+      "броколі",
+      "овочі"
+    ],
+    "en": [
+      "broccoli",
+      "vegetable"
+    ]
+  },
+  "burger": {
+    "uk": [
+      "бургер",
+      "фастфуд"
+    ],
+    "en": [
+      "burger",
+      "fast food"
+    ]
+  },
+  "cake": {
+    "uk": [
+      "торт",
+      "день народження"
+    ],
+    "en": [
+      "cake",
+      "birthday"
+    ]
+  },
+  "cake-slice": {
+    "uk": [
+      "торт",
+      "десерт"
+    ],
+    "en": [
+      "cake",
+      "slice"
+    ]
+  },
+  "candy": {
+    "uk": [
+      "цукерка",
+      "солодощі"
+    ],
+    "en": [
+      "candy",
+      "sweets"
+    ]
+  },
+  "cheese": {
+    "uk": [
+      "сир",
+      "шматок сиру"
+    ],
+    "en": [
+      "cheese",
+      "wedge"
+    ]
+  },
+  "cherry": {
+    "uk": [
+      "вишня",
+      "черешня"
+    ],
+    "en": [
+      "cherry",
+      "cherries"
+    ]
+  },
+  "chocolate-bar": {
+    "uk": [
+      "шоколад",
+      "плитка"
+    ],
+    "en": [
+      "chocolate",
+      "candy bar"
+    ]
+  },
+  "citrus": {
+    "uk": [
+      "цитрус",
+      "апельсин",
+      "лимон"
+    ],
+    "en": [
+      "citrus",
+      "orange",
+      "lemon"
+    ]
+  },
+  "cocktail": {
+    "uk": [
+      "коктейль",
+      "мартіні"
+    ],
+    "en": [
+      "cocktail",
+      "martini"
+    ]
+  },
+  "coffee": {
+    "uk": [
+      "кава",
+      "їжа",
+      "чашка"
+    ],
+    "en": [
+      "coffee",
+      "food",
+      "cup"
+    ]
+  },
+  "coffee-bean": {
+    "uk": [
+      "кавове зерно",
+      "кава"
+    ],
+    "en": [
+      "coffee bean",
+      "coffee"
+    ]
+  },
+  "croissant": {
+    "uk": [
+      "круасан",
+      "випічка"
+    ],
+    "en": [
+      "croissant",
+      "pastry"
+    ]
+  },
+  "cupcake": {
+    "uk": [
+      "капкейк",
+      "кекс"
+    ],
+    "en": [
+      "cupcake",
+      "muffin"
+    ]
+  },
+  "donut": {
+    "uk": [
+      "пончик",
+      "десерт"
+    ],
+    "en": [
+      "donut",
+      "doughnut"
+    ]
+  },
+  "egg": {
+    "uk": [
+      "яйце",
+      "їжа"
+    ],
+    "en": [
+      "egg",
+      "food"
+    ]
+  },
+  "fries": {
+    "uk": [
+      "картопля фрі",
+      "фастфуд"
+    ],
+    "en": [
+      "fries",
+      "chips"
+    ]
+  },
+  "grapes": {
+    "uk": [
+      "виноград",
+      "фрукти"
+    ],
+    "en": [
+      "grapes",
+      "fruit"
+    ]
+  },
+  "ice-cream": {
+    "uk": [
+      "морозиво"
+    ],
+    "en": [
+      "ice cream",
+      "food"
+    ]
+  },
+  "juice-box": {
+    "uk": [
+      "сік",
+      "пакет соку"
+    ],
+    "en": [
+      "juice box",
+      "drink"
+    ]
+  },
+  "lollipop": {
+    "uk": [
+      "льодяник",
+      "цукерка"
+    ],
+    "en": [
+      "lollipop",
+      "candy"
+    ]
+  },
+  "milk": {
+    "uk": [
+      "молоко",
+      "пакет молока"
+    ],
+    "en": [
+      "milk",
+      "carton"
+    ]
+  },
+  "peanut": {
+    "uk": [
+      "арахіс",
+      "горіх"
+    ],
+    "en": [
+      "peanut",
+      "nut"
+    ]
+  },
+  "pear": {
+    "uk": [
+      "груша",
+      "фрукт"
+    ],
+    "en": [
+      "pear",
+      "fruit"
+    ]
+  },
+  "pizza": {
+    "uk": [
+      "піца",
+      "шматок"
+    ],
+    "en": [
+      "pizza",
+      "slice"
+    ]
+  },
+  "popcorn": {
+    "uk": [
+      "попкорн",
+      "кіно"
+    ],
+    "en": [
+      "popcorn",
+      "movie snack"
+    ]
+  },
+  "popsicle": {
+    "uk": [
+      "морозиво на паличці",
+      "ескімо"
+    ],
+    "en": [
+      "popsicle",
+      "ice lolly"
+    ]
+  },
+  "soda": {
+    "uk": [
+      "газування",
+      "напій"
+    ],
+    "en": [
+      "soda",
+      "drink"
+    ]
+  },
+  "strawberry": {
+    "uk": [
+      "полуниця",
+      "ягода"
+    ],
+    "en": [
+      "strawberry",
+      "berry"
+    ]
+  },
+  "tomato": {
+    "uk": [
+      "помідор",
+      "овочі"
+    ],
+    "en": [
+      "tomato",
+      "vegetable"
+    ]
+  },
+  "watermelon": {
+    "uk": [
+      "кавун",
+      "фрукт"
+    ],
+    "en": [
+      "watermelon",
+      "fruit"
+    ]
+  },
+  "wheat": {
+    "uk": [
+      "пшениця",
+      "колос"
+    ],
+    "en": [
+      "wheat",
+      "grain"
+    ]
+  },
+  "wine": {
+    "uk": [
+      "вино",
+      "келих"
+    ],
+    "en": [
+      "wine",
+      "glass",
+      "drink"
+    ]
+  },
+  "cutting-board": {
+    "uk": [
+      "дошка для нарізання"
+    ],
+    "en": [
+      "cutting board"
+    ]
+  },
+  "colander": {
+    "uk": [
+      "друшляк"
+    ],
+    "en": [
+      "colander"
+    ]
+  },
+  "grater": {
+    "uk": [
+      "терка"
+    ],
+    "en": [
+      "grater"
+    ]
+  },
+  "ladle": {
+    "uk": [
+      "половник"
+    ],
+    "en": [
+      "ladle"
+    ]
+  },
+  "rolling-pin": {
+    "uk": [
+      "качалка"
+    ],
+    "en": [
+      "rolling pin"
+    ]
+  },
+  "oven-mitt": {
+    "uk": [
+      "рукавиця для духовки"
+    ],
+    "en": [
+      "oven mitt"
+    ]
+  },
+  "mixing-bowl": {
+    "uk": [
+      "миска для змішування"
+    ],
+    "en": [
+      "mixing bowl"
+    ]
+  },
+  "measuring-spoon": {
+    "uk": [
+      "мірна ложка"
+    ],
+    "en": [
+      "measuring spoon"
+    ]
+  },
+  "tea-strainer": {
+    "uk": [
+      "ситечко для чаю"
+    ],
+    "en": [
+      "tea strainer"
+    ]
+  },
+  "can-opener": {
+    "uk": [
+      "відкривачка для консервів"
+    ],
+    "en": [
+      "can opener"
+    ]
+  },
+  "pretzel": {
+    "uk": [
+      "крендель"
+    ],
+    "en": [
+      "pretzel"
+    ]
+  },
+  "bagel": {
+    "uk": [
+      "бублик"
+    ],
+    "en": [
+      "bagel"
+    ]
+  },
+  "lasagna": {
+    "uk": [
+      "лазання"
+    ],
+    "en": [
+      "lasagna"
+    ]
+  },
+  "burrito": {
+    "uk": [
+      "буріто"
+    ],
+    "en": [
+      "burrito"
+    ]
+  },
+  "falafel": {
+    "uk": [
+      "фалафель"
+    ],
+    "en": [
+      "falafel"
+    ]
+  },
+  "pita": {
+    "uk": [
+      "піта"
+    ],
+    "en": [
+      "pita bread"
+    ]
+  },
+  "muffin": {
+    "uk": [
+      "мафін"
+    ],
+    "en": [
+      "muffin"
+    ]
+  },
+  "macaron": {
+    "uk": [
+      "макарон"
+    ],
+    "en": [
+      "macaron"
+    ]
+  },
+  "pudding": {
+    "uk": [
+      "пудинг"
+    ],
+    "en": [
+      "pudding"
+    ]
+  },
+  "pomegranate": {
+    "uk": [
+      "гранат"
+    ],
+    "en": [
+      "pomegranate"
+    ]
+  },
+  "baking-tray": {
+    "uk": [
+      "деко для випікання"
+    ],
+    "en": [
+      "baking tray"
+    ]
+  },
+  "steamer-basket": {
+    "uk": [
+      "кошик-пароварка"
+    ],
+    "en": [
+      "steamer basket"
+    ]
+  },
+  "olive-oil-bottle": {
+    "uk": [
+      "пляшка оливкової олії"
+    ],
+    "en": [
+      "olive oil bottle"
+    ]
+  },
+  "sugar-bowl": {
+    "uk": [
+      "цукорниця"
+    ],
+    "en": [
+      "sugar bowl"
+    ]
+  },
+  "sourdough-starter": {
+    "uk": [
+      "закваска для хліба"
+    ],
+    "en": [
+      "sourdough starter"
+    ]
+  }
+}

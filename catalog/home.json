@@ -1,0 +1,404 @@
+{
+  "bookshelf": {
+    "uk": [
+      "книжкова полиця",
+      "книжкова шафа"
+    ],
+    "en": [
+      "bookshelf",
+      "bookcase"
+    ]
+  },
+  "ceiling-fan": {
+    "uk": [
+      "стельовий вентилятор",
+      "вентилятор"
+    ],
+    "en": [
+      "ceiling fan",
+      "fan"
+    ]
+  },
+  "curtain": {
+    "uk": [
+      "штори",
+      "занавіска"
+    ],
+    "en": [
+      "curtain",
+      "drapes"
+    ]
+  },
+  "dishwasher": {
+    "uk": [
+      "посудомийна машина",
+      "посуд"
+    ],
+    "en": [
+      "dishwasher",
+      "dishwashing"
+    ]
+  },
+  "fridge": {
+    "uk": [
+      "холодильник",
+      "морозильник"
+    ],
+    "en": [
+      "fridge",
+      "refrigerator"
+    ]
+  },
+  "iron": {
+    "uk": [
+      "праска",
+      "прасування"
+    ],
+    "en": [
+      "iron",
+      "clothes iron"
+    ]
+  },
+  "laundry-basket": {
+    "uk": [
+      "кошик для білизни",
+      "прання"
+    ],
+    "en": [
+      "laundry basket",
+      "hamper"
+    ]
+  },
+  "pillow": {
+    "uk": [
+      "подушка",
+      "сон"
+    ],
+    "en": [
+      "pillow",
+      "cushion"
+    ]
+  },
+  "toaster": {
+    "uk": [
+      "тостер",
+      "тост"
+    ],
+    "en": [
+      "toaster",
+      "toast"
+    ]
+  },
+  "vacuum-cleaner": {
+    "uk": [
+      "пилосос",
+      "прибирання"
+    ],
+    "en": [
+      "vacuum cleaner",
+      "hoover"
+    ]
+  },
+  "bathtub": {
+    "uk": [
+      "ванна",
+      "ванна кімната"
+    ],
+    "en": [
+      "bathtub",
+      "bathroom"
+    ]
+  },
+  "bed": {
+    "uk": [
+      "ліжко"
+    ],
+    "en": [
+      "bed",
+      "sleep"
+    ]
+  },
+  "chair": {
+    "uk": [
+      "стілець",
+      "меблі"
+    ],
+    "en": [
+      "chair",
+      "furniture"
+    ]
+  },
+  "cottage": {
+    "uk": [
+      "котедж",
+      "хатина"
+    ],
+    "en": [
+      "cottage",
+      "cabin"
+    ]
+  },
+  "door": {
+    "uk": [
+      "двері",
+      "вхід"
+    ],
+    "en": [
+      "door",
+      "entrance"
+    ]
+  },
+  "door-open": {
+    "uk": [
+      "відкриті двері"
+    ],
+    "en": [
+      "door open"
+    ]
+  },
+  "faucet": {
+    "uk": [
+      "кран",
+      "вода"
+    ],
+    "en": [
+      "faucet",
+      "tap"
+    ]
+  },
+  "grill": {
+    "uk": [
+      "мангал",
+      "гриль",
+      "барбекю"
+    ],
+    "en": [
+      "grill",
+      "barbecue"
+    ]
+  },
+  "house-check": {
+    "uk": [
+      "будинок перевірено"
+    ],
+    "en": [
+      "home check",
+      "house verified"
+    ]
+  },
+  "house-heart": {
+    "uk": [
+      "улюблений дім"
+    ],
+    "en": [
+      "favorite home",
+      "house heart"
+    ]
+  },
+  "house-minus": {
+    "uk": [
+      "прибрати будинок"
+    ],
+    "en": [
+      "home minus",
+      "house remove"
+    ]
+  },
+  "house-plus": {
+    "uk": [
+      "додати будинок"
+    ],
+    "en": [
+      "add home",
+      "house plus"
+    ]
+  },
+  "house-x": {
+    "uk": [
+      "видалити будинок"
+    ],
+    "en": [
+      "home delete",
+      "house x"
+    ]
+  },
+  "lamp": {
+    "uk": [
+      "лампа"
+    ],
+    "en": [
+      "lamp",
+      "light"
+    ]
+  },
+  "lamp-desk": {
+    "uk": [
+      "настільна лампа"
+    ],
+    "en": [
+      "lamp",
+      "desk"
+    ]
+  },
+  "oven": {
+    "uk": [
+      "духовка",
+      "плита",
+      "кухня"
+    ],
+    "en": [
+      "oven",
+      "stove",
+      "kitchen"
+    ]
+  },
+  "shower": {
+    "uk": [
+      "душ",
+      "ванна кімната"
+    ],
+    "en": [
+      "shower",
+      "bathroom"
+    ]
+  },
+  "sink": {
+    "uk": [
+      "раковина",
+      "умивальник"
+    ],
+    "en": [
+      "sink",
+      "basin"
+    ]
+  },
+  "sofa": {
+    "uk": [
+      "диван"
+    ],
+    "en": [
+      "sofa",
+      "couch",
+      "home"
+    ]
+  },
+  "spoon": {
+    "uk": [
+      "ложка",
+      "столові прилади"
+    ],
+    "en": [
+      "spoon",
+      "cutlery"
+    ]
+  },
+  "stool": {
+    "uk": [
+      "табурет",
+      "стілець"
+    ],
+    "en": [
+      "stool",
+      "seat"
+    ]
+  },
+  "wardrobe": {
+    "uk": [
+      "шафа",
+      "гардероб"
+    ],
+    "en": [
+      "wardrobe",
+      "closet"
+    ]
+  },
+  "washing-machine": {
+    "uk": [
+      "пральна машина"
+    ],
+    "en": [
+      "washing machine",
+      "laundry"
+    ]
+  },
+  "thermostat": {
+    "uk": [
+      "термостат"
+    ],
+    "en": [
+      "thermostat"
+    ]
+  },
+  "door-knocker": {
+    "uk": [
+      "дверний молоток"
+    ],
+    "en": [
+      "door knocker"
+    ]
+  },
+  "fireplace": {
+    "uk": [
+      "камін"
+    ],
+    "en": [
+      "fireplace"
+    ]
+  },
+  "radiator": {
+    "uk": [
+      "радіатор"
+    ],
+    "en": [
+      "radiator"
+    ]
+  },
+  "chimney": {
+    "uk": [
+      "димар"
+    ],
+    "en": [
+      "chimney"
+    ]
+  },
+  "mailbox": {
+    "uk": [
+      "поштова скринька"
+    ],
+    "en": [
+      "mailbox"
+    ]
+  },
+  "curtain-rod": {
+    "uk": [
+      "штори на карнизі"
+    ],
+    "en": [
+      "curtain rod"
+    ]
+  },
+  "coat-rack": {
+    "uk": [
+      "вішак-стійка"
+    ],
+    "en": [
+      "coat rack"
+    ]
+  },
+  "clothesline": {
+    "uk": [
+      "мотузка для білизни"
+    ],
+    "en": [
+      "clothesline"
+    ]
+  },
+  "fireplace-poker": {
+    "uk": [
+      "камінний гачок"
+    ],
+    "en": [
+      "fireplace poker"
+    ]
+  }
+}

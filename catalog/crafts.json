@@ -1,0 +1,82 @@
+{
+  "sewing-machine": {
+    "uk": [
+      "швейна машина"
+    ],
+    "en": [
+      "sewing machine"
+    ]
+  },
+  "embroidery-hoop": {
+    "uk": [
+      "п'яльця"
+    ],
+    "en": [
+      "embroidery hoop"
+    ]
+  },
+  "knitting-needles": {
+    "uk": [
+      "спиці"
+    ],
+    "en": [
+      "knitting needles"
+    ]
+  },
+  "crochet-hook": {
+    "uk": [
+      "гачок для в'язання"
+    ],
+    "en": [
+      "crochet hook"
+    ]
+  },
+  "yarn-ball": {
+    "uk": [
+      "клубок пряжі"
+    ],
+    "en": [
+      "yarn ball"
+    ]
+  },
+  "thread-spool": {
+    "uk": [
+      "котушка ниток"
+    ],
+    "en": [
+      "thread spool"
+    ]
+  },
+  "thimble": {
+    "uk": [
+      "наперсток"
+    ],
+    "en": [
+      "thimble"
+    ]
+  },
+  "fabric-scissors": {
+    "uk": [
+      "ножиці для тканини"
+    ],
+    "en": [
+      "fabric scissors"
+    ]
+  },
+  "seam-ripper": {
+    "uk": [
+      "розпорювач швів"
+    ],
+    "en": [
+      "seam ripper"
+    ]
+  },
+  "stitch-line": {
+    "uk": [
+      "рядок стібків"
+    ],
+    "en": [
+      "stitch line"
+    ]
+  }
+}

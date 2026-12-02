@@ -39,7 +39,9 @@
   padding-top: 10px;
 }
 .collection-tools .categories { grid-area: cats; }
-.sort { grid-area: sort; justify-self: end; }
+.tools-right { grid-area: sort; justify-self: end; align-self: start; display: flex; align-items: center; gap: 6px; }
+.gallery-styles { grid-template-columns: auto auto; }
+.gallery-styles span { min-height: 30px; padding-inline: 10px; font-size: .84rem; }
 .categories { margin: 0; padding: 0; border: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: 3px; }
 .categories label { position: relative; cursor: pointer; }
 .categories input { position: absolute; inset: 0 auto auto 0; width: 1px; height: 1px; margin: 0; opacity: 0; }

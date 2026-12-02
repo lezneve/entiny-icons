@@ -1,11 +1,11 @@
-import { watch } from "node:fs";
+import { existsSync, watch } from "node:fs";
 import { cp, readFile, readdir, stat, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { join, resolve } from "node:path";
 import { STYLES, compose } from "../lib/compose.js";
 import { OUTLINE_ATTRS, packIcon } from "../lib/svg/index.js";
 
-const PACK_DIRS = ["outline", "fonts"];
+const PACK_DIRS = ["outline", "filled", "fonts"];
 const SAFE_FILE = /^[a-z0-9]+(?:-[a-z0-9]+)*\.(svg|woff2)$/;
 const ICON_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MIME = { svg: "image/svg+xml", woff2: "font/woff2" };
@@ -28,32 +28,51 @@ export function packFiles(rootUrl) {
   const ensureWatcher = () => {
     if (watching) return;
     watching = true;
-    try {
-      watch(diskDir("outline"), { persistent: false }, () => {
-        cache = null;
-      });
-    } catch {}
+    for (const dir of ["outline", "filled"]) {
+      try {
+        if (existsSync(diskDir(dir))) {
+          watch(diskDir(dir), { persistent: false }, () => {
+            cache = null;
+          });
+        }
+      } catch {}
+    }
+  };
+
+  const readStyleDir = async (dir) => {
+    const full = diskDir(dir);
+    if (!existsSync(full)) return [];
+    const files = (await readdir(full)).filter((f) => f.endsWith(".svg")).sort();
+    return Promise.all(
+      files.map(async (f) => [f.slice(0, -4), (await readFile(resolve(full, f), "utf8")).trim()])
+    );
   };
 
   const loadAll = async () => {
     ensureWatcher();
     cache ??= (async () => {
-      const dir = diskDir("outline");
-      const files = (await readdir(dir)).filter((f) => f.endsWith(".svg")).sort();
-      const pairs = await Promise.all(
-        files.map(async (f) => [f.slice(0, -4), (await readFile(resolve(dir, f), "utf8")).trim()])
-      );
-      const raw = Object.fromEntries(pairs);
-      const packed = Object.fromEntries(pairs.map(([name, src]) => [name, packIcon(src)]));
+      const [outlinePairs, filledPairs] = await Promise.all([
+        readStyleDir("outline"),
+        readStyleDir("filled"),
+      ]);
+      const rawOutline = Object.fromEntries(outlinePairs);
+      const rawFilled = Object.fromEntries(filledPairs);
+      const packedOutline = Object.fromEntries(outlinePairs.map(([name, src]) => [name, packIcon(src)]));
+      const packedFilled = Object.fromEntries(filledPairs.map(([name, src]) => [name, packIcon(src)]));
       return {
-        names: pairs.map(([name]) => name),
-        raw,
-        packed,
-        namesJson: JSON.stringify({ styles: ["outline"], icons: pairs.map(([n]) => n) }),
-        bundleJson: JSON.stringify({ outline: raw }),
+        names: outlinePairs.map(([name]) => name),
+        raw: { outline: rawOutline, filled: rawFilled },
+        packed: { outline: packedOutline, filled: packedFilled },
+        namesJson: JSON.stringify({
+          styles: ["outline", "filled"],
+          icons: outlinePairs.map(([n]) => n),
+          filled: filledPairs.map(([n]) => n),
+        }),
+        bundleJson: JSON.stringify({ outline: rawOutline, filled: rawFilled }),
         packJson: JSON.stringify({
           defaults: { viewBox: "0 0 24 24", ...OUTLINE_ATTRS },
-          icons: packed,
+          icons: packedOutline,
+          filled: packedFilled,
         }),
       };
     })().catch((err) => {
@@ -73,7 +92,7 @@ export function packFiles(rootUrl) {
     if (!ICON_NAME.test(name) || !style) {
       return send(res, 400, "text/plain; charset=utf-8", "name and style are required, see /editor");
     }
-    const entry = data.packed[name];
+    const entry = data.packed[style]?.[name];
     if (!entry) {
       return send(res, 404, "text/plain; charset=utf-8", `icon not found: ${style}/${name}`);
     }
@@ -111,8 +130,8 @@ export function packFiles(rootUrl) {
           }
           const [, dir, file] = url.pathname.split("/");
           if (!PACK_DIRS.includes(dir) || !file || !SAFE_FILE.test(file)) return next();
-          if (dir === "outline") {
-            const raw = (await loadAll()).raw[file.slice(0, -4)];
+          if (dir === "outline" || dir === "filled") {
+            const raw = (await loadAll()).raw[dir]?.[file.slice(0, -4)];
             return raw ? send(res, 200, MIME.svg, raw) : next();
           }
           try {
@@ -130,7 +149,9 @@ export function packFiles(rootUrl) {
         await Promise.all([
           writeFile(join(out, "pack.json"), packJson),
           writeFile(join(out, "bundle.json"), bundleJson),
-          ...PACK_DIRS.map((name) => cp(diskDir(name), join(out, name), { recursive: true })),
+          ...PACK_DIRS.filter((name) => existsSync(diskDir(name))).map((name) =>
+            cp(diskDir(name), join(out, name), { recursive: true })
+          ),
         ]);
       },
     },

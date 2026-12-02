@@ -1,46 +1,605 @@
 {
-  "currency-dollar": {"uk":["долар","usd"],"en":["currency dollar"]},
-  "currency-euro": {"uk":["євро","eur"],"en":["currency euro"]},
-  "currency-hryvnia": {"uk":["гривня","uah","₴"],"en":["currency hryvnia","hryvnia","uah"]},
-  "credit-card": {"uk":["картка","оплата"],"en":["credit card"]},
-  "wallet": {"uk":["гаманець"],"en":["wallet","payment"]},
-  "shop": {"uk":["магазин","сумка","сумка покупок"],"en":["shop","bag","store","shopping bag","buy"]},
-  "delivery": {"uk":["доставка"],"en":["delivery","truck","shipping"]},
-  "receipt": {"uk":["чек","квитанція"],"en":["receipt","bill","receipt-bill","receipt bill"]},
-  "ticket": {"uk":["квиток"],"en":["ticket"]},
-  "bank": {"uk":["банк","установа"],"en":["bank","finance","building"]},
-  "star-minus": {"uk":["зняти зірки"],"en":["remove stars","star minus"]},
-  "star-plus": {"uk":["додати зірки"],"en":["add stars","star plus"]},
-  "currency-pound": {"uk":["фунт","валюта"],"en":["pound","currency","gbp"]},
-  "currency-yen": {"uk":["єна","валюта"],"en":["yen","currency"]},
-  "currency-rupee": {"uk":["рупія","валюта"],"en":["rupee","currency"]},
-  "banknote": {"uk":["банкнота","готівка"],"en":["banknote","cash"]},
-  "presentation": {"uk":["презентація","бізнес"],"en":["presentation","business"]},
-  "barcode": {"uk":["штрихкод","товар"],"en":["barcode","product"]},
-  "contactless": {"uk":["безконтактна оплата","nfc"],"en":["contactless","tap to pay"]},
-  "scale": {"uk":["ваги","баланс"],"en":["scales","balance"]},
-  "area-chart": {"uk":["діаграма з областями","аналітика"],"en":["area chart","analytics"]},
-  "scatter-plot": {"uk":["точкова діаграма","аналітика"],"en":["scatter plot","analytics"]},
-  "candlestick": {"uk":["свічки","біржа"],"en":["candlestick","trading chart"]},
-  "donut-chart": {"uk":["кільцева діаграма","статистика"],"en":["donut chart","stats"]},
-  "bar-chart-horizontal": {"uk":["горизонтальна діаграма","статистика"],"en":["horizontal bars","stats"]},
-  "basket": {"uk":["кошик","покупки"],"en":["basket","shopping"]},
-  "balance-scale": {"uk":["терези","справедливість"],"en":["balance scale","justice"]},
-  "briefcase-check": {"uk":["портфель з галочкою","робота виконана"],"en":["briefcase check","job done"]},
-  "briefcase-medical": {"uk":["медична сумка","лікар"],"en":["medical bag","doctor case"]},
-  "wallet-card": {"uk":["гаманець"],"en":["wallet"]},
-  "percent-badge": {"uk":["знижка","відсоток"],"en":["percent","discount"]},
-  "coins-stack": {"uk":["монети"],"en":["coins","money"]},
-  "credit-card-plus": {"uk":["додати картку"],"en":["add card","credit card"]},
-  "credit-card-off": {"uk":["картка вимкнена"],"en":["card off"]},
-  "shopping-basket": {"uk":["кошик"],"en":["basket","cart"]},
-  "abacus": {"uk":["рахівниця"],"en":["abacus","math"]},
-  "store-shop": {"uk":["магазин"],"en":["store","shop"]},
-  "invoice-doc": {"uk":["рахунок-фактура"],"en":["invoice","bill"]},
-  "piggy-save": {"uk":["скарбничка"],"en":["piggy bank","save"]},
-  "dollar-circle": {"uk":["долар"],"en":["dollar","usd"]},
-  "euro-circle": {"uk":["євро"],"en":["euro","eur"]},
-  "trending-flat": {"uk":["стабільний тренд"],"en":["trending flat"]},
-  "warehouse": {"uk":["склад"],"en":["warehouse","storage"]},
-  "coupon-ticket": {"uk":["купон"],"en":["coupon","promo"]}
+  "atm": {
+    "uk": [
+      "банкомат",
+      "готівка"
+    ],
+    "en": [
+      "atm",
+      "cash machine"
+    ]
+  },
+  "cash-register": {
+    "uk": [
+      "каса",
+      "касовий апарат"
+    ],
+    "en": [
+      "cash register",
+      "till"
+    ]
+  },
+  "checkbook": {
+    "uk": [
+      "чекова книжка",
+      "банк"
+    ],
+    "en": [
+      "checkbook",
+      "cheque book"
+    ]
+  },
+  "currency-exchange": {
+    "uk": [
+      "обмін валют",
+      "курс"
+    ],
+    "en": [
+      "currency exchange",
+      "exchange rate"
+    ]
+  },
+  "gift-card": {
+    "uk": [
+      "подарункова картка"
+    ],
+    "en": [
+      "gift card"
+    ]
+  },
+  "mobile-payment": {
+    "uk": [
+      "оплата телефоном",
+      "мобільний гаманець"
+    ],
+    "en": [
+      "mobile payment",
+      "phone wallet"
+    ]
+  },
+  "money-transfer": {
+    "uk": [
+      "грошовий переказ",
+      "переказ коштів"
+    ],
+    "en": [
+      "money transfer",
+      "remittance"
+    ]
+  },
+  "payment-terminal": {
+    "uk": [
+      "платіжний термінал",
+      "термінал оплати"
+    ],
+    "en": [
+      "payment terminal",
+      "card terminal"
+    ]
+  },
+  "receipt-check": {
+    "uk": [
+      "чек оплачено",
+      "підтвердження оплати"
+    ],
+    "en": [
+      "receipt check",
+      "paid receipt"
+    ]
+  },
+  "cash-vault": {
+    "uk": [
+      "грошове сховище",
+      "банківське сховище"
+    ],
+    "en": [
+      "cash vault",
+      "bank vault"
+    ]
+  },
+  "currency-dollar": {
+    "uk": [
+      "долар",
+      "usd"
+    ],
+    "en": [
+      "currency dollar"
+    ]
+  },
+  "currency-euro": {
+    "uk": [
+      "євро",
+      "eur"
+    ],
+    "en": [
+      "currency euro"
+    ]
+  },
+  "currency-hryvnia": {
+    "uk": [
+      "гривня",
+      "uah",
+      "₴"
+    ],
+    "en": [
+      "currency hryvnia",
+      "hryvnia",
+      "uah"
+    ]
+  },
+  "credit-card": {
+    "uk": [
+      "картка",
+      "оплата"
+    ],
+    "en": [
+      "credit card"
+    ]
+  },
+  "wallet": {
+    "uk": [
+      "гаманець"
+    ],
+    "en": [
+      "wallet",
+      "payment"
+    ]
+  },
+  "shop": {
+    "uk": [
+      "магазин",
+      "сумка",
+      "сумка покупок"
+    ],
+    "en": [
+      "shop",
+      "bag",
+      "store",
+      "shopping bag",
+      "buy"
+    ]
+  },
+  "delivery": {
+    "uk": [
+      "доставка"
+    ],
+    "en": [
+      "delivery",
+      "truck",
+      "shipping"
+    ]
+  },
+  "receipt": {
+    "uk": [
+      "чек",
+      "квитанція"
+    ],
+    "en": [
+      "receipt",
+      "bill",
+      "receipt-bill",
+      "receipt bill"
+    ]
+  },
+  "ticket": {
+    "uk": [
+      "квиток"
+    ],
+    "en": [
+      "ticket"
+    ]
+  },
+  "bank": {
+    "uk": [
+      "банк",
+      "установа"
+    ],
+    "en": [
+      "bank",
+      "finance",
+      "building"
+    ]
+  },
+  "star-minus": {
+    "uk": [
+      "зняти зірки"
+    ],
+    "en": [
+      "remove stars",
+      "star minus"
+    ]
+  },
+  "star-plus": {
+    "uk": [
+      "додати зірки"
+    ],
+    "en": [
+      "add stars",
+      "star plus"
+    ]
+  },
+  "currency-pound": {
+    "uk": [
+      "фунт",
+      "валюта"
+    ],
+    "en": [
+      "pound",
+      "currency",
+      "gbp"
+    ]
+  },
+  "currency-yen": {
+    "uk": [
+      "єна",
+      "валюта"
+    ],
+    "en": [
+      "yen",
+      "currency"
+    ]
+  },
+  "currency-rupee": {
+    "uk": [
+      "рупія",
+      "валюта"
+    ],
+    "en": [
+      "rupee",
+      "currency"
+    ]
+  },
+  "banknote": {
+    "uk": [
+      "банкнота",
+      "готівка"
+    ],
+    "en": [
+      "banknote",
+      "cash"
+    ]
+  },
+  "presentation": {
+    "uk": [
+      "презентація",
+      "бізнес"
+    ],
+    "en": [
+      "presentation",
+      "business"
+    ]
+  },
+  "barcode": {
+    "uk": [
+      "штрихкод",
+      "товар"
+    ],
+    "en": [
+      "barcode",
+      "product"
+    ]
+  },
+  "contactless": {
+    "uk": [
+      "безконтактна оплата",
+      "nfc"
+    ],
+    "en": [
+      "contactless",
+      "tap to pay"
+    ]
+  },
+  "scale": {
+    "uk": [
+      "ваги",
+      "баланс"
+    ],
+    "en": [
+      "scales",
+      "balance"
+    ]
+  },
+  "area-chart": {
+    "uk": [
+      "діаграма з областями",
+      "аналітика"
+    ],
+    "en": [
+      "area chart",
+      "analytics"
+    ]
+  },
+  "scatter-plot": {
+    "uk": [
+      "точкова діаграма",
+      "аналітика"
+    ],
+    "en": [
+      "scatter plot",
+      "analytics"
+    ]
+  },
+  "candlestick": {
+    "uk": [
+      "свічки",
+      "біржа"
+    ],
+    "en": [
+      "candlestick",
+      "trading chart"
+    ]
+  },
+  "donut-chart": {
+    "uk": [
+      "кільцева діаграма",
+      "статистика"
+    ],
+    "en": [
+      "donut chart",
+      "stats"
+    ]
+  },
+  "bar-chart-horizontal": {
+    "uk": [
+      "горизонтальна діаграма",
+      "статистика"
+    ],
+    "en": [
+      "horizontal bars",
+      "stats"
+    ]
+  },
+  "basket": {
+    "uk": [
+      "кошик",
+      "покупки"
+    ],
+    "en": [
+      "basket",
+      "shopping"
+    ]
+  },
+  "balance-scale": {
+    "uk": [
+      "терези",
+      "справедливість"
+    ],
+    "en": [
+      "balance scale",
+      "justice"
+    ]
+  },
+  "briefcase-check": {
+    "uk": [
+      "портфель з галочкою",
+      "робота виконана"
+    ],
+    "en": [
+      "briefcase check",
+      "job done"
+    ]
+  },
+  "briefcase-medical": {
+    "uk": [
+      "медична сумка",
+      "лікар"
+    ],
+    "en": [
+      "medical bag",
+      "doctor case"
+    ]
+  },
+  "wallet-card": {
+    "uk": [
+      "гаманець"
+    ],
+    "en": [
+      "wallet"
+    ]
+  },
+  "percent-badge": {
+    "uk": [
+      "знижка",
+      "відсоток"
+    ],
+    "en": [
+      "percent",
+      "discount"
+    ]
+  },
+  "coins-stack": {
+    "uk": [
+      "монети"
+    ],
+    "en": [
+      "coins",
+      "money"
+    ]
+  },
+  "credit-card-plus": {
+    "uk": [
+      "додати картку"
+    ],
+    "en": [
+      "add card",
+      "credit card"
+    ]
+  },
+  "credit-card-off": {
+    "uk": [
+      "картка вимкнена"
+    ],
+    "en": [
+      "card off"
+    ]
+  },
+  "shopping-basket": {
+    "uk": [
+      "кошик"
+    ],
+    "en": [
+      "basket",
+      "cart"
+    ]
+  },
+  "abacus": {
+    "uk": [
+      "рахівниця"
+    ],
+    "en": [
+      "abacus",
+      "math"
+    ]
+  },
+  "store-shop": {
+    "uk": [
+      "магазин"
+    ],
+    "en": [
+      "store",
+      "shop"
+    ]
+  },
+  "invoice-doc": {
+    "uk": [
+      "рахунок-фактура"
+    ],
+    "en": [
+      "invoice",
+      "bill"
+    ]
+  },
+  "piggy-save": {
+    "uk": [
+      "скарбничка"
+    ],
+    "en": [
+      "piggy bank",
+      "save"
+    ]
+  },
+  "dollar-circle": {
+    "uk": [
+      "долар"
+    ],
+    "en": [
+      "dollar",
+      "usd"
+    ]
+  },
+  "euro-circle": {
+    "uk": [
+      "євро"
+    ],
+    "en": [
+      "euro",
+      "eur"
+    ]
+  },
+  "trending-flat": {
+    "uk": [
+      "стабільний тренд"
+    ],
+    "en": [
+      "trending flat"
+    ]
+  },
+  "warehouse": {
+    "uk": [
+      "склад"
+    ],
+    "en": [
+      "warehouse",
+      "storage"
+    ]
+  },
+  "coupon-ticket": {
+    "uk": [
+      "купон"
+    ],
+    "en": [
+      "coupon",
+      "promo"
+    ]
+  },
+  "cash-deposit": {
+    "uk": [
+      "внесення готівки"
+    ],
+    "en": [
+      "cash deposit"
+    ]
+  },
+  "cash-withdrawal": {
+    "uk": [
+      "зняття готівки"
+    ],
+    "en": [
+      "cash withdrawal"
+    ]
+  },
+  "tip-jar": {
+    "uk": [
+      "чайові"
+    ],
+    "en": [
+      "tip jar"
+    ]
+  },
+  "tax-form": {
+    "uk": [
+      "податкова форма"
+    ],
+    "en": [
+      "tax form"
+    ]
+  },
+  "billing-cycle": {
+    "uk": [
+      "цикл оплати"
+    ],
+    "en": [
+      "billing cycle"
+    ]
+  },
+  "budget-plan": {
+    "uk": [
+      "бюджетний план"
+    ],
+    "en": [
+      "budget plan"
+    ]
+  },
+  "savings-target": {
+    "uk": [
+      "ціль заощаджень"
+    ],
+    "en": [
+      "savings target"
+    ]
+  },
+  "debt-payoff": {
+    "uk": [
+      "погашення боргу"
+    ],
+    "en": [
+      "debt payoff"
+    ]
+  },
+  "invoice-due": {
+    "uk": [
+      "рахунок із терміном оплати"
+    ],
+    "en": [
+      "invoice due"
+    ]
+  },
+  "credit-score": {
+    "uk": [
+      "кредитний рейтинг"
+    ],
+    "en": [
+      "credit score"
+    ]
+  }
 }

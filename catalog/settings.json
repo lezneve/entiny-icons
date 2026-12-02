@@ -1,141 +1,1359 @@
 {
-  "appearance": {"uk":["дизайн","палітра","тема"],"en":["appearance","theme","palette","colors"]},
-  "fonts": {"uk":["шрифти","типографіка"],"en":["fonts","type","typography","text"]},
-  "icon-pack": {"uk":["пакет іконок","колекція"],"en":["icon pack"]},
-  "ios-settings": {"uk":["налаштування ios","телефон"],"en":["ios settings"]},
-  "material-three": {"uk":["material design 3","розкладка"],"en":["material three"]},
-  "app-controls": {"uk":["керування застосунком","налаштування"],"en":["app controls"]},
-  "plugins": {"uk":["плагіни","штекер"],"en":["plugins"]},
-  "plugin-market": {"uk":["маркет","плагіни"],"en":["plugin market"]},
-  "plugin-install": {"uk":["завантажити з файлу","плагіни"],"en":["plugin install"]},
-  "watch-list": {"uk":["список спостереження","око"],"en":["watch list"]},
-  "regex-filter": {"uk":["фільтр повідомлень","регулярний вираз"],"en":["regex filter"]},
-  "add-filter": {"uk":["додати фільтр"],"en":["add filter"]},
-  "filter": {"uk":["фільтр","воронка"],"en":["filter","funnel"]},
-  "settings": {"uk":["налаштування","шестірня"],"en":["settings","gear","cog"]},
-  "home": {"uk":["чат-лист і головний екран","вікно застосунку","дім","головна"],"en":["home","navigation","window","start","house","main"]},
-  "about": {"uk":["про програму","інформація"],"en":["about"]},
-  "support": {"uk":["підтримати проєкт","серце"],"en":["support"]},
-  "code": {"uk":["код","моноширинний","тег коду"],"en":["code","xml","html","code-xml","code xml"]},
-  "terminal": {"uk":["термінал","блок коду"],"en":["terminal","shell","command","code","console"]},
-  "microchip": {"uk":["мікрочип","процесор"],"en":["microchip","cpu","processor"]},
-  "battery-charging": {"uk":["батарея","заряд"],"en":["battery charging"]},
-  "power": {"uk":["живлення","вимкнути","кнопка живлення"],"en":["power","shutdown","on off"]},
-  "keyboard": {"uk":["клавіатура","гарячі клавіші","набір"],"en":["keyboard","keys","shortcuts","input"]},
-  "sun": {"uk":["сонце","погода","датчик світла"],"en":["sun","lux","light sensor"]},
-  "moon": {"uk":["місяць","темна тема","ніч"],"en":["moon","dark mode","night","theme"]},
-  "activity": {"uk":["активність","швидкість мережі"],"en":["activity"]},
-  "devices": {"uk":["пристрої"],"en":["devices","computer","phone"]},
-  "speed": {"uk":["швидкість"],"en":["speed","gauge"]},
-  "watch": {"uk":["годинник","розумний годинник"],"en":["watch","smartwatch","wear"]},
-  "webcam": {"uk":["вебкамера","камера"],"en":["webcam","camera"]},
-  "joystick": {"uk":["джойстик","контролер"],"en":["joystick","controller"]},
-  "sim-card": {"uk":["сім-картка","зв'язок"],"en":["sim card","mobile"]},
-  "vr-headset": {"uk":["vr-шолом","окуляри"],"en":["vr headset","goggles"]},
-  "projector": {"uk":["проєктор","презентація"],"en":["projector","beamer"]},
-  "firewall": {"uk":["брандмауер","захист мережі"],"en":["firewall","network protection"]},
-  "ladder": {"uk":["драбина","ремонт"],"en":["ladder","repair"]},
-  "nut": {"uk":["гайка","кріплення"],"en":["nut","hardware","hex","nut-bolt","nut bolt"]},
-  "paint-roller": {"uk":["валик","фарбування"],"en":["paint roller","painting"]},
-  "shovel": {"uk":["лопата","інструмент"],"en":["shovel","tool"]},
-  "set-square": {"uk":["косинець","креслення"],"en":["set square","drafting"]},
-  "sliders-vertical": {"uk":["вертикальні повзунки"],"en":["sliders vertical"]},
-  "usb-drive": {"uk":["флешка"],"en":["usb","flash drive"]},
-  "battery-warning": {"uk":["попередження батареї"],"en":["battery warning"]},
-  "terminal-square": {"uk":["термінал"],"en":["terminal","console"]},
-  "git-pull-request": {"uk":["запит на злиття"],"en":["pull request"]},
-  "bug-fix": {"uk":["помилка","жук"],"en":["bug","debug"]},
-  "nodes-triangle": {"uk":["вебхук"],"en":["webhook","api"]},
-  "toggle-switch": {"uk":["тумблер"],"en":["toggle","switch"]},
-  "gauge-meter": {"uk":["спідометр"],"en":["gauge","meter"]},
-  "sliders": {"uk":["параметри"],"en":["settings","sliders"]},
-  "api-endpoint": {"uk":["точка api"],"en":["api","endpoint"]},
-  "sdk-box": {"uk":["пакет sdk"],"en":["sdk","library"]},
-  "pipeline-flow": {"uk":["пайплайн"],"en":["pipeline","ci"]},
-  "workflow-nodes": {"uk":["воркфлоу"],"en":["workflow","nodes"]},
-  "container-box": {"uk":["контейнер"],"en":["container","docker"]},
-  "env-vars": {"uk":["змінні середовища"],"en":["env","variables"]},
-  "compile-gear": {"uk":["компіляція"],"en":["compile","build"]},
-  "lint-check": {"uk":["лінтер"],"en":["lint","check"]},
-  "test-flask": {"uk":["тестування"],"en":["test","lab"]},
-  "memory-ram": {"uk":["оперативна пам’ять"],"en":["ram","memory"]},
-  "cache-bolt": {"uk":["кеш"],"en":["cache","fast"]},
-  "queue-stack": {"uk":["черга повідомлень"],"en":["queue","fifo"]},
-  "trace-span": {"uk":["трейсинг"],"en":["trace","span"]},
-  "sandbox-cube": {"uk":["пісочниця"],"en":["sandbox","isolated"]},
-  "vm-instance": {"uk":["віртуальна машина"],"en":["vm","instance"]},
-  "cron-clock": {"uk":["розклад cron"],"en":["cron","schedule"]},
-  "cli-prompt": {"uk":["командний рядок"],"en":["cli","prompt"]},
-  "git-stash": {"uk":["схованка git"],"en":["git stash"]},
-  "git-rebase": {"uk":["перебазування git"],"en":["git rebase"]},
-  "graphql-hex": {"uk":["схема graphql"],"en":["graphql","schema"]},
-  "rest-brackets": {"uk":["rest api"],"en":["rest","api"]},
-  "package-npm": {"uk":["пакет"],"en":["package","module"]},
-  "schema-erd": {"uk":["схема бази"],"en":["erd","schema"]},
-  "query-sql": {"uk":["запит sql"],"en":["sql","query"]},
-  "shard-split": {"uk":["шардинг"],"en":["shard","partition"]},
-  "replica-sync": {"uk":["репліка"],"en":["replica","mirror"]},
-  "circuit-breaker": {"uk":["запобіжник"],"en":["circuit breaker"]},
-  "motherboard": {"uk":["материнська плата"],"en":["motherboard","pcb"]},
-  "gpu-card": {"uk":["відеокарта"],"en":["gpu","graphics"]},
-  "nvme-ssd": {"uk":["накопичувач ssd"],"en":["ssd","nvme"]},
-  "fan-cooling": {"uk":["вентилятор"],"en":["fan","cooling"]},
-  "oscilloscope": {"uk":["осцилограф"],"en":["oscilloscope","wave"]},
-  "waveform-square": {"uk":["прямокутний сигнал"],"en":["square wave"]},
-  "waveform-saw": {"uk":["пилкоподібний сигнал"],"en":["sawtooth wave"]},
-  "gyro-axis": {"uk":["гіроскоп"],"en":["gyroscope","3d"]},
-  "voltage-v": {"uk":["напруга"],"en":["voltage","power"]},
-  "ohm-resistor": {"uk":["резистор"],"en":["resistor","ohm"]},
-  "capacitor": {"uk":["конденсатор"],"en":["capacitor","circuit"]},
-  "diode": {"uk":["діод"],"en":["diode","electronics"]},
-  "transistor": {"uk":["транзистор"],"en":["transistor"]},
-  "inductor-coil": {"uk":["котушка"],"en":["inductor","coil"]},
-  "ground-earth": {"uk":["заземлення"],"en":["ground","earth"]},
-  "logic-and": {"uk":["логічне І"],"en":["and gate","logic"]},
-  "logic-or": {"uk":["логічне АБО"],"en":["or gate","logic"]},
-  "logic-not": {"uk":["логічне НЕ"],"en":["not gate","inverter"]},
-  "migrate-db": {"uk":["міграція бази"],"en":["migrate","database"]},
-  "inspect-element": {"uk":["інспектор елементів"],"en":["inspect","dom"]},
-  "dom-tree": {"uk":["дерево dom"],"en":["dom","tree"]},
-  "console-log": {"uk":["консоль логів"],"en":["console","stdout"]},
-  "breakpoints": {"uk":["точки зупинки"],"en":["breakpoint","debug"]},
-  "watch-expr": {"uk":["спостереження"],"en":["watch","debug"]},
-  "call-stack": {"uk":["стек викликів"],"en":["call stack"]},
-  "throttle-valve": {"uk":["обмежувач"],"en":["throttle","valve"]},
-  "index-db": {"uk":["індекс бази"],"en":["index","btree"]},
-  "pr-merged": {"uk":["злитий pr"],"en":["merged","pr"]},
-  "pr-draft": {"uk":["чернетка pr"],"en":["draft pr"]},
-  "cache-hit": {"uk":["потрапляння в кеш"],"en":["cache hit"]},
-  "thread-pool": {"uk":["пул потоків"],"en":["threads","pool"]},
-  "garbage-collect": {"uk":["збирач сміття"],"en":["gc","cleanup"]},
-  "heap-memory": {"uk":["купа пам’яті"],"en":["heap","memory"]},
-  "stack-frame": {"uk":["кадр стеку"],"en":["stack frame"]},
-  "register-cpu": {"uk":["регістр"],"en":["register","cpu"]},
-  "interrupt-irq": {"uk":["переривання"],"en":["irq","interrupt"]},
-  "dma-transfer": {"uk":["прямий доступ"],"en":["dma","transfer"]},
-  "bios-chip": {"uk":["прошивка bios"],"en":["bios","firmware"]},
-  "bootloader": {"uk":["завантажувач"],"en":["bootloader","boot"]},
-  "kernel-core": {"uk":["ядро системи"],"en":["kernel","core"]},
-  "mount-drive": {"uk":["монтування диска"],"en":["mount","volume"]},
-  "partition-disk": {"uk":["розділ диска"],"en":["partition","disk"]},
-  "docker-layers": {"uk":["шари образу"],"en":["image layers"]},
-  "temp-sensor": {"uk":["датчик температури"],"en":["temperature","sensor"]},
-  "humidity-drop": {"uk":["датчик вологості"],"en":["humidity","sensor"]},
-  "pressure-gauge": {"uk":["барометр"],"en":["pressure","gauge"]},
-  "accel-vector": {"uk":["акселерометр"],"en":["accelerometer"]},
-  "atom-orbit": {"uk":["атом"],"en":["atom","physics"]},
-  "dna-helix": {"uk":["днк"],"en":["dna","helix"]},
-  "printer-3d": {"uk":["3d-принтер"],"en":["3d printer"]},
-  "battery-half": {"uk":["заряд 50%"],"en":["battery half"]},
-  "monitor-check": {"uk":["екран готовий"],"en":["monitor check"]},
-  "laptop-code": {"uk":["ноутбук розробника"],"en":["laptop code"]},
-  "database-x": {"uk":["помилка бази"],"en":["database error"]},
-  "database-plus": {"uk":["додати базу"],"en":["database plus"]},
-  "cpu-alert": {"uk":["перевантаження цп"],"en":["cpu alert"]},
-  "memory-alert": {"uk":["нестача пам’яті"],"en":["memory alert"]},
-  "terminal-plus": {"uk":["новий термінал"],"en":["new terminal"]},
-  "git-compare": {"uk":["порівняння гілок"],"en":["git compare"]},
-  "git-fork": {"uk":["форк"],"en":["git fork"]},
-  "sliders-box": {"uk":["панель налаштувань"],"en":["settings box"]},
-  "wrench-check": {"uk":["ремонт виконано"],"en":["fixed","wrench"]}
+  "appearance": {
+    "uk": [
+      "дизайн",
+      "палітра",
+      "тема"
+    ],
+    "en": [
+      "appearance",
+      "theme",
+      "palette",
+      "colors"
+    ]
+  },
+  "fonts": {
+    "uk": [
+      "шрифти",
+      "типографіка"
+    ],
+    "en": [
+      "fonts",
+      "type",
+      "typography",
+      "text"
+    ]
+  },
+  "icon-pack": {
+    "uk": [
+      "пакет іконок",
+      "колекція"
+    ],
+    "en": [
+      "icon pack"
+    ]
+  },
+  "ios-settings": {
+    "uk": [
+      "налаштування ios",
+      "телефон"
+    ],
+    "en": [
+      "ios settings"
+    ]
+  },
+  "material-three": {
+    "uk": [
+      "material design 3",
+      "розкладка"
+    ],
+    "en": [
+      "material three"
+    ]
+  },
+  "app-controls": {
+    "uk": [
+      "керування застосунком",
+      "налаштування"
+    ],
+    "en": [
+      "app controls"
+    ]
+  },
+  "plugins": {
+    "uk": [
+      "плагіни",
+      "штекер"
+    ],
+    "en": [
+      "plugins"
+    ]
+  },
+  "plugin-market": {
+    "uk": [
+      "маркет",
+      "плагіни"
+    ],
+    "en": [
+      "plugin market"
+    ]
+  },
+  "plugin-install": {
+    "uk": [
+      "завантажити з файлу",
+      "плагіни"
+    ],
+    "en": [
+      "plugin install"
+    ]
+  },
+  "watch-list": {
+    "uk": [
+      "список спостереження",
+      "око"
+    ],
+    "en": [
+      "watch list"
+    ]
+  },
+  "regex-filter": {
+    "uk": [
+      "фільтр повідомлень",
+      "регулярний вираз"
+    ],
+    "en": [
+      "regex filter"
+    ]
+  },
+  "add-filter": {
+    "uk": [
+      "додати фільтр"
+    ],
+    "en": [
+      "add filter"
+    ]
+  },
+  "filter": {
+    "uk": [
+      "фільтр",
+      "воронка"
+    ],
+    "en": [
+      "filter",
+      "funnel"
+    ]
+  },
+  "settings": {
+    "uk": [
+      "налаштування",
+      "шестірня"
+    ],
+    "en": [
+      "settings",
+      "gear",
+      "cog"
+    ]
+  },
+  "home": {
+    "uk": [
+      "чат-лист і головний екран",
+      "вікно застосунку",
+      "дім",
+      "головна"
+    ],
+    "en": [
+      "home",
+      "navigation",
+      "window",
+      "start",
+      "house",
+      "main"
+    ]
+  },
+  "about": {
+    "uk": [
+      "про програму",
+      "інформація"
+    ],
+    "en": [
+      "about"
+    ]
+  },
+  "support": {
+    "uk": [
+      "підтримати проєкт",
+      "серце"
+    ],
+    "en": [
+      "support"
+    ]
+  },
+  "code": {
+    "uk": [
+      "код",
+      "моноширинний",
+      "тег коду"
+    ],
+    "en": [
+      "code",
+      "xml",
+      "html",
+      "code-xml",
+      "code xml"
+    ]
+  },
+  "terminal": {
+    "uk": [
+      "термінал",
+      "блок коду"
+    ],
+    "en": [
+      "terminal",
+      "shell",
+      "command",
+      "code",
+      "console"
+    ]
+  },
+  "microchip": {
+    "uk": [
+      "мікрочип",
+      "процесор"
+    ],
+    "en": [
+      "microchip",
+      "cpu",
+      "processor"
+    ]
+  },
+  "battery-charging": {
+    "uk": [
+      "батарея",
+      "заряд"
+    ],
+    "en": [
+      "battery charging"
+    ]
+  },
+  "power": {
+    "uk": [
+      "живлення",
+      "вимкнути",
+      "кнопка живлення"
+    ],
+    "en": [
+      "power",
+      "shutdown",
+      "on off"
+    ]
+  },
+  "keyboard": {
+    "uk": [
+      "клавіатура",
+      "гарячі клавіші",
+      "набір"
+    ],
+    "en": [
+      "keyboard",
+      "keys",
+      "shortcuts",
+      "input"
+    ]
+  },
+  "activity": {
+    "uk": [
+      "активність",
+      "швидкість мережі"
+    ],
+    "en": [
+      "activity"
+    ]
+  },
+  "devices": {
+    "uk": [
+      "пристрої"
+    ],
+    "en": [
+      "devices",
+      "computer",
+      "phone"
+    ]
+  },
+  "speed": {
+    "uk": [
+      "швидкість"
+    ],
+    "en": [
+      "speed",
+      "gauge"
+    ]
+  },
+  "watch": {
+    "uk": [
+      "годинник",
+      "розумний годинник"
+    ],
+    "en": [
+      "watch",
+      "smartwatch",
+      "wear"
+    ]
+  },
+  "webcam": {
+    "uk": [
+      "вебкамера",
+      "камера"
+    ],
+    "en": [
+      "webcam",
+      "camera"
+    ]
+  },
+  "joystick": {
+    "uk": [
+      "джойстик",
+      "контролер"
+    ],
+    "en": [
+      "joystick",
+      "controller"
+    ]
+  },
+  "sim-card": {
+    "uk": [
+      "сім-картка",
+      "зв'язок"
+    ],
+    "en": [
+      "sim card",
+      "mobile"
+    ]
+  },
+  "vr-headset": {
+    "uk": [
+      "vr-шолом",
+      "окуляри"
+    ],
+    "en": [
+      "vr headset",
+      "goggles"
+    ]
+  },
+  "projector": {
+    "uk": [
+      "проєктор",
+      "презентація"
+    ],
+    "en": [
+      "projector",
+      "beamer"
+    ]
+  },
+  "firewall": {
+    "uk": [
+      "брандмауер",
+      "захист мережі"
+    ],
+    "en": [
+      "firewall",
+      "network protection"
+    ]
+  },
+  "ladder": {
+    "uk": [
+      "драбина",
+      "ремонт"
+    ],
+    "en": [
+      "ladder",
+      "repair"
+    ]
+  },
+  "sliders-vertical": {
+    "uk": [
+      "вертикальні повзунки"
+    ],
+    "en": [
+      "sliders vertical"
+    ]
+  },
+  "usb-drive": {
+    "uk": [
+      "флешка"
+    ],
+    "en": [
+      "usb",
+      "flash drive"
+    ]
+  },
+  "battery-warning": {
+    "uk": [
+      "попередження батареї"
+    ],
+    "en": [
+      "battery warning"
+    ]
+  },
+  "terminal-square": {
+    "uk": [
+      "термінал"
+    ],
+    "en": [
+      "terminal",
+      "console"
+    ]
+  },
+  "git-pull-request": {
+    "uk": [
+      "запит на злиття"
+    ],
+    "en": [
+      "pull request"
+    ]
+  },
+  "bug-fix": {
+    "uk": [
+      "помилка",
+      "жук"
+    ],
+    "en": [
+      "bug",
+      "debug"
+    ]
+  },
+  "nodes-triangle": {
+    "uk": [
+      "вебхук"
+    ],
+    "en": [
+      "webhook",
+      "api"
+    ]
+  },
+  "toggle-switch": {
+    "uk": [
+      "тумблер"
+    ],
+    "en": [
+      "toggle",
+      "switch"
+    ]
+  },
+  "gauge-meter": {
+    "uk": [
+      "спідометр"
+    ],
+    "en": [
+      "gauge",
+      "meter"
+    ]
+  },
+  "sliders": {
+    "uk": [
+      "параметри"
+    ],
+    "en": [
+      "settings",
+      "sliders"
+    ]
+  },
+  "api-endpoint": {
+    "uk": [
+      "точка api"
+    ],
+    "en": [
+      "api",
+      "endpoint"
+    ]
+  },
+  "sdk-box": {
+    "uk": [
+      "пакет sdk"
+    ],
+    "en": [
+      "sdk",
+      "library"
+    ]
+  },
+  "pipeline-flow": {
+    "uk": [
+      "пайплайн"
+    ],
+    "en": [
+      "pipeline",
+      "ci"
+    ]
+  },
+  "workflow-nodes": {
+    "uk": [
+      "воркфлоу"
+    ],
+    "en": [
+      "workflow",
+      "nodes"
+    ]
+  },
+  "container-box": {
+    "uk": [
+      "контейнер"
+    ],
+    "en": [
+      "container",
+      "docker"
+    ]
+  },
+  "env-vars": {
+    "uk": [
+      "змінні середовища"
+    ],
+    "en": [
+      "env",
+      "variables"
+    ]
+  },
+  "compile-gear": {
+    "uk": [
+      "компіляція"
+    ],
+    "en": [
+      "compile",
+      "build"
+    ]
+  },
+  "lint-check": {
+    "uk": [
+      "лінтер"
+    ],
+    "en": [
+      "lint",
+      "check"
+    ]
+  },
+  "test-flask": {
+    "uk": [
+      "тестування"
+    ],
+    "en": [
+      "test",
+      "lab"
+    ]
+  },
+  "memory-ram": {
+    "uk": [
+      "оперативна пам’ять"
+    ],
+    "en": [
+      "ram",
+      "memory"
+    ]
+  },
+  "cache-bolt": {
+    "uk": [
+      "кеш"
+    ],
+    "en": [
+      "cache",
+      "fast"
+    ]
+  },
+  "queue-stack": {
+    "uk": [
+      "черга повідомлень"
+    ],
+    "en": [
+      "queue",
+      "fifo"
+    ]
+  },
+  "trace-span": {
+    "uk": [
+      "трейсинг"
+    ],
+    "en": [
+      "trace",
+      "span"
+    ]
+  },
+  "sandbox-cube": {
+    "uk": [
+      "пісочниця"
+    ],
+    "en": [
+      "sandbox",
+      "isolated"
+    ]
+  },
+  "vm-instance": {
+    "uk": [
+      "віртуальна машина"
+    ],
+    "en": [
+      "vm",
+      "instance"
+    ]
+  },
+  "cron-clock": {
+    "uk": [
+      "розклад cron"
+    ],
+    "en": [
+      "cron",
+      "schedule"
+    ]
+  },
+  "cli-prompt": {
+    "uk": [
+      "командний рядок"
+    ],
+    "en": [
+      "cli",
+      "prompt"
+    ]
+  },
+  "git-stash": {
+    "uk": [
+      "схованка git"
+    ],
+    "en": [
+      "git stash"
+    ]
+  },
+  "git-rebase": {
+    "uk": [
+      "перебазування git"
+    ],
+    "en": [
+      "git rebase"
+    ]
+  },
+  "graphql-hex": {
+    "uk": [
+      "схема graphql"
+    ],
+    "en": [
+      "graphql",
+      "schema"
+    ]
+  },
+  "rest-brackets": {
+    "uk": [
+      "rest api"
+    ],
+    "en": [
+      "rest",
+      "api"
+    ]
+  },
+  "package-npm": {
+    "uk": [
+      "пакет"
+    ],
+    "en": [
+      "package",
+      "module"
+    ]
+  },
+  "schema-erd": {
+    "uk": [
+      "схема бази"
+    ],
+    "en": [
+      "erd",
+      "schema"
+    ]
+  },
+  "query-sql": {
+    "uk": [
+      "запит sql"
+    ],
+    "en": [
+      "sql",
+      "query"
+    ]
+  },
+  "shard-split": {
+    "uk": [
+      "шардинг"
+    ],
+    "en": [
+      "shard",
+      "partition"
+    ]
+  },
+  "replica-sync": {
+    "uk": [
+      "репліка"
+    ],
+    "en": [
+      "replica",
+      "mirror"
+    ]
+  },
+  "circuit-breaker": {
+    "uk": [
+      "запобіжник"
+    ],
+    "en": [
+      "circuit breaker"
+    ]
+  },
+  "motherboard": {
+    "uk": [
+      "материнська плата"
+    ],
+    "en": [
+      "motherboard",
+      "pcb"
+    ]
+  },
+  "gpu-card": {
+    "uk": [
+      "відеокарта"
+    ],
+    "en": [
+      "gpu",
+      "graphics"
+    ]
+  },
+  "nvme-ssd": {
+    "uk": [
+      "накопичувач ssd"
+    ],
+    "en": [
+      "ssd",
+      "nvme"
+    ]
+  },
+  "fan-cooling": {
+    "uk": [
+      "вентилятор"
+    ],
+    "en": [
+      "fan",
+      "cooling"
+    ]
+  },
+  "oscilloscope": {
+    "uk": [
+      "осцилограф"
+    ],
+    "en": [
+      "oscilloscope",
+      "wave"
+    ]
+  },
+  "waveform-square": {
+    "uk": [
+      "прямокутний сигнал"
+    ],
+    "en": [
+      "square wave"
+    ]
+  },
+  "waveform-saw": {
+    "uk": [
+      "пилкоподібний сигнал"
+    ],
+    "en": [
+      "sawtooth wave"
+    ]
+  },
+  "gyro-axis": {
+    "uk": [
+      "гіроскоп"
+    ],
+    "en": [
+      "gyroscope",
+      "3d"
+    ]
+  },
+  "voltage-v": {
+    "uk": [
+      "напруга"
+    ],
+    "en": [
+      "voltage",
+      "power"
+    ]
+  },
+  "ohm-resistor": {
+    "uk": [
+      "резистор"
+    ],
+    "en": [
+      "resistor",
+      "ohm"
+    ]
+  },
+  "capacitor": {
+    "uk": [
+      "конденсатор"
+    ],
+    "en": [
+      "capacitor",
+      "circuit"
+    ]
+  },
+  "diode": {
+    "uk": [
+      "діод"
+    ],
+    "en": [
+      "diode",
+      "electronics"
+    ]
+  },
+  "transistor": {
+    "uk": [
+      "транзистор"
+    ],
+    "en": [
+      "transistor"
+    ]
+  },
+  "inductor-coil": {
+    "uk": [
+      "котушка"
+    ],
+    "en": [
+      "inductor",
+      "coil"
+    ]
+  },
+  "ground-earth": {
+    "uk": [
+      "заземлення"
+    ],
+    "en": [
+      "ground",
+      "earth"
+    ]
+  },
+  "logic-and": {
+    "uk": [
+      "логічне І"
+    ],
+    "en": [
+      "and gate",
+      "logic"
+    ]
+  },
+  "logic-or": {
+    "uk": [
+      "логічне АБО"
+    ],
+    "en": [
+      "or gate",
+      "logic"
+    ]
+  },
+  "logic-not": {
+    "uk": [
+      "логічне НЕ"
+    ],
+    "en": [
+      "not gate",
+      "inverter"
+    ]
+  },
+  "migrate-db": {
+    "uk": [
+      "міграція бази"
+    ],
+    "en": [
+      "migrate",
+      "database"
+    ]
+  },
+  "inspect-element": {
+    "uk": [
+      "інспектор елементів"
+    ],
+    "en": [
+      "inspect",
+      "dom"
+    ]
+  },
+  "dom-tree": {
+    "uk": [
+      "дерево dom"
+    ],
+    "en": [
+      "dom",
+      "tree"
+    ]
+  },
+  "console-log": {
+    "uk": [
+      "консоль логів"
+    ],
+    "en": [
+      "console",
+      "stdout"
+    ]
+  },
+  "breakpoints": {
+    "uk": [
+      "точки зупинки"
+    ],
+    "en": [
+      "breakpoint",
+      "debug"
+    ]
+  },
+  "watch-expr": {
+    "uk": [
+      "спостереження"
+    ],
+    "en": [
+      "watch",
+      "debug"
+    ]
+  },
+  "call-stack": {
+    "uk": [
+      "стек викликів"
+    ],
+    "en": [
+      "call stack"
+    ]
+  },
+  "throttle-valve": {
+    "uk": [
+      "обмежувач"
+    ],
+    "en": [
+      "throttle",
+      "valve"
+    ]
+  },
+  "index-db": {
+    "uk": [
+      "індекс бази"
+    ],
+    "en": [
+      "index",
+      "btree"
+    ]
+  },
+  "pr-merged": {
+    "uk": [
+      "злитий pr"
+    ],
+    "en": [
+      "merged",
+      "pr"
+    ]
+  },
+  "pr-draft": {
+    "uk": [
+      "чернетка pr"
+    ],
+    "en": [
+      "draft pr"
+    ]
+  },
+  "cache-hit": {
+    "uk": [
+      "потрапляння в кеш"
+    ],
+    "en": [
+      "cache hit"
+    ]
+  },
+  "thread-pool": {
+    "uk": [
+      "пул потоків"
+    ],
+    "en": [
+      "threads",
+      "pool"
+    ]
+  },
+  "garbage-collect": {
+    "uk": [
+      "збирач сміття"
+    ],
+    "en": [
+      "gc",
+      "cleanup"
+    ]
+  },
+  "heap-memory": {
+    "uk": [
+      "купа пам’яті"
+    ],
+    "en": [
+      "heap",
+      "memory"
+    ]
+  },
+  "stack-frame": {
+    "uk": [
+      "кадр стеку"
+    ],
+    "en": [
+      "stack frame"
+    ]
+  },
+  "register-cpu": {
+    "uk": [
+      "регістр"
+    ],
+    "en": [
+      "register",
+      "cpu"
+    ]
+  },
+  "interrupt-irq": {
+    "uk": [
+      "переривання"
+    ],
+    "en": [
+      "irq",
+      "interrupt"
+    ]
+  },
+  "dma-transfer": {
+    "uk": [
+      "прямий доступ"
+    ],
+    "en": [
+      "dma",
+      "transfer"
+    ]
+  },
+  "bios-chip": {
+    "uk": [
+      "прошивка bios"
+    ],
+    "en": [
+      "bios",
+      "firmware"
+    ]
+  },
+  "bootloader": {
+    "uk": [
+      "завантажувач"
+    ],
+    "en": [
+      "bootloader",
+      "boot"
+    ]
+  },
+  "kernel-core": {
+    "uk": [
+      "ядро системи"
+    ],
+    "en": [
+      "kernel",
+      "core"
+    ]
+  },
+  "mount-drive": {
+    "uk": [
+      "монтування диска"
+    ],
+    "en": [
+      "mount",
+      "volume"
+    ]
+  },
+  "partition-disk": {
+    "uk": [
+      "розділ диска"
+    ],
+    "en": [
+      "partition",
+      "disk"
+    ]
+  },
+  "docker-layers": {
+    "uk": [
+      "шари образу"
+    ],
+    "en": [
+      "image layers"
+    ]
+  },
+  "temp-sensor": {
+    "uk": [
+      "датчик температури"
+    ],
+    "en": [
+      "temperature",
+      "sensor"
+    ]
+  },
+  "humidity-drop": {
+    "uk": [
+      "датчик вологості"
+    ],
+    "en": [
+      "humidity",
+      "sensor"
+    ]
+  },
+  "pressure-gauge": {
+    "uk": [
+      "барометр"
+    ],
+    "en": [
+      "pressure",
+      "gauge"
+    ]
+  },
+  "accel-vector": {
+    "uk": [
+      "акселерометр"
+    ],
+    "en": [
+      "accelerometer"
+    ]
+  },
+  "printer-3d": {
+    "uk": [
+      "3d-принтер"
+    ],
+    "en": [
+      "3d printer"
+    ]
+  },
+  "battery-half": {
+    "uk": [
+      "заряд 50%"
+    ],
+    "en": [
+      "battery half"
+    ]
+  },
+  "monitor-check": {
+    "uk": [
+      "екран готовий"
+    ],
+    "en": [
+      "monitor check"
+    ]
+  },
+  "laptop-code": {
+    "uk": [
+      "ноутбук розробника"
+    ],
+    "en": [
+      "laptop code"
+    ]
+  },
+  "database-x": {
+    "uk": [
+      "помилка бази"
+    ],
+    "en": [
+      "database error"
+    ]
+  },
+  "database-plus": {
+    "uk": [
+      "додати базу"
+    ],
+    "en": [
+      "database plus"
+    ]
+  },
+  "cpu-alert": {
+    "uk": [
+      "перевантаження цп"
+    ],
+    "en": [
+      "cpu alert"
+    ]
+  },
+  "memory-alert": {
+    "uk": [
+      "нестача пам’яті"
+    ],
+    "en": [
+      "memory alert"
+    ]
+  },
+  "terminal-plus": {
+    "uk": [
+      "новий термінал"
+    ],
+    "en": [
+      "new terminal"
+    ]
+  },
+  "git-compare": {
+    "uk": [
+      "порівняння гілок"
+    ],
+    "en": [
+      "git compare"
+    ]
+  },
+  "git-fork": {
+    "uk": [
+      "форк"
+    ],
+    "en": [
+      "git fork"
+    ]
+  },
+  "sliders-box": {
+    "uk": [
+      "панель налаштувань"
+    ],
+    "en": [
+      "settings box"
+    ]
+  },
+  "wrench-check": {
+    "uk": [
+      "ремонт виконано"
+    ],
+    "en": [
+      "fixed",
+      "wrench"
+    ]
+  },
+  "release-pipeline": {
+    "uk": [
+      "конвеєр релізу"
+    ],
+    "en": [
+      "release pipeline"
+    ]
+  },
+  "feature-release": {
+    "uk": [
+      "випуск функції"
+    ],
+    "en": [
+      "feature release"
+    ]
+  },
+  "rolling-deploy": {
+    "uk": [
+      "поступове розгортання"
+    ],
+    "en": [
+      "rolling deploy"
+    ]
+  },
+  "blue-green-deploy": {
+    "uk": [
+      "синьо-зелене розгортання"
+    ],
+    "en": [
+      "blue green deploy"
+    ]
+  },
+  "canary-release": {
+    "uk": [
+      "канарковий реліз"
+    ],
+    "en": [
+      "canary release"
+    ]
+  },
+  "health-check": {
+    "uk": [
+      "перевірка стану"
+    ],
+    "en": [
+      "health check"
+    ]
+  },
+  "dependency-graph": {
+    "uk": [
+      "граф залежностей"
+    ],
+    "en": [
+      "dependency graph"
+    ]
+  },
+  "code-coverage": {
+    "uk": [
+      "покриття коду тестами"
+    ],
+    "en": [
+      "code coverage"
+    ]
+  },
+  "flaky-test": {
+    "uk": [
+      "нестабільний тест"
+    ],
+    "en": [
+      "flaky test"
+    ]
+  },
+  "secret-store": {
+    "uk": [
+      "сховище секретів"
+    ],
+    "en": [
+      "secret store"
+    ]
+  },
+  "offline-mode": {
+    "uk": [
+      "режим без мережі"
+    ],
+    "en": [
+      "offline mode"
+    ]
+  },
+  "reduced-motion": {
+    "uk": [
+      "зменшення анімації"
+    ],
+    "en": [
+      "reduced motion"
+    ]
+  },
+  "high-contrast": {
+    "uk": [
+      "високий контраст"
+    ],
+    "en": [
+      "high contrast"
+    ]
+  },
+  "one-handed-mode": {
+    "uk": [
+      "режим однією рукою"
+    ],
+    "en": [
+      "one handed mode"
+    ]
+  },
+  "screen-reader": {
+    "uk": [
+      "читання екрана вголос"
+    ],
+    "en": [
+      "screen reader"
+    ]
+  },
+  "data-saver": {
+    "uk": [
+      "економія трафіку"
+    ],
+    "en": [
+      "data saver"
+    ]
+  },
+  "focus-mode": {
+    "uk": [
+      "режим фокусування"
+    ],
+    "en": [
+      "focus mode"
+    ]
+  },
+  "notification-summary": {
+    "uk": [
+      "підсумок сповіщень"
+    ],
+    "en": [
+      "notification summary"
+    ]
+  },
+  "sync-on-wifi": {
+    "uk": [
+      "синхронізація через Wi-Fi"
+    ],
+    "en": [
+      "sync on wifi"
+    ]
+  },
+  "scheduled-theme": {
+    "uk": [
+      "тема за розкладом"
+    ],
+    "en": [
+      "scheduled theme"
+    ]
+  }
 }

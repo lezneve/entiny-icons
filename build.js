@@ -1,23 +1,30 @@
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parseSvg, PRESENTATION_ATTRS } from "./src/lib/svg/index.js";
 
 const check = process.argv.includes("--check");
+const strictVariants = process.argv.includes("--strict-variants");
 const sources = [
   ["outline", ""],
+  ["filled", "-filled"],
 ];
 const NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const errors = [];
 const warnings = [];
 const icons = {};
 
-const list = (directory) => readdirSync(new URL(`./icons/${directory}/`, import.meta.url))
-  .filter((file) => file.endsWith(".svg")).sort();
+const list = (directory) => {
+  const dirUrl = new URL(`./icons/${directory}/`, import.meta.url);
+  if (!existsSync(dirUrl)) return [];
+  return readdirSync(dirUrl).filter((file) => file.endsWith(".svg")).sort();
+};
 const baseFiles = list("outline");
 const sourceFiles = sources.flatMap(([directory, suffix]) => {
   const files = list(directory);
   if (suffix) {
-    for (const file of baseFiles) {
-      if (!files.includes(file)) errors.push(`${directory}/${file}: missing style variant`);
+    if (strictVariants) {
+      for (const file of baseFiles) {
+        if (!files.includes(file)) errors.push(`${directory}/${file}: missing style variant`);
+      }
     }
     for (const file of files) {
       if (!baseFiles.includes(file)) errors.push(`${directory}/${file}: missing base icon`);
@@ -73,7 +80,8 @@ for (const file of readdirSync(catalogDir).filter((f) => f.endsWith(".json")).so
   }
 }
 for (const name of Object.keys(icons)) {
-  if (!catNames.has(name)) errors.push(`catalog: missing entry for "${name}"`);
+  const baseName = name.replace(/-filled$/, "");
+  if (!catNames.has(baseName)) errors.push(`catalog: missing entry for "${name}"`);
 }
 for (const name of catNames) {
   if (!Object.hasOwn(icons, name)) errors.push(`catalog: orphaned entry "${name}"`);

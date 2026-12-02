@@ -1,0 +1,440 @@
+{
+  "surgical-mask": {
+    "uk": [
+      "медична маска",
+      "захист обличчя"
+    ],
+    "en": [
+      "surgical mask",
+      "medical mask"
+    ]
+  },
+  "medical-record": {
+    "uk": [
+      "медична картка",
+      "медичний запис"
+    ],
+    "en": [
+      "medical record",
+      "patient chart"
+    ]
+  },
+  "liver": {
+    "uk": [
+      "печінка",
+      "анатомія"
+    ],
+    "en": [
+      "liver",
+      "anatomy",
+      "organ"
+    ]
+  },
+  "stomach": {
+    "uk": [
+      "шлунок",
+      "травлення"
+    ],
+    "en": [
+      "stomach",
+      "digestion"
+    ]
+  },
+  "pancreas": {
+    "uk": [
+      "підшлункова залоза",
+      "анатомія"
+    ],
+    "en": [
+      "pancreas",
+      "anatomy"
+    ]
+  },
+  "bladder": {
+    "uk": [
+      "сечовий міхур",
+      "анатомія"
+    ],
+    "en": [
+      "bladder",
+      "urinary"
+    ]
+  },
+  "uterus": {
+    "uk": [
+      "матка",
+      "жіноча анатомія"
+    ],
+    "en": [
+      "uterus",
+      "womb"
+    ]
+  },
+  "thyroid": {
+    "uk": [
+      "щитоподібна залоза",
+      "анатомія"
+    ],
+    "en": [
+      "thyroid",
+      "gland"
+    ]
+  },
+  "blood-vessel": {
+    "uk": [
+      "кровоносні судини",
+      "судинна система"
+    ],
+    "en": [
+      "blood vessel",
+      "vascular"
+    ]
+  },
+  "brain-organ": {
+    "uk": [
+      "мозок",
+      "анатомія"
+    ],
+    "en": [
+      "brain",
+      "anatomy",
+      "organ"
+    ]
+  },
+  "bandage": {
+    "uk": [
+      "пластир"
+    ],
+    "en": [
+      "bandage",
+      "health"
+    ]
+  },
+  "blood-drop-plus": {
+    "uk": [
+      "донорство крові"
+    ],
+    "en": [
+      "blood donation",
+      "blood drop"
+    ]
+  },
+  "blood-pressure-cuff": {
+    "uk": [
+      "манжета тонометра",
+      "вимірювання тиску"
+    ],
+    "en": [
+      "blood pressure cuff",
+      "sphygmomanometer",
+      "blood pressure"
+    ]
+  },
+  "cane": {
+    "uk": [
+      "тростина"
+    ],
+    "en": [
+      "cane",
+      "walking stick"
+    ]
+  },
+  "crutches": {
+    "uk": [
+      "милиці",
+      "підтримка під час ходьби"
+    ],
+    "en": [
+      "crutches",
+      "mobility aid"
+    ]
+  },
+  "defibrillator": {
+    "uk": [
+      "дефібрилятор"
+    ],
+    "en": [
+      "defibrillator",
+      "aed"
+    ]
+  },
+  "ecg-monitor": {
+    "uk": [
+      "монітор екг",
+      "кардіограма",
+      "пульс"
+    ],
+    "en": [
+      "ECG monitor",
+      "EKG",
+      "heart rhythm"
+    ]
+  },
+  "first-aid-kit": {
+    "uk": [
+      "аптечка",
+      "медицина"
+    ],
+    "en": [
+      "first aid kit",
+      "medical"
+    ]
+  },
+  "glucose-meter": {
+    "uk": [
+      "глюкометр",
+      "рівень цукру",
+      "діабет"
+    ],
+    "en": [
+      "glucose meter",
+      "blood sugar",
+      "diabetes"
+    ]
+  },
+  "hearing-aid": {
+    "uk": [
+      "слуховий апарат",
+      "слух"
+    ],
+    "en": [
+      "hearing aid",
+      "hearing device"
+    ]
+  },
+  "hospital": {
+    "uk": [
+      "лікарня",
+      "медицина"
+    ],
+    "en": [
+      "hospital",
+      "clinic"
+    ]
+  },
+  "inhaler": {
+    "uk": [
+      "інгалятор",
+      "астма",
+      "дихання"
+    ],
+    "en": [
+      "inhaler",
+      "asthma",
+      "breathing"
+    ]
+  },
+  "kidney": {
+    "uk": [
+      "нирка",
+      "анатомія"
+    ],
+    "en": [
+      "kidney",
+      "anatomy",
+      "organ"
+    ]
+  },
+  "lungs": {
+    "uk": [
+      "легені"
+    ],
+    "en": [
+      "lungs",
+      "breathing"
+    ]
+  },
+  "medical-cross": {
+    "uk": [
+      "медичний хрест"
+    ],
+    "en": [
+      "medical cross",
+      "health"
+    ]
+  },
+  "oxygen-tank": {
+    "uk": [
+      "кисневий балон",
+      "кисень",
+      "дихання"
+    ],
+    "en": [
+      "oxygen tank",
+      "oxygen cylinder",
+      "respiratory"
+    ]
+  },
+  "pill-bottle": {
+    "uk": [
+      "пігулки",
+      "ліки"
+    ],
+    "en": [
+      "pill bottle",
+      "medicine"
+    ]
+  },
+  "pill-capsule": {
+    "uk": [
+      "таблетка"
+    ],
+    "en": [
+      "pill",
+      "medicine"
+    ]
+  },
+  "pill-stack": {
+    "uk": [
+      "капсули",
+      "віджети"
+    ],
+    "en": [
+      "pill stack"
+    ]
+  },
+  "pulse-oximeter": {
+    "uk": [
+      "пульсоксиметр",
+      "рівень кисню",
+      "пульс"
+    ],
+    "en": [
+      "pulse oximeter",
+      "oxygen saturation",
+      "SpO2"
+    ]
+  },
+  "spine": {
+    "uk": [
+      "хребет",
+      "анатомія",
+      "постава"
+    ],
+    "en": [
+      "spine",
+      "vertebrae",
+      "anatomy"
+    ]
+  },
+  "stethoscope": {
+    "uk": [
+      "стетоскоп",
+      "лікар"
+    ],
+    "en": [
+      "stethoscope",
+      "doctor"
+    ]
+  },
+  "syringe": {
+    "uk": [
+      "шприц",
+      "укол"
+    ],
+    "en": [
+      "syringe",
+      "injection"
+    ]
+  },
+  "tooth": {
+    "uk": [
+      "зуб",
+      "стоматологія"
+    ],
+    "en": [
+      "tooth",
+      "dental"
+    ]
+  },
+  "wheelchair": {
+    "uk": [
+      "інвалідний візок",
+      "доступність"
+    ],
+    "en": [
+      "wheelchair",
+      "accessibility"
+    ]
+  },
+  "iv-drip": {
+    "uk": [
+      "внутрішньовенна крапельниця"
+    ],
+    "en": [
+      "iv drip"
+    ]
+  },
+  "medical-stretcher": {
+    "uk": [
+      "медичні ноші"
+    ],
+    "en": [
+      "medical stretcher"
+    ]
+  },
+  "walker-frame": {
+    "uk": [
+      "ходунки"
+    ],
+    "en": [
+      "walker frame"
+    ]
+  },
+  "otoscope": {
+    "uk": [
+      "отоскоп"
+    ],
+    "en": [
+      "otoscope"
+    ]
+  },
+  "dental-drill": {
+    "uk": [
+      "стоматологічний дриль"
+    ],
+    "en": [
+      "dental drill"
+    ]
+  },
+  "reflex-hammer": {
+    "uk": [
+      "неврологічний молоточок"
+    ],
+    "en": [
+      "reflex hammer"
+    ]
+  },
+  "surgical-scalpel": {
+    "uk": [
+      "хірургічний скальпель"
+    ],
+    "en": [
+      "surgical scalpel"
+    ]
+  },
+  "specimen-cup": {
+    "uk": [
+      "контейнер для зразка"
+    ],
+    "en": [
+      "specimen cup"
+    ]
+  },
+  "arm-sling": {
+    "uk": [
+      "підтримувальна пов'язка для руки"
+    ],
+    "en": [
+      "arm sling"
+    ]
+  },
+  "heart-monitor-lead": {
+    "uk": [
+      "електроди кардіомонітора"
+    ],
+    "en": [
+      "heart monitor leads"
+    ]
+  }
+}

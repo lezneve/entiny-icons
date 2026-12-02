@@ -57,14 +57,22 @@ const topics = [
                 </label>
               ))}
             </fieldset>
-            <label class="sort">
-              <span class="screen-reader-only" data-en="sort icons">сортування іконок</span>
-              <select id="sort">
-                <option value="pack" data-en="pack order">порядок паку</option>
-                <option value="asc" data-en="name a → z">назва a → z</option>
-                <option value="desc" data-en="name z → a">назва z → a</option>
-              </select>
-            </label>
+            <div class="tools-right">
+              <fieldset class="styles gallery-styles" id="gallery-styles">
+                <legend class="screen-reader-only" data-en="icon style">стиль іконок</legend>
+                <label><input type="radio" name="gallery-style" value="outline" checked><span data-en="outline">контур</span></label>
+                <label><input type="radio" name="gallery-style" value="filled"><span data-en="filled">залитий</span></label>
+              </fieldset>
+              <label class="sort">
+                <span class="screen-reader-only" data-en="sort icons">сортування іконок</span>
+                <select id="sort">
+                  <option value="recent" data-en="newest first">спочатку нові</option>
+                  <option value="pack" data-en="pack order">порядок паку</option>
+                  <option value="asc" data-en="name a → z">назва a → z</option>
+                  <option value="desc" data-en="name z → a">назва z → a</option>
+                </select>
+              </label>
+            </div>
             <output class="result-count" id="count"></output>
           </div>
         </div>

@@ -43,31 +43,36 @@ export async function loadPack() {
   return loading;
 }
 
-export function getPackedEntry(name) {
+export function hasStyle(name, style = "outline") {
+  return Boolean(style === "filled" ? packData?.filled?.[name] : packData?.icons?.[name]);
+}
+
+export function getPackedEntry(name, style = "outline") {
+  if (style === "filled") return packData?.filled?.[name] ?? null;
   return packData?.icons?.[name] ?? null;
 }
 
-export function getUnpackedIcon(name) {
-  const entry = getPackedEntry(name);
+export function getUnpackedIcon(name, style = "outline") {
+  const entry = getPackedEntry(name, style);
   return entry ? unpackIcon(entry) : null;
 }
 
-export function renderIconSource(name, options) {
-  const entry = getPackedEntry(name);
+export function renderIconSource(name, options, style = "outline") {
+  const entry = getPackedEntry(name, style);
   return entry ? serializeSvg(entry, options) : null;
 }
 
-export function renderIconElement(name, options) {
-  const src = renderIconSource(name, options);
+export function renderIconElement(name, options, style = "outline") {
+  const src = renderIconSource(name, options, style);
   return src ? svgFromMarkup(src) : null;
 }
 
-function appendSymbols(names, icons) {
+function appendSymbols(names, icons, prefix = "ei-") {
   const symbolsXml = names
     .map((name) => {
       const entry = icons[name];
       const viewBox = typeof entry === "object" && entry.v ? entry.v : "0 0 24 24";
-      return `<symbol id="ei-${name}" viewBox="${viewBox}">${serializeSymbolBody(entry)}</symbol>`;
+      return `<symbol id="${prefix}${name}" viewBox="${viewBox}">${serializeSymbolBody(entry)}</symbol>`;
     })
     .join("");
 
@@ -83,44 +88,51 @@ function appendSymbols(names, icons) {
  * Lazily parse and register a batch of <symbol> nodes into `#ei-sprite`
  * using ONE DOMParser XML parse per batch (falling back per-icon on error).
  */
-export function registerSymbols(names) {
-  const icons = packData?.icons;
+export function registerSymbols(names, style = "outline") {
+  const icons = style === "filled" ? packData?.filled : packData?.icons;
   if (!icons) return;
 
+  const prefix = style === "filled" ? "ei-filled-" : "ei-";
   const missing = [];
   for (const name of names) {
-    if (!registered.has(name) && icons[name] !== undefined) {
-      registered.add(name);
+    const key = `${style}:${name}`;
+    if (!registered.has(key) && icons[name] !== undefined) {
+      registered.add(key);
       missing.push(name);
     }
   }
   if (!missing.length) return;
 
   try {
-    appendSymbols(missing, icons);
+    appendSymbols(missing, icons, prefix);
   } catch {
     for (const name of missing) {
       try {
-        appendSymbols([name], icons);
+        appendSymbols([name], icons, prefix);
       } catch {}
     }
   }
 }
 
 /** Create a lightweight <svg><use href="#ei-name"/></svg> glyph element. */
-export function createGlyph(name, className = "glyph") {
+export function createGlyph(name, className = "glyph", style = "outline") {
   const svg = document.createElementNS(SVG_NS, "svg");
   svg.setAttribute("class", className);
   svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("fill", OUTLINE_ATTRS.fill);
-  svg.setAttribute("stroke", OUTLINE_ATTRS.stroke);
-  svg.setAttribute("stroke-width", OUTLINE_ATTRS["stroke-width"]);
-  svg.setAttribute("stroke-linecap", OUTLINE_ATTRS["stroke-linecap"]);
-  svg.setAttribute("stroke-linejoin", OUTLINE_ATTRS["stroke-linejoin"]);
+  if (style === "filled") {
+    svg.setAttribute("fill", "currentColor");
+    svg.setAttribute("stroke", "none");
+  } else {
+    svg.setAttribute("fill", OUTLINE_ATTRS.fill);
+    svg.setAttribute("stroke", OUTLINE_ATTRS.stroke);
+    svg.setAttribute("stroke-width", OUTLINE_ATTRS["stroke-width"]);
+    svg.setAttribute("stroke-linecap", OUTLINE_ATTRS["stroke-linecap"]);
+    svg.setAttribute("stroke-linejoin", OUTLINE_ATTRS["stroke-linejoin"]);
+  }
   svg.setAttribute("aria-hidden", "true");
 
   const use = document.createElementNS(SVG_NS, "use");
-  use.setAttribute("href", `#ei-${name}`);
+  use.setAttribute("href", `#${style === "filled" ? "ei-filled-" : "ei-"}${name}`);
   svg.appendChild(use);
   return svg;
 }

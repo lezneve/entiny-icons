@@ -1,516 +1,3698 @@
 {
-  "pill-stack": {"uk":["капсули","віджети"],"en":["pill stack"]},
-  "add": {"uk":["додати","плюс"],"en":["add"]},
-  "clock": {"uk":["годинник","час"],"en":["clock","time","recent"]},
-  "layers": {"uk":["шари","категорії"],"en":["layers","stack","group"]},
-  "grid": {"uk":["сітка","чотири плитки","сітка 2 на 2","плитки"],"en":["grid","tiles","layout","dashboard","grid 2x2","layout grid","apps"]},
-  "warning": {"uk":["попередження","увага"],"en":["warning"]},
-  "circle": {"uk":["коло","кружечок","радіокнопка порожня"],"en":["circle","radio unchecked"]},
-  "trash": {"uk":["видалити","кошик"],"en":["trash","delete","remove"]},
-  "book": {"uk":["книга","документація","довідка"],"en":["book","docs","documentation","manual"]},
-  "check": {"uk":["галочка","готово","підтвердити"],"en":["check","tick","done","confirm"]},
-  "close": {"uk":["закрити","хрестик","скасувати"],"en":["close","x","cancel","dismiss"]},
-  "menu": {"uk":["меню","гамбургер","список"],"en":["menu","hamburger","navigation","list"]},
-  "calendar": {"uk":["календар","дата","розклад"],"en":["calendar","date","schedule","event"]},
-  "mail": {"uk":["пошта","лист","конверт"],"en":["mail","email","envelope","message"]},
-  "info": {"uk":["інформація","довідка"],"en":["info","information","about","help"]},
-  "refresh": {"uk":["оновити","перезавантажити"],"en":["refresh","reload","sync"]},
-  "star": {"uk":["зірка","обране"],"en":["star","favorite"]},
-  "heart": {"uk":["серце","вподобати"],"en":["heart","like","love"]},
-  "more": {"uk":["більше","три крапки"],"en":["more","dots","ellipsis"]},
-  "gift": {"uk":["подарунок"],"en":["gift","present"]},
-  "help": {"uk":["допомога","питання","довідка"],"en":["help","question"]},
-  "lightbulb": {"uk":["ідея","лампочка"],"en":["lightbulb","idea","tip"]},
-  "hourglass": {"uk":["пісочний годинник","очікування"],"en":["hourglass","wait","timer","hourglass-timer","hourglass timer"]},
-  "zoom-in": {"uk":["збільшити"],"en":["zoom in","magnify"]},
-  "zoom-out": {"uk":["зменшити"],"en":["zoom out"]},
-  "fullscreen": {"uk":["повний екран"],"en":["fullscreen","expand"]},
-  "fullscreen-exit": {"uk":["вийти з повного екрана"],"en":["exit fullscreen"]},
-  "minimize": {"uk":["згорнути вікно","згорнути діагонально"],"en":["minimize window","minimize","exit fullscreen"]},
-  "maximize": {"uk":["розгорнути вікно","розгорнути діагонально"],"en":["maximize window","maximize","fullscreen"]},
-  "circle-alert": {"uk":["увага","попередження"],"en":["circle alert warning","alert","warning"]},
-  "circle-x": {"uk":["помилка","збій системи","скасовано","промах кешу"],"en":["circle x error close","downtime","error","cancel","close","cache miss"]},
-  "circle-check": {"uk":["успіх","доступність","закрита задача"],"en":["circle check success done","uptime","status","issue closed"]},
-  "slider": {"uk":["повзунок"],"en":["slider range"]},
-  "toggle-on": {"uk":["перемикач увімкнено"],"en":["toggle on switch"]},
-  "toggle-off": {"uk":["перемикач вимкнено"],"en":["toggle off switch"]},
-  "tag": {"uk":["тег","мітка"],"en":["tag","label"]},
-  "stats": {"uk":["статистика","графік","лінійний графік"],"en":["stats","chart","analytics","line chart"]},
-  "crown": {"uk":["корона","преміум"],"en":["crown","premium","king","vip"]},
-  "diamond": {"uk":["діамант","кристал"],"en":["diamond","gem"]},
-  "bolt": {"uk":["блискавка","швидко"],"en":["bolt","lightning","fast"]},
-  "rocket": {"uk":["ракета","запуск"],"en":["rocket","launch","boost"]},
-  "trophy": {"uk":["кубок","нагорода"],"en":["trophy","award","cup","winner"]},
-  "cake": {"uk":["торт","день народження"],"en":["cake","birthday"]},
-  "flame": {"uk":["вогонь","полум'я"],"en":["flame","fire","hot"]},
-  "bomb": {"uk":["бомба","самознищення"],"en":["bomb","self destruct"]},
-  "timer": {"uk":["таймер","секундомір"],"en":["timer","stopwatch"]},
-  "briefcase": {"uk":["портфель","робота"],"en":["briefcase","work","business"]},
-  "drop": {"uk":["крапля","розмиття"],"en":["drop","blur","water"]},
-  "bug": {"uk":["баг","помилка"],"en":["bug","report","error"]},
-  "hand": {"uk":["рука","піднята рука"],"en":["hand","raise hand"]},
-  "pointer": {"uk":["курсор","вказівник"],"en":["pointer","cursor"]},
-  "grip": {"uk":["перетягнути","ручка","ручка перетягування"],"en":["grip","drag handle","reorder"]},
-  "calendar-check": {"uk":["календар готово"],"en":["calendar check","done","date"]},
-  "trending-up": {"uk":["зростання"],"en":["trending up","growth","chart"]},
-  "trending-down": {"uk":["спад"],"en":["trending down","decline","chart"]},
-  "pie-chart": {"uk":["діаграма","кругова діаграма"],"en":["pie chart","stats"]},
-  "smartphone": {"uk":["смартфон","телефон"],"en":["smartphone","mobile","device"]},
-  "laptop": {"uk":["ноутбук"],"en":["laptop","device"]},
-  "monitor": {"uk":["монітор"],"en":["monitor","desktop","screen"]},
-  "tune": {"uk":["налаштування рівнів"],"en":["tune","sliders","adjust"]},
-  "curves": {"uk":["криві"],"en":["curves","photo editor","graph"]},
-  "spoiler": {"uk":["спойлер"],"en":["spoiler","hidden text","blur"]},
-  "gif": {"uk":["гіф","анімація"],"en":["gif","animation"]},
-  "palette": {"uk":["палітра","фарби","палітра кольорів"],"en":["palette","color","paint"]},
-  "ruler": {"uk":["лінійка"],"en":["ruler","measure"]},
-  "magnet": {"uk":["магніт"],"en":["magnet"]},
-  "flask": {"uk":["колба"],"en":["flask","lab","experiment"]},
-  "cart": {"uk":["кошик"],"en":["cart","shop","buy"]},
-  "building": {"uk":["будівля"],"en":["building","office","city"]},
-  "sharpen": {"uk":["різкість"],"en":["sharpen","photo editor","triangle"]},
-  "film": {"uk":["плівка","кіно","кіноплівка"],"en":["film","movie","video"]},
-  "dumbbell": {"uk":["гантеля","спорт"],"en":["dumbbell","sport","fitness"]},
-  "shirt": {"uk":["футболка","одяг"],"en":["shirt","clothes"]},
-  "glasses": {"uk":["окуляри"],"en":["glasses","sunglasses"]},
-  "bed": {"uk":["ліжко"],"en":["bed","sleep"]},
-  "graduation-cap": {"uk":["випускник","навчання"],"en":["graduation cap","education","school"]},
-  "book-open": {"uk":["відкрита книга"],"en":["book open","read","docs"]},
-  "directions": {"uk":["маршрут"],"en":["directions","route","navigate"]},
-  "hd": {"uk":["висока якість"],"en":["hd","quality","video"]},
-  "screencast": {"uk":["трансляція екрана"],"en":["screencast","cast screen"]},
-  "list": {"uk":["список","списки"],"en":["list","menu","items","маркований список","list bullets","unordered"]},
-  "battery": {"uk":["акумулятор","батарея"],"en":["battery","power","charge"]},
-  "plug": {"uk":["вилка","живлення","вилка живлення"],"en":["plug","power","connect"]},
-  "printer": {"uk":["принтер","друк"],"en":["printer","print"]},
-  "square-add": {"uk":["додати"],"en":["add square","plus"]},
-  "square-check": {"uk":["позначено"],"en":["checkbox","checked"]},
-  "square-close": {"uk":["закрити"],"en":["close square","remove"]},
-  "square": {"uk":["квадрат"],"en":["square","shape"]},
-  "hexagon": {"uk":["шестикутник"],"en":["hexagon","shape"]},
-  "columns": {"uk":["колонки"],"en":["columns","layout","split"]},
-  "rows": {"uk":["рядки"],"en":["rows","layout","split"]},
-  "bar-chart": {"uk":["стовпчики"],"en":["bar chart","stats"]},
-  "target": {"uk":["ціль"],"en":["target","goal"]},
-  "crosshair": {"uk":["приціл"],"en":["crosshair","aim","locate"]},
-  "infinity": {"uk":["нескінченність"],"en":["infinity","loop"]},
-  "scan": {"uk":["сканувати"],"en":["scan","focus","frame"]},
-  "mail-open": {"uk":["відкритий лист"],"en":["mail open","read"]},
-  "hard-drive": {"uk":["диск"],"en":["hard drive","storage","disk"]},
-  "sd-card": {"uk":["карта пам'яті"],"en":["sd card","storage"]},
-  "sparkle": {"uk":["іскра"],"en":["sparkle","star","new"]},
-  "stairs": {"uk":["сходи"],"en":["stairs","steps","level"]},
-  "lamp": {"uk":["лампа"],"en":["lamp","light"]},
-  "sofa": {"uk":["диван"],"en":["sofa","couch","home"]},
-  "washing-machine": {"uk":["пральна машина"],"en":["washing machine","laundry"]},
-  "tv": {"uk":["телевізор"],"en":["tv","television","screen"]},
-  "radio": {"uk":["радіо"],"en":["radio"]},
-  "dice": {"uk":["кубик","гра"],"en":["dice","random","game"]},
-  "disc": {"uk":["диск","платівка","компакт-диск"],"en":["disc","vinyl","cd"]},
-  "award": {"uk":["нагорода"],"en":["award","medal","prize"]},
-  "bandage": {"uk":["пластир"],"en":["bandage","health"]},
-  "braces": {"uk":["фігурні дужки"],"en":["braces","code","json"]},
-  "brackets": {"uk":["дужки","квадратні дужки"],"en":["brackets","code","array"]},
-  "git-branch": {"uk":["гілка"],"en":["git branch","version"]},
-  "gamepad": {"uk":["геймпад"],"en":["gamepad","game","controller"]},
-  "mouse": {"uk":["миша"],"en":["mouse","pointer","computer"]},
-  "wrench": {"uk":["ключ","інструмент","гайковий ключ"],"en":["wrench","tool","fix"]},
-  "hammer": {"uk":["молоток"],"en":["hammer","tool","build"]},
-  "speaker": {"uk":["колонка","динамік"],"en":["speaker","audio"]},
-  "tablet": {"uk":["планшет"],"en":["tablet","device"]},
-  "calendar-x": {"uk":["скасувати подію"],"en":["calendar x","cancel"]},
-  "capsule": {"uk":["капсула"],"en":["capsule","pill shape"]},
-  "cross": {"uk":["хрест","медицина"],"en":["cross","plus","medical"]},
-  "octagon": {"uk":["восьмикутник"],"en":["octagon","stop","shape"]},
-  "pentagon": {"uk":["п'ятикутник"],"en":["pentagon","shape"]},
-  "loader": {"uk":["завантаження"],"en":["loader","spinner","loading"]},
-  "parking": {"uk":["паркінг","паркування"],"en":["parking","car","p"]},
-  "traffic-light": {"uk":["світлофор"],"en":["traffic light"]},
-  "chat-off": {"uk":["чат вимкнено"],"en":["chat off","no messages"]},
-  "heart-off": {"uk":["без серця"],"en":["heart off","unlike"]},
-  "star-off": {"uk":["без зірки"],"en":["star off","unfavorite"]},
-  "acorn": {"uk":["жолудь","дуб"],"en":["acorn","oak"]},
-  "backpack": {"uk":["рюкзак","похід"],"en":["backpack","hiking"]},
-  "barn": {"uk":["комора","ферма"],"en":["barn","farm"]},
-  "bottle": {"uk":["пляшка","вода"],"en":["bottle","water"]},
-  "bowl": {"uk":["миска","суп","локшина"],"en":["bowl","soup","noodles"]},
-  "bread": {"uk":["хліб","тост"],"en":["bread","toast"]},
-  "burger": {"uk":["бургер","фастфуд"],"en":["burger","fast food"]},
-  "cactus": {"uk":["кактус","пустеля"],"en":["cactus","desert"]},
-  "campfire": {"uk":["вогнище","похід"],"en":["campfire","bonfire"]},
-  "candle": {"uk":["свічка","свято"],"en":["candle","birthday"]},
-  "castle": {"uk":["замок","фортеця"],"en":["castle","fortress"]},
-  "cheese": {"uk":["сир","шматок сиру"],"en":["cheese","wedge"]},
-  "chef-hat": {"uk":["шеф-кухар","кухня"],"en":["chef hat","cooking"]},
-  "cherry": {"uk":["вишня","черешня"],"en":["cherry","cherries"]},
-  "church": {"uk":["церква","храм"],"en":["church","chapel"]},
-  "city": {"uk":["місто","хмарочоси"],"en":["city","skyline"]},
-  "cloud-fog": {"uk":["туман","хмара"],"en":["fog","mist"]},
-  "cloud-lightning": {"uk":["гроза","блискавка"],"en":["thunderstorm","lightning"]},
-  "cloud-snow": {"uk":["сніг","хмара"],"en":["snow","snowfall"]},
-  "cloud-sun": {"uk":["сонце","хмарно"],"en":["sunny","partly cloudy"]},
-  "cocktail": {"uk":["коктейль","мартіні"],"en":["cocktail","martini"]},
-  "cooking-pot": {"uk":["каструля","готування"],"en":["cooking pot","saucepan"]},
-  "donut": {"uk":["пончик","десерт"],"en":["donut","doughnut"]},
-  "egg": {"uk":["яйце","їжа"],"en":["egg","food"]},
-  "feather": {"uk":["перо","пір'їна"],"en":["feather","quill"]},
-  "ferris-wheel": {"uk":["колесо огляду","атракціон"],"en":["ferris wheel","amusement park"]},
-  "flower": {"uk":["квітка","рослина"],"en":["flower","bloom"]},
-  "fries": {"uk":["картопля фрі","фастфуд"],"en":["fries","chips"]},
-  "hospital": {"uk":["лікарня","медицина"],"en":["hospital","clinic"]},
-  "igloo": {"uk":["іглу","сніг"],"en":["igloo","snow house"]},
-  "lifebuoy": {"uk":["рятувальний круг","допомога"],"en":["lifebuoy","life ring","support","life-buoy","life buoy"]},
-  "lollipop": {"uk":["льодяник","цукерка"],"en":["lollipop","candy"]},
-  "luggage": {"uk":["валіза","багаж"],"en":["luggage","suitcase","travel"]},
-  "mushroom": {"uk":["гриб","ліс"],"en":["mushroom","fungus"]},
-  "palm-tree": {"uk":["пальма","тропіки"],"en":["palm tree","tropical"]},
-  "pear": {"uk":["груша","фрукт"],"en":["pear","fruit"]},
-  "pine": {"uk":["ялина","ялинка","ліс"],"en":["pine","fir tree","christmas tree"]},
-  "pizza": {"uk":["піца","шматок"],"en":["pizza","slice"]},
-  "planet": {"uk":["планета","сатурн"],"en":["planet","saturn"]},
-  "popcorn": {"uk":["попкорн","кіно"],"en":["popcorn","movie snack"]},
-  "popsicle": {"uk":["морозиво на паличці","ескімо"],"en":["popsicle","ice lolly"]},
-  "potted-plant": {"uk":["кімнатна рослина","горщик"],"en":["houseplant","potted plant"]},
-  "pyramid": {"uk":["піраміда","єгипет"],"en":["pyramid","egypt"]},
-  "restaurant": {"uk":["ресторан","виделка і ніж"],"en":["restaurant","fork and knife"]},
-  "road": {"uk":["дорога","шосе"],"en":["road","highway"]},
-  "sailboat": {"uk":["яхта","вітрильник"],"en":["sailboat","yacht"]},
-  "shell": {"uk":["мушля","пляж"],"en":["shell","seashell"]},
-  "ship": {"uk":["корабель","пором"],"en":["ship","ferry"]},
-  "skull": {"uk":["череп","небезпека"],"en":["skull","danger"]},
-  "soda": {"uk":["газування","напій"],"en":["soda","drink"]},
-  "strawberry": {"uk":["полуниця","ягода"],"en":["strawberry","berry"]},
-  "sunglasses": {"uk":["сонцезахисні окуляри","літо"],"en":["sunglasses","summer"]},
-  "sunset": {"uk":["захід сонця","вечір"],"en":["sunset","dusk"]},
-  "teapot": {"uk":["чайник","чай"],"en":["teapot","tea"]},
-  "torii": {"uk":["торії","японія"],"en":["torii","japan"]},
-  "tornado": {"uk":["торнадо","вихор"],"en":["tornado","twister"]},
-  "tulip": {"uk":["тюльпан","квітка"],"en":["tulip","flower"]},
-  "ufo": {"uk":["нло","інопланетяни"],"en":["ufo","flying saucer"]},
-  "volcano": {"uk":["вулкан","виверження"],"en":["volcano","eruption"]},
-  "watermelon": {"uk":["кавун","фрукт"],"en":["watermelon","fruit"]},
-  "waves": {"uk":["хвилі","море"],"en":["waves","sea"]},
-  "square-minus": {"uk":["частковий вибір"],"en":["indeterminate","minus box"]},
-  "ellipse": {"uk":["еліпс","овал"],"en":["ellipse","oval"]},
-  "parallelogram": {"uk":["паралелограм","фігура"],"en":["parallelogram","shape"]},
-  "trapezoid": {"uk":["трапеція","фігура"],"en":["trapezoid","shape"]},
-  "semicircle": {"uk":["півколо","фігура"],"en":["semicircle","half circle"]},
-  "dashed-line": {"uk":["пунктир","роздільник"],"en":["dashed line","divider"]},
-  "wavy-line": {"uk":["хвиляста лінія","роздільник"],"en":["wavy line","divider"]},
-  "zigzag": {"uk":["зигзаг","ламана лінія"],"en":["zigzag","divider"]},
-  "dots-vertical": {"uk":["меню","три крапки"],"en":["menu","kebab"]},
-  "battery-low": {"uk":["акумулятор","низький заряд"],"en":["battery","low charge"]},
-  "battery-full": {"uk":["акумулятор","повний заряд"],"en":["battery","full charge"]},
-  "exclamation": {"uk":["увага","оклик"],"en":["attention","exclamation"]},
-  "dashboard": {"uk":["панель","розкладка"],"en":["dashboard","layout"]},
-  "window": {"uk":["вікно","браузер"],"en":["window","browser"]},
-  "alarm-clock": {"uk":["будильник","час"],"en":["alarm clock","time"]},
-  "calendar-days": {"uk":["календар","дні"],"en":["calendar","days"]},
-  "calendar-range": {"uk":["календар","період"],"en":["calendar","date range"]},
-  "chair": {"uk":["стілець","меблі"],"en":["chair","furniture"]},
-  "dining-table": {"uk":["стіл","обідній стіл"],"en":["table","dining"]},
-  "door": {"uk":["двері","вхід"],"en":["door","entrance"]},
-  "window-pane": {"uk":["вікно","рама"],"en":["window","frame"]},
-  "bathtub": {"uk":["ванна","ванна кімната"],"en":["bathtub","bathroom"]},
-  "shower": {"uk":["душ","ванна кімната"],"en":["shower","bathroom"]},
-  "wardrobe": {"uk":["шафа","гардероб"],"en":["wardrobe","closet"]},
-  "hanger": {"uk":["вішак","одяг"],"en":["hanger","clothes"]},
-  "ceiling-light": {"uk":["люстра","світильник","стеля"],"en":["ceiling light","chandelier"]},
-  "faucet": {"uk":["кран","вода"],"en":["faucet","tap"]},
-  "oven": {"uk":["духовка","плита","кухня"],"en":["oven","stove","kitchen"]},
-  "cutlery": {"uk":["виделка і ложка","столові прилади"],"en":["cutlery","fork and spoon"]},
-  "water-glass": {"uk":["склянка","вода"],"en":["glass","water"]},
-  "broom": {"uk":["мітла","прибирання"],"en":["broom","cleaning"]},
-  "bucket": {"uk":["відро","прибирання"],"en":["bucket","cleaning"]},
-  "pump-bottle": {"uk":["дозатор","мило"],"en":["pump bottle","soap"]},
-  "stool": {"uk":["табурет","стілець"],"en":["stool","seat"]},
-  "sink": {"uk":["раковина","умивальник"],"en":["sink","basin"]},
-  "jar": {"uk":["банка","слоїк"],"en":["jar","container"]},
-  "power-socket": {"uk":["розетка","електрика"],"en":["socket","outlet"]},
-  "mitten": {"uk":["рукавиця","зима"],"en":["mitten","winter"]},
-  "sock": {"uk":["шкарпетка","одяг"],"en":["sock","clothing"]},
-  "bell-curve": {"uk":["нормальний розподіл","дзвін"],"en":["bell curve","normal distribution"]},
-  "graph-curve": {"uk":["графік функції"],"en":["function graph","plot"]},
-  "cone": {"uk":["конус"],"en":["cone","shape"]},
-  "heart-broken": {"uk":["розбите серце"],"en":["broken heart","heartbreak"]},
-  "heart-pulse": {"uk":["пульс","серцебиття"],"en":["heartbeat","pulse"]},
-  "moon-star": {"uk":["місяць і зірка","ніч"],"en":["moon and star","night"]},
-  "moon-quarter": {"uk":["чверть місяця","фаза місяця"],"en":["first quarter moon","moon phase"]},
-  "moon-gibbous": {"uk":["фаза місяця","місяць"],"en":["gibbous moon","moon phase"]},
-  "moon-crescent": {"uk":["фаза місяця","молодий місяць"],"en":["crescent moon","moon phase"]},
-  "cloud-moon": {"uk":["хмарно вночі"],"en":["cloudy night","cloud moon"]},
-  "comet": {"uk":["комета"],"en":["comet","meteor"]},
-  "flask-round": {"uk":["колба","хімія"],"en":["round flask","chemistry"]},
-  "molecule": {"uk":["молекула"],"en":["molecule","chemistry"]},
-  "square-wave": {"uk":["прямокутний сигнал"],"en":["square wave","signal"]},
-  "triangle-wave": {"uk":["трикутний сигнал"],"en":["triangle wave","signal"]},
-  "celsius": {"uk":["градуси цельсія","температура"],"en":["celsius","temperature"]},
-  "treemap": {"uk":["деревоподібна діаграма"],"en":["treemap","chart"]},
-  "box-plot": {"uk":["діаграма розмаху"],"en":["box plot","statistics"]},
-  "bubble-chart": {"uk":["бульбашкова діаграма"],"en":["bubble chart"]},
-  "calendar-clock": {"uk":["календар і час","розклад"],"en":["calendar clock","schedule"]},
-  "calendar-minus": {"uk":["прибрати з календаря"],"en":["calendar minus","remove date"]},
-  "sleep": {"uk":["сон","режим сну"],"en":["sleep","zzz"]},
-  "key-enter": {"uk":["клавіша enter"],"en":["enter key","return"]},
-  "key-shift": {"uk":["клавіша shift"],"en":["shift key"]},
-  "key-tab": {"uk":["клавіша tab"],"en":["tab key"]},
-  "key-backspace": {"uk":["клавіша backspace","видалити символ"],"en":["backspace key","delete left"]},
-  "key-control": {"uk":["клавіша control"],"en":["control key","ctrl"]},
-  "key-option": {"uk":["клавіша option"],"en":["option key","alt"]},
-  "key-space": {"uk":["клавіша пробіл"],"en":["space key","spacebar"]},
-  "check-double": {"uk":["двічі виконано","прочитано"],"en":["double check","done"]},
-  "alert-square": {"uk":["попередження"],"en":["alert square","warning"]},
-  "info-square": {"uk":["інформація"],"en":["info square"]},
-  "help-square": {"uk":["допомога"],"en":["help square","question"]},
-  "alert-diamond": {"uk":["увага"],"en":["alert diamond","caution"]},
-  "yin-yang": {"uk":["інь-ян","баланс"],"en":["yin yang","balance"]},
-  "burst": {"uk":["спалах","знижка"],"en":["starburst","sale badge"]},
-  "shapes": {"uk":["фігури"],"en":["shapes","geometry"]},
-  "key-capslock": {"uk":["клавіша caps lock"],"en":["caps lock key"]},
-  "key-delete-forward": {"uk":["клавіша delete"],"en":["delete key","forward delete"]},
-  "cloud-drizzle": {"uk":["мряка","дрібний дощ"],"en":["drizzle","light rain"]},
-  "taxi": {"uk":["таксі","авто"],"en":["taxi","cab"]},
-  "tractor": {"uk":["трактор","ферма"],"en":["tractor","farm"]},
-  "helicopter": {"uk":["вертоліт"],"en":["helicopter","chopper"]},
-  "tram": {"uk":["трамвай"],"en":["tram","streetcar"]},
-  "ambulance": {"uk":["швидка","медична допомога"],"en":["ambulance","emergency"]},
-  "hot-air-balloon": {"uk":["повітряна куля"],"en":["hot air balloon","balloon ride"]},
-  "skateboard": {"uk":["скейтборд"],"en":["skateboard","skate"]},
-  "submarine": {"uk":["підводний човен"],"en":["submarine","sub"]},
-  "steering-wheel": {"uk":["кермо"],"en":["steering wheel","drive"]},
-  "car-front": {"uk":["авто спереду","машина"],"en":["car front","vehicle"]},
-  "van": {"uk":["фургон","мікроавтобус"],"en":["van","minivan"]},
-  "map-pin-plus": {"uk":["додати мітку"],"en":["add pin","add place"]},
-  "map-pin-check": {"uk":["мітка підтверджена"],"en":["pin check","place confirmed"]},
-  "map-pin-minus": {"uk":["прибрати мітку"],"en":["remove pin","pin minus"]},
-  "map-pin-heart": {"uk":["улюблене місце"],"en":["favorite place","pin heart"]},
-  "map-pin-x": {"uk":["видалити мітку"],"en":["delete pin","pin remove"]},
-  "map-pin-drop": {"uk":["поставити мітку"],"en":["drop pin","place pin"]},
-  "signpost": {"uk":["вказівник","дороговказ"],"en":["signpost","direction sign"]},
-  "traffic-cone": {"uk":["конус","дорожні роботи"],"en":["traffic cone","road works"]},
-  "road-barrier": {"uk":["шлагбаум","огорожа дороги"],"en":["road barrier","roadblock"]},
-  "bridge": {"uk":["міст"],"en":["bridge","suspension bridge"]},
-  "tunnel": {"uk":["тунель"],"en":["tunnel"]},
-  "one-way": {"uk":["односторонній рух"],"en":["one way","road sign"]},
-  "helipad": {"uk":["гелікоптерний майданчик"],"en":["helipad","heliport"]},
-  "school": {"uk":["школа"],"en":["school"]},
-  "factory": {"uk":["завод","фабрика"],"en":["factory","industry"]},
-  "lighthouse": {"uk":["маяк"],"en":["lighthouse"]},
-  "garage": {"uk":["гараж"],"en":["garage"]},
-  "windmill": {"uk":["вітряк"],"en":["windmill"]},
-  "storefront": {"uk":["магазин","вітрина"],"en":["storefront","store"]},
-  "house-plus": {"uk":["додати будинок"],"en":["add home","house plus"]},
-  "house-check": {"uk":["будинок перевірено"],"en":["home check","house verified"]},
-  "house-heart": {"uk":["улюблений дім"],"en":["favorite home","house heart"]},
-  "house-minus": {"uk":["прибрати будинок"],"en":["home minus","house remove"]},
-  "house-x": {"uk":["видалити будинок"],"en":["home delete","house x"]},
-  "cottage": {"uk":["котедж","хатина"],"en":["cottage","cabin"]},
-  "fence": {"uk":["паркан"],"en":["fence","pickets"]},
-  "eiffel-tower": {"uk":["ейфелева вежа","париж"],"en":["eiffel tower","paris"]},
-  "siren": {"uk":["сирена","мигалка","тривога"],"en":["siren","alarm light","alert"]},
-  "parachute": {"uk":["парашут"],"en":["parachute","skydive"]},
-  "passport": {"uk":["паспорт","подорож"],"en":["passport","travel"]},
-  "airplane-takeoff": {"uk":["зліт","виліт"],"en":["takeoff","departure"]},
-  "airplane-landing": {"uk":["посадка","приліт"],"en":["landing","arrival"]},
-  "airplane-off": {"uk":["режим польоту вимкнено"],"en":["airplane off","flight mode off"]},
-  "blimp": {"uk":["дирижабль"],"en":["blimp","airship"]},
-  "car-battery": {"uk":["автомобільний акумулятор"],"en":["car battery","accumulator"]},
-  "sign-board": {"uk":["табличка","вивіска"],"en":["sign board","signboard"]},
-  "subway": {"uk":["метро"],"en":["subway","metro"]},
-  "restroom": {"uk":["туалет"],"en":["restroom","toilet"]},
-  "mortar": {"uk":["ступка","аптека"],"en":["mortar and pestle","pharmacy"]},
-  "avocado": {"uk":["авокадо","фрукт"],"en":["avocado","fruit"]},
-  "baguette": {"uk":["багет","хліб"],"en":["baguette","bread"]},
-  "banana": {"uk":["банан","фрукт"],"en":["banana","fruit"]},
-  "barrel": {"uk":["бочка","діжка"],"en":["barrel","cask"]},
-  "baseball-bat": {"uk":["бейсбольна бита","біта"],"en":["baseball bat","bat"]},
-  "baseball": {"uk":["бейсбол","м’яч"],"en":["baseball","ball"]},
-  "birdhouse": {"uk":["шпаківня","пташиний будиночок"],"en":["birdhouse","nest box"]},
-  "bow-arrow": {"uk":["лук","стрільба з лука"],"en":["bow and arrow","archery"]},
-  "bowling-pin": {"uk":["кегля","боулінг"],"en":["bowling pin","bowling"]},
-  "broccoli": {"uk":["броколі","овочі"],"en":["broccoli","vegetable"]},
-  "bubble-tea": {"uk":["бабл ті","напій"],"en":["bubble tea","drink"]},
-  "candy-cane": {"uk":["льодяникова тростина","цукерка"],"en":["candy cane","christmas"]},
-  "candy": {"uk":["цукерка","солодощі"],"en":["candy","sweets"]},
-  "chess-bishop": {"uk":["слон","шахи"],"en":["bishop","chess"]},
-  "chess-king": {"uk":["король","шахи"],"en":["king","chess"]},
-  "chess-knight": {"uk":["кінь","шахи"],"en":["knight","chess"]},
-  "chess-queen": {"uk":["ферзь","шахи"],"en":["queen","chess"]},
-  "chocolate-bar": {"uk":["шоколад","плитка"],"en":["chocolate","candy bar"]},
-  "citrus": {"uk":["цитрус","апельсин","лимон"],"en":["citrus","orange","lemon"]},
-  "coffee-bean": {"uk":["кавове зерно","кава"],"en":["coffee bean","coffee"]},
-  "croissant": {"uk":["круасан","випічка"],"en":["croissant","pastry"]},
-  "crystal-ball": {"uk":["кришталева куля","ворожіння"],"en":["crystal ball","fortune"]},
-  "cupcake": {"uk":["капкейк","кекс"],"en":["cupcake","muffin"]},
-  "fork": {"uk":["виделка","столові прилади"],"en":["fork","cutlery"]},
-  "frying-pan": {"uk":["сковорідка","кухня"],"en":["frying pan","cooking"]},
-  "grapes": {"uk":["виноград","фрукти"],"en":["grapes","fruit"]},
-  "grill": {"uk":["мангал","гриль","барбекю"],"en":["grill","barbecue"]},
-  "hockey-stick": {"uk":["ключка","хокей"],"en":["hockey stick","hockey"]},
-  "ice-skate": {"uk":["ковзан","ковзани"],"en":["ice skate","skating"]},
-  "juice-box": {"uk":["сік","пакет соку"],"en":["juice box","drink"]},
-  "milk": {"uk":["молоко","пакет молока"],"en":["milk","carton"]},
-  "oar": {"uk":["весло","веслування"],"en":["oar","rowing"]},
-  "party-hat": {"uk":["святковий ковпак","вечірка"],"en":["party hat","birthday"]},
-  "peanut": {"uk":["арахіс","горіх"],"en":["peanut","nut"]},
-  "rake": {"uk":["граблі","садівництво"],"en":["rake","gardening"]},
-  "sewing-button": {"uk":["ґудзик","шиття"],"en":["sewing button","button"]},
-  "shuttlecock": {"uk":["волан","бадмінтон"],"en":["shuttlecock","badminton"]},
-  "soccer-field": {"uk":["футбольне поле","стадіон"],"en":["soccer field","pitch"]},
-  "spatula": {"uk":["лопатка","кухня"],"en":["spatula","kitchen"]},
-  "spoon": {"uk":["ложка","столові прилади"],"en":["spoon","cutlery"]},
-  "takeaway-cup": {"uk":["стакан з собою","кава"],"en":["takeaway cup","coffee to go"]},
-  "tea-cup": {"uk":["чашка чаю","чай"],"en":["tea cup","tea"]},
-  "tennis-racket": {"uk":["тенісна ракетка","теніс"],"en":["tennis racket","tennis"]},
-  "tomato": {"uk":["помідор","овочі"],"en":["tomato","vegetable"]},
-  "volleyball": {"uk":["волейбол","м’яч"],"en":["volleyball","ball"]},
-  "watering-can": {"uk":["лійка","полив"],"en":["watering can","gardening"]},
-  "wheat": {"uk":["пшениця","колос"],"en":["wheat","grain"]},
-  "whisk": {"uk":["вінчик","кухня"],"en":["whisk","baking"]},
-  "whistle": {"uk":["свисток","спорт"],"en":["whistle","referee"]},
-  "panel-left": {"uk":["ліва панель","сайдбар","панель ліворуч"],"en":["panel left","sidebar","sidebar left"]},
-  "panel-right": {"uk":["права панель","панель праворуч"],"en":["panel right","sidebar right"]},
-  "panel-top": {"uk":["верхня панель","панель зверху"],"en":["panel top","header","sidebar top"]},
-  "panel-bottom": {"uk":["нижня панель","панель знизу"],"en":["panel bottom","footer","sidebar bottom"]},
-  "sidebar-collapse": {"uk":["згорнути панель"],"en":["sidebar collapse"]},
-  "columns-2": {"uk":["дві колонки"],"en":["columns","two columns"]},
-  "columns-3": {"uk":["три колонки","подвійний сайдбар"],"en":["three columns","dual sidebar"]},
-  "rows-2": {"uk":["два рядки"],"en":["rows","two rows"]},
-  "rows-3": {"uk":["три рядки"],"en":["three rows"]},
-  "layout-masonry": {"uk":["сітка плиток","масонрі"],"en":["masonry","grid"]},
-  "layout-split": {"uk":["розділений екран"],"en":["split view","layout"]},
-  "window-maximize": {"uk":["розгорнути вікно"],"en":["maximize","window"]},
-  "window-restore": {"uk":["відновити вікно"],"en":["restore window"]},
-  "grip-horizontal": {"uk":["горизонтальна ручка"],"en":["grip horizontal"]},
-  "focus-frame": {"uk":["рамка фокусу"],"en":["focus","frame"]},
-  "zoom-reset": {"uk":["скинути масштаб"],"en":["zoom reset"]},
-  "cursor-click": {"uk":["клік курсора"],"en":["cursor","click"]},
-  "radio-checked": {"uk":["радіокнопка вибрана","радіо-кнопка"],"en":["radio checked","radio button"]},
-  "checkbox-checked": {"uk":["прапорець вибраний"],"en":["checkbox checked"]},
-  "checkbox-unchecked": {"uk":["прапорець порожній"],"en":["checkbox unchecked"]},
-  "slider-horizontal": {"uk":["повзунок"],"en":["slider","range"]},
-  "slider-vertical": {"uk":["вертикальний повзунок"],"en":["slider vertical"]},
-  "stepper": {"uk":["лічильник кроків"],"en":["stepper","counter"]},
-  "tabs-ui": {"uk":["вкладки"],"en":["tabs","browser tabs"]},
-  "accordion": {"uk":["акордеон","список"],"en":["accordion","collapse"]},
-  "breadcrumb": {"uk":["хлібні крихти"],"en":["breadcrumb","path"]},
-  "pagination": {"uk":["пагінація","сторінки"],"en":["pagination","dots"]},
-  "popover": {"uk":["спливне вікно"],"en":["popover","card"]},
-  "modal-dialog": {"uk":["модальне вікно"],"en":["modal","dialog"]},
-  "toast-alert": {"uk":["сповіщення тост"],"en":["toast","snackbar"]},
-  "progress-bar": {"uk":["індикатор прогресу"],"en":["progress bar","loading"]},
-  "skeleton-loader": {"uk":["скелетон завантаження"],"en":["skeleton","placeholder"]},
-  "divider-horizontal": {"uk":["розділювач"],"en":["divider","separator"]},
-  "divider-vertical": {"uk":["вертикальний розділювач"],"en":["divider vertical"]},
-  "list-tree": {"uk":["дерево списку"],"en":["tree","hierarchy"]},
-  "calendar-plus": {"uk":["додати подію"],"en":["calendar plus","calendar add","event"]},
-  "filter-bars": {"uk":["фільтр"],"en":["filter","funnel"]},
-  "pin-angled": {"uk":["шпилька"],"en":["pin"]},
-  "edit-square": {"uk":["редагувати"],"en":["edit","compose"]},
-  "window-minimize": {"uk":["згорнути вікно"],"en":["minimize window"]},
-  "badge-info": {"uk":["інформація"],"en":["info","badge"]},
-  "badge-plus": {"uk":["додати у колі","нова точка"],"en":["plus circle","add waypoint","compass-plus","compass plus"]},
-  "badge-minus": {"uk":["відняти у колі","не турбувати","зайнятий","в'їзд заборонено","цегла"],"en":["minus circle","do not disturb","busy","no entry","do not enter"]},
-  "tag-version": {"uk":["тег версії"],"en":["version","tag"]},
-  "metrics-chart": {"uk":["метрики"],"en":["metrics","telemetry"]},
-  "feature-flag": {"uk":["фіча-флаг"],"en":["feature flag","toggle"]},
-  "heartbeat-line": {"uk":["пульс системи"],"en":["heartbeat","health"]},
-  "table-grid": {"uk":["таблиця"],"en":["table","grid"]},
-  "table-plus": {"uk":["додати рядок"],"en":["table plus"]},
-  "kanban-board": {"uk":["канбан дошка"],"en":["kanban","board"]},
-  "gantt-chart": {"uk":["діаграма Ганта"],"en":["gantt","timeline"]},
-  "timeline-nodes": {"uk":["хронологія"],"en":["timeline","events"]},
-  "funnel-chart": {"uk":["воронка"],"en":["funnel","chart"]},
-  "sparkline": {"uk":["спарклайн"],"en":["sparkline","trend"]},
-  "bar-stacked": {"uk":["стовпчикова діаграма"],"en":["bar chart"]},
-  "dashboard-grid": {"uk":["дашборд"],"en":["dashboard","panels"]},
-  "command-palette": {"uk":["палітра команд"],"en":["command palette"]},
-  "shortcut-key": {"uk":["гаряча клавіша"],"en":["shortcut","key"]},
-  "context-menu": {"uk":["контекстне меню"],"en":["context menu"]},
-  "dropdown-list": {"uk":["випадний список"],"en":["dropdown","select"]},
-  "multiselect": {"uk":["множинний вибір"],"en":["multiselect"]},
-  "datepicker": {"uk":["вибір дати"],"en":["datepicker"]},
-  "timepicker": {"uk":["вибір часу"],"en":["timepicker"]},
-  "colorpicker": {"uk":["піпетка кольору"],"en":["colorpicker","eyedropper"]},
-  "split-pane-h": {"uk":["горизонтальний спліт"],"en":["split pane"]},
-  "split-pane-v": {"uk":["вертикальний спліт"],"en":["split vertical"]},
-  "dock-left": {"uk":["закріпити зліва"],"en":["dock left"]},
-  "dock-right": {"uk":["закріпити справа"],"en":["dock right"]},
-  "dock-bottom": {"uk":["закріпити знизу"],"en":["dock bottom"]},
-  "pin-tab": {"uk":["закріпити вкладку"],"en":["pin tab"]},
-  "close-tab": {"uk":["закрити вкладку"],"en":["close tab"]},
-  "new-tab": {"uk":["нова вкладка"],"en":["new tab"]},
-  "fps-counter": {"uk":["лічильник кадрів"],"en":["fps","performance"]},
-  "backoff-steps": {"uk":["експоненційна пауза"],"en":["backoff","retry"]},
-  "timeout-sand": {"uk":["таймаут"],"en":["timeout","expire"]},
-  "sla-badge": {"uk":["рівень сервісу"],"en":["sla","uptime"]},
-  "roadmap-path": {"uk":["дорожня карта"],"en":["roadmap","plan"]},
-  "issue-open": {"uk":["відкрита задача"],"en":["issue open"]},
-  "semaphore": {"uk":["семафор"],"en":["semaphore","signal"]},
-  "telemetry-eye": {"uk":["телеметрія"],"en":["telemetry","monitor"]},
-  "cake-slice": {"uk":["торт","десерт"],"en":["cake","slice"]},
-  "utensils-fork": {"uk":["їжа","прибори"],"en":["utensils","food"]},
-  "ticket-pass": {"uk":["квиток"],"en":["ticket","pass"]},
-  "fuel-pump": {"uk":["заправка"],"en":["fuel","gas"]},
-  "ev-charger": {"uk":["електрозарядка"],"en":["ev","charger"]},
-  "binoculars": {"uk":["бінокль"],"en":["binoculars","search"]},
-  "door-open": {"uk":["відкриті двері"],"en":["door open"]},
-  "lamp-desk": {"uk":["настільна лампа"],"en":["lamp","desk"]},
-  "flower-bloom": {"uk":["квітка"],"en":["flower","bloom"]},
-  "wave-water": {"uk":["хвиля"],"en":["wave","water"]},
-  "medal-award": {"uk":["медаль"],"en":["medal","award"]},
-  "pill-capsule": {"uk":["таблетка"],"en":["pill","medicine"]},
-  "gavel-law": {"uk":["молоток судді"],"en":["gavel","law"]},
-  "brush-paint": {"uk":["пензель"],"en":["brush","paint"]},
-  "paint-bucket": {"uk":["відро фарби"],"en":["bucket","fill"]},
-  "spray-can": {"uk":["балончик"],"en":["spray","paint"]},
-  "stamp-seal": {"uk":["печатка"],"en":["stamp","approve"]},
-  "swatch-palette": {"uk":["палітра зразків"],"en":["swatches","colors"]},
-  "easel-canvas": {"uk":["мольберт"],"en":["easel","canvas"]},
-  "grid-rule": {"uk":["правило третин"],"en":["rule of thirds"]},
-  "lasso-select": {"uk":["ласо виділення"],"en":["lasso","select"]},
-  "marquee-box": {"uk":["рамка виділення"],"en":["marquee","select"]},
-  "shadow-drop": {"uk":["тінь"],"en":["shadow","drop"]},
-  "blur-circle": {"uk":["розмиття"],"en":["blur","effect"]},
-  "align-top": {"uk":["вирівняти вгору"],"en":["align top"]},
-  "align-bottom": {"uk":["вирівняти вниз"],"en":["align bottom"]},
-  "align-center-h": {"uk":["центрувати горизонтально"],"en":["align center"]},
-  "align-center-v": {"uk":["центрувати вертикально"],"en":["align middle"]},
-  "distribute-h": {"uk":["розподілити горизонтально"],"en":["distribute h"]},
-  "distribute-v": {"uk":["розподілити вертикально"],"en":["distribute v"]},
-  "scale-resize": {"uk":["масштабування"],"en":["resize","scale"]},
-  "package-check": {"uk":["посилка доставлена"],"en":["package check"]},
-  "route-path": {"uk":["маршрут"],"en":["route","path"]},
-  "watch-smart": {"uk":["смарт-годинник"],"en":["smartwatch"]},
-  "drone-quad": {"uk":["дрон"],"en":["drone","quadcopter"]},
-  "puzzle-piece": {"uk":["пазл"],"en":["puzzle","piece"]},
-  "gradient-fill": {"uk":["градієнт"],"en":["gradient"]},
-  "opacity-grid": {"uk":["прозорість"],"en":["opacity","alpha"]},
-  "box-open": {"uk":["відкрита коробка"],"en":["open box"]},
-  "clock-alert": {"uk":["терміново"],"en":["clock alert"]},
-  "sun-dim": {"uk":["низька яскравість"],"en":["dim","brightness"]},
-  "smartphone-shake": {"uk":["вібрація"],"en":["vibrate","phone"]},
-  "tablet-pen": {"uk":["планшет зі стилусом"],"en":["tablet","stylus"]},
-  "mouse-scroll": {"uk":["коліщатко миші"],"en":["mouse","scroll"]},
-  "keyboard-hide": {"uk":["сховати клавіатуру"],"en":["keyboard hide"]},
-  "cloud-rain-wind": {"uk":["злива з вітром"],"en":["storm","wind"]},
-  "flag-checkered": {"uk":["фініш"],"en":["finish","race"]},
-  "heart-hand": {"uk":["турбота"],"en":["care","charity"]},
-  "star-half": {"uk":["половина зірки"],"en":["star half"]},
-  "trash-restore": {"uk":["відновити з кошика"],"en":["restore trash"]},
-  "eye-plus": {"uk":["показати деталі"],"en":["eye plus"]},
-  "layers-plus": {"uk":["додати шар"],"en":["add layer"]},
-  "layers-minus": {"uk":["видалити шар"],"en":["remove layer"]},
-  "grid-3x3": {"uk":["сітка 3 на 3","теплова карта"],"en":["grid 3x3","heatmap","heatmap-grid","heatmap grid"]},
-  "panel-floating": {"uk":["плаваюче вікно"],"en":["floating panel"]},
-  "sidebar-left-open": {"uk":["відкрити сайдбар","розгорнути панель"],"en":["open sidebar","sidebar expand","sidebar-expand"]},
-  "sidebar-right-open": {"uk":["правий сайдбар"],"en":["right sidebar"]},
-  "window-close": {"uk":["закрити вікно"],"en":["close window"]},
-  "tab-plus": {"uk":["нова вкладка плюс"],"en":["add tab"]},
-  "clock-history": {"uk":["історія"],"en":["history"]},
-  "timer-reset": {"uk":["скинути таймер"],"en":["reset timer"]},
-  "tag-plus": {"uk":["додати тег"],"en":["add tag"]},
-  "tag-x": {"uk":["видалити тег"],"en":["remove tag"]},
-  "capture": {"uk":["захоплення","знімок","скріншот","область"],"en":["capture","screenshot","crop","frame"]},
-  "card-view": {"uk":["картки","вигляд карток","список карток"],"en":["card view","cards","list cards"]}
+  "add": {
+    "uk": [
+      "додати",
+      "плюс"
+    ],
+    "en": [
+      "add"
+    ]
+  },
+  "clock": {
+    "uk": [
+      "годинник",
+      "час"
+    ],
+    "en": [
+      "clock",
+      "time",
+      "recent"
+    ]
+  },
+  "layers": {
+    "uk": [
+      "шари",
+      "категорії"
+    ],
+    "en": [
+      "layers",
+      "stack",
+      "group"
+    ]
+  },
+  "grid": {
+    "uk": [
+      "сітка",
+      "чотири плитки",
+      "сітка 2 на 2",
+      "плитки"
+    ],
+    "en": [
+      "grid",
+      "tiles",
+      "layout",
+      "dashboard",
+      "grid 2x2",
+      "layout grid",
+      "apps"
+    ]
+  },
+  "warning": {
+    "uk": [
+      "попередження",
+      "увага"
+    ],
+    "en": [
+      "warning"
+    ]
+  },
+  "circle": {
+    "uk": [
+      "коло",
+      "кружечок",
+      "радіокнопка порожня"
+    ],
+    "en": [
+      "circle",
+      "radio unchecked"
+    ]
+  },
+  "trash": {
+    "uk": [
+      "видалити",
+      "кошик"
+    ],
+    "en": [
+      "trash",
+      "delete",
+      "remove"
+    ]
+  },
+  "book": {
+    "uk": [
+      "книга",
+      "документація",
+      "довідка"
+    ],
+    "en": [
+      "book",
+      "docs",
+      "documentation",
+      "manual"
+    ]
+  },
+  "check": {
+    "uk": [
+      "галочка",
+      "готово",
+      "підтвердити"
+    ],
+    "en": [
+      "check",
+      "tick",
+      "done",
+      "confirm"
+    ]
+  },
+  "close": {
+    "uk": [
+      "закрити",
+      "хрестик",
+      "скасувати"
+    ],
+    "en": [
+      "close",
+      "x",
+      "cancel",
+      "dismiss"
+    ]
+  },
+  "menu": {
+    "uk": [
+      "меню",
+      "гамбургер",
+      "список"
+    ],
+    "en": [
+      "menu",
+      "hamburger",
+      "navigation",
+      "list"
+    ]
+  },
+  "calendar": {
+    "uk": [
+      "календар",
+      "дата",
+      "розклад"
+    ],
+    "en": [
+      "calendar",
+      "date",
+      "schedule",
+      "event"
+    ]
+  },
+  "mail": {
+    "uk": [
+      "пошта",
+      "лист",
+      "конверт"
+    ],
+    "en": [
+      "mail",
+      "email",
+      "envelope",
+      "message"
+    ]
+  },
+  "info": {
+    "uk": [
+      "інформація",
+      "довідка"
+    ],
+    "en": [
+      "info",
+      "information",
+      "about",
+      "help"
+    ]
+  },
+  "refresh": {
+    "uk": [
+      "оновити",
+      "перезавантажити"
+    ],
+    "en": [
+      "refresh",
+      "reload",
+      "sync"
+    ]
+  },
+  "star": {
+    "uk": [
+      "зірка",
+      "обране"
+    ],
+    "en": [
+      "star",
+      "favorite"
+    ]
+  },
+  "heart": {
+    "uk": [
+      "серце",
+      "вподобати"
+    ],
+    "en": [
+      "heart",
+      "like",
+      "love"
+    ]
+  },
+  "more": {
+    "uk": [
+      "більше",
+      "три крапки"
+    ],
+    "en": [
+      "more",
+      "dots",
+      "ellipsis"
+    ]
+  },
+  "gift": {
+    "uk": [
+      "подарунок"
+    ],
+    "en": [
+      "gift",
+      "present"
+    ]
+  },
+  "help": {
+    "uk": [
+      "допомога",
+      "питання",
+      "довідка"
+    ],
+    "en": [
+      "help",
+      "question"
+    ]
+  },
+  "lightbulb": {
+    "uk": [
+      "ідея",
+      "лампочка"
+    ],
+    "en": [
+      "lightbulb",
+      "idea",
+      "tip"
+    ]
+  },
+  "hourglass": {
+    "uk": [
+      "пісочний годинник",
+      "очікування"
+    ],
+    "en": [
+      "hourglass",
+      "wait",
+      "timer",
+      "hourglass-timer",
+      "hourglass timer"
+    ]
+  },
+  "zoom-in": {
+    "uk": [
+      "збільшити"
+    ],
+    "en": [
+      "zoom in",
+      "magnify"
+    ]
+  },
+  "zoom-out": {
+    "uk": [
+      "зменшити"
+    ],
+    "en": [
+      "zoom out"
+    ]
+  },
+  "fullscreen": {
+    "uk": [
+      "повний екран"
+    ],
+    "en": [
+      "fullscreen",
+      "expand"
+    ]
+  },
+  "fullscreen-exit": {
+    "uk": [
+      "вийти з повного екрана"
+    ],
+    "en": [
+      "exit fullscreen"
+    ]
+  },
+  "minimize": {
+    "uk": [
+      "згорнути вікно",
+      "згорнути діагонально"
+    ],
+    "en": [
+      "minimize window",
+      "minimize",
+      "exit fullscreen"
+    ]
+  },
+  "maximize": {
+    "uk": [
+      "розгорнути вікно",
+      "розгорнути діагонально"
+    ],
+    "en": [
+      "maximize window",
+      "maximize",
+      "fullscreen"
+    ]
+  },
+  "circle-alert": {
+    "uk": [
+      "увага",
+      "попередження"
+    ],
+    "en": [
+      "circle alert warning",
+      "alert",
+      "warning"
+    ]
+  },
+  "circle-x": {
+    "uk": [
+      "помилка",
+      "збій системи",
+      "скасовано",
+      "промах кешу"
+    ],
+    "en": [
+      "circle x error close",
+      "downtime",
+      "error",
+      "cancel",
+      "close",
+      "cache miss"
+    ]
+  },
+  "circle-check": {
+    "uk": [
+      "успіх",
+      "доступність",
+      "закрита задача"
+    ],
+    "en": [
+      "circle check success done",
+      "uptime",
+      "status",
+      "issue closed"
+    ]
+  },
+  "slider": {
+    "uk": [
+      "повзунок"
+    ],
+    "en": [
+      "slider range"
+    ]
+  },
+  "toggle-on": {
+    "uk": [
+      "перемикач увімкнено"
+    ],
+    "en": [
+      "toggle on switch"
+    ]
+  },
+  "toggle-off": {
+    "uk": [
+      "перемикач вимкнено"
+    ],
+    "en": [
+      "toggle off switch"
+    ]
+  },
+  "tag": {
+    "uk": [
+      "тег",
+      "мітка"
+    ],
+    "en": [
+      "tag",
+      "label"
+    ]
+  },
+  "stats": {
+    "uk": [
+      "статистика",
+      "графік",
+      "лінійний графік"
+    ],
+    "en": [
+      "stats",
+      "chart",
+      "analytics",
+      "line chart"
+    ]
+  },
+  "crown": {
+    "uk": [
+      "корона",
+      "преміум"
+    ],
+    "en": [
+      "crown",
+      "premium",
+      "king",
+      "vip"
+    ]
+  },
+  "diamond": {
+    "uk": [
+      "діамант",
+      "кристал"
+    ],
+    "en": [
+      "diamond",
+      "gem"
+    ]
+  },
+  "bolt": {
+    "uk": [
+      "блискавка",
+      "швидко"
+    ],
+    "en": [
+      "bolt",
+      "lightning",
+      "fast"
+    ]
+  },
+  "rocket": {
+    "uk": [
+      "ракета",
+      "запуск"
+    ],
+    "en": [
+      "rocket",
+      "launch",
+      "boost"
+    ]
+  },
+  "flame": {
+    "uk": [
+      "вогонь",
+      "полум'я"
+    ],
+    "en": [
+      "flame",
+      "fire",
+      "hot"
+    ]
+  },
+  "bomb": {
+    "uk": [
+      "бомба",
+      "самознищення"
+    ],
+    "en": [
+      "bomb",
+      "self destruct"
+    ]
+  },
+  "timer": {
+    "uk": [
+      "таймер",
+      "секундомір"
+    ],
+    "en": [
+      "timer",
+      "stopwatch"
+    ]
+  },
+  "briefcase": {
+    "uk": [
+      "портфель",
+      "робота"
+    ],
+    "en": [
+      "briefcase",
+      "work",
+      "business"
+    ]
+  },
+  "drop": {
+    "uk": [
+      "крапля",
+      "розмиття"
+    ],
+    "en": [
+      "drop",
+      "blur",
+      "water"
+    ]
+  },
+  "bug": {
+    "uk": [
+      "баг",
+      "помилка"
+    ],
+    "en": [
+      "bug",
+      "report",
+      "error"
+    ]
+  },
+  "hand": {
+    "uk": [
+      "рука",
+      "піднята рука"
+    ],
+    "en": [
+      "hand",
+      "raise hand"
+    ]
+  },
+  "pointer": {
+    "uk": [
+      "курсор",
+      "вказівник"
+    ],
+    "en": [
+      "pointer",
+      "cursor"
+    ]
+  },
+  "grip": {
+    "uk": [
+      "перетягнути",
+      "ручка",
+      "ручка перетягування"
+    ],
+    "en": [
+      "grip",
+      "drag handle",
+      "reorder"
+    ]
+  },
+  "calendar-check": {
+    "uk": [
+      "календар готово"
+    ],
+    "en": [
+      "calendar check",
+      "done",
+      "date"
+    ]
+  },
+  "trending-up": {
+    "uk": [
+      "зростання"
+    ],
+    "en": [
+      "trending up",
+      "growth",
+      "chart"
+    ]
+  },
+  "trending-down": {
+    "uk": [
+      "спад"
+    ],
+    "en": [
+      "trending down",
+      "decline",
+      "chart"
+    ]
+  },
+  "pie-chart": {
+    "uk": [
+      "діаграма",
+      "кругова діаграма"
+    ],
+    "en": [
+      "pie chart",
+      "stats"
+    ]
+  },
+  "smartphone": {
+    "uk": [
+      "смартфон",
+      "телефон"
+    ],
+    "en": [
+      "smartphone",
+      "mobile",
+      "device"
+    ]
+  },
+  "laptop": {
+    "uk": [
+      "ноутбук"
+    ],
+    "en": [
+      "laptop",
+      "device"
+    ]
+  },
+  "monitor": {
+    "uk": [
+      "монітор"
+    ],
+    "en": [
+      "monitor",
+      "desktop",
+      "screen"
+    ]
+  },
+  "tune": {
+    "uk": [
+      "налаштування рівнів"
+    ],
+    "en": [
+      "tune",
+      "sliders",
+      "adjust"
+    ]
+  },
+  "curves": {
+    "uk": [
+      "криві"
+    ],
+    "en": [
+      "curves",
+      "photo editor",
+      "graph"
+    ]
+  },
+  "spoiler": {
+    "uk": [
+      "спойлер"
+    ],
+    "en": [
+      "spoiler",
+      "hidden text",
+      "blur"
+    ]
+  },
+  "gif": {
+    "uk": [
+      "гіф",
+      "анімація"
+    ],
+    "en": [
+      "gif",
+      "animation"
+    ]
+  },
+  "palette": {
+    "uk": [
+      "палітра",
+      "фарби",
+      "палітра кольорів"
+    ],
+    "en": [
+      "palette",
+      "color",
+      "paint"
+    ]
+  },
+  "ruler": {
+    "uk": [
+      "лінійка"
+    ],
+    "en": [
+      "ruler",
+      "measure"
+    ]
+  },
+  "magnet": {
+    "uk": [
+      "магніт"
+    ],
+    "en": [
+      "magnet"
+    ]
+  },
+  "cart": {
+    "uk": [
+      "кошик"
+    ],
+    "en": [
+      "cart",
+      "shop",
+      "buy"
+    ]
+  },
+  "building": {
+    "uk": [
+      "будівля"
+    ],
+    "en": [
+      "building",
+      "office",
+      "city"
+    ]
+  },
+  "sharpen": {
+    "uk": [
+      "різкість"
+    ],
+    "en": [
+      "sharpen",
+      "photo editor",
+      "triangle"
+    ]
+  },
+  "film": {
+    "uk": [
+      "плівка",
+      "кіно",
+      "кіноплівка"
+    ],
+    "en": [
+      "film",
+      "movie",
+      "video"
+    ]
+  },
+  "graduation-cap": {
+    "uk": [
+      "випускник",
+      "навчання"
+    ],
+    "en": [
+      "graduation cap",
+      "education",
+      "school"
+    ]
+  },
+  "book-open": {
+    "uk": [
+      "відкрита книга"
+    ],
+    "en": [
+      "book open",
+      "read",
+      "docs"
+    ]
+  },
+  "directions": {
+    "uk": [
+      "маршрут"
+    ],
+    "en": [
+      "directions",
+      "route",
+      "navigate"
+    ]
+  },
+  "hd": {
+    "uk": [
+      "висока якість"
+    ],
+    "en": [
+      "hd",
+      "quality",
+      "video"
+    ]
+  },
+  "screencast": {
+    "uk": [
+      "трансляція екрана"
+    ],
+    "en": [
+      "screencast",
+      "cast screen"
+    ]
+  },
+  "list": {
+    "uk": [
+      "список",
+      "списки"
+    ],
+    "en": [
+      "list",
+      "menu",
+      "items",
+      "маркований список",
+      "list bullets",
+      "unordered"
+    ]
+  },
+  "battery": {
+    "uk": [
+      "акумулятор",
+      "батарея"
+    ],
+    "en": [
+      "battery",
+      "power",
+      "charge"
+    ]
+  },
+  "plug": {
+    "uk": [
+      "вилка",
+      "живлення",
+      "вилка живлення"
+    ],
+    "en": [
+      "plug",
+      "power",
+      "connect"
+    ]
+  },
+  "printer": {
+    "uk": [
+      "принтер",
+      "друк"
+    ],
+    "en": [
+      "printer",
+      "print"
+    ]
+  },
+  "square-add": {
+    "uk": [
+      "додати"
+    ],
+    "en": [
+      "add square",
+      "plus"
+    ]
+  },
+  "square-check": {
+    "uk": [
+      "позначено"
+    ],
+    "en": [
+      "checkbox",
+      "checked"
+    ]
+  },
+  "square-close": {
+    "uk": [
+      "закрити"
+    ],
+    "en": [
+      "close square",
+      "remove"
+    ]
+  },
+  "square": {
+    "uk": [
+      "квадрат"
+    ],
+    "en": [
+      "square",
+      "shape"
+    ]
+  },
+  "hexagon": {
+    "uk": [
+      "шестикутник"
+    ],
+    "en": [
+      "hexagon",
+      "shape"
+    ]
+  },
+  "columns": {
+    "uk": [
+      "колонки"
+    ],
+    "en": [
+      "columns",
+      "layout",
+      "split"
+    ]
+  },
+  "rows": {
+    "uk": [
+      "рядки"
+    ],
+    "en": [
+      "rows",
+      "layout",
+      "split"
+    ]
+  },
+  "bar-chart": {
+    "uk": [
+      "стовпчики"
+    ],
+    "en": [
+      "bar chart",
+      "stats"
+    ]
+  },
+  "target": {
+    "uk": [
+      "ціль"
+    ],
+    "en": [
+      "target",
+      "goal"
+    ]
+  },
+  "crosshair": {
+    "uk": [
+      "приціл"
+    ],
+    "en": [
+      "crosshair",
+      "aim",
+      "locate"
+    ]
+  },
+  "infinity": {
+    "uk": [
+      "нескінченність"
+    ],
+    "en": [
+      "infinity",
+      "loop"
+    ]
+  },
+  "scan": {
+    "uk": [
+      "сканувати"
+    ],
+    "en": [
+      "scan",
+      "focus",
+      "frame"
+    ]
+  },
+  "mail-open": {
+    "uk": [
+      "відкритий лист"
+    ],
+    "en": [
+      "mail open",
+      "read"
+    ]
+  },
+  "hard-drive": {
+    "uk": [
+      "диск"
+    ],
+    "en": [
+      "hard drive",
+      "storage",
+      "disk"
+    ]
+  },
+  "sd-card": {
+    "uk": [
+      "карта пам'яті"
+    ],
+    "en": [
+      "sd card",
+      "storage"
+    ]
+  },
+  "sparkle": {
+    "uk": [
+      "іскра"
+    ],
+    "en": [
+      "sparkle",
+      "star",
+      "new"
+    ]
+  },
+  "stairs": {
+    "uk": [
+      "сходи"
+    ],
+    "en": [
+      "stairs",
+      "steps",
+      "level"
+    ]
+  },
+  "tv": {
+    "uk": [
+      "телевізор"
+    ],
+    "en": [
+      "tv",
+      "television",
+      "screen"
+    ]
+  },
+  "radio": {
+    "uk": [
+      "радіо"
+    ],
+    "en": [
+      "radio"
+    ]
+  },
+  "dice": {
+    "uk": [
+      "кубик",
+      "гра"
+    ],
+    "en": [
+      "dice",
+      "random",
+      "game"
+    ]
+  },
+  "disc": {
+    "uk": [
+      "диск",
+      "платівка",
+      "компакт-диск"
+    ],
+    "en": [
+      "disc",
+      "vinyl",
+      "cd"
+    ]
+  },
+  "award": {
+    "uk": [
+      "нагорода"
+    ],
+    "en": [
+      "award",
+      "medal",
+      "prize"
+    ]
+  },
+  "braces": {
+    "uk": [
+      "фігурні дужки"
+    ],
+    "en": [
+      "braces",
+      "code",
+      "json"
+    ]
+  },
+  "brackets": {
+    "uk": [
+      "дужки",
+      "квадратні дужки"
+    ],
+    "en": [
+      "brackets",
+      "code",
+      "array"
+    ]
+  },
+  "git-branch": {
+    "uk": [
+      "гілка"
+    ],
+    "en": [
+      "git branch",
+      "version"
+    ]
+  },
+  "gamepad": {
+    "uk": [
+      "геймпад"
+    ],
+    "en": [
+      "gamepad",
+      "game",
+      "controller"
+    ]
+  },
+  "mouse": {
+    "uk": [
+      "миша"
+    ],
+    "en": [
+      "mouse",
+      "pointer",
+      "computer"
+    ]
+  },
+  "speaker": {
+    "uk": [
+      "колонка",
+      "динамік"
+    ],
+    "en": [
+      "speaker",
+      "audio"
+    ]
+  },
+  "tablet": {
+    "uk": [
+      "планшет"
+    ],
+    "en": [
+      "tablet",
+      "device"
+    ]
+  },
+  "calendar-x": {
+    "uk": [
+      "скасувати подію"
+    ],
+    "en": [
+      "calendar x",
+      "cancel"
+    ]
+  },
+  "capsule": {
+    "uk": [
+      "капсула"
+    ],
+    "en": [
+      "capsule",
+      "pill shape"
+    ]
+  },
+  "cross": {
+    "uk": [
+      "хрест",
+      "медицина"
+    ],
+    "en": [
+      "cross",
+      "plus",
+      "medical"
+    ]
+  },
+  "octagon": {
+    "uk": [
+      "восьмикутник"
+    ],
+    "en": [
+      "octagon",
+      "stop",
+      "shape"
+    ]
+  },
+  "pentagon": {
+    "uk": [
+      "п'ятикутник"
+    ],
+    "en": [
+      "pentagon",
+      "shape"
+    ]
+  },
+  "loader": {
+    "uk": [
+      "завантаження"
+    ],
+    "en": [
+      "loader",
+      "spinner",
+      "loading"
+    ]
+  },
+  "chat-off": {
+    "uk": [
+      "чат вимкнено"
+    ],
+    "en": [
+      "chat off",
+      "no messages"
+    ]
+  },
+  "heart-off": {
+    "uk": [
+      "без серця"
+    ],
+    "en": [
+      "heart off",
+      "unlike"
+    ]
+  },
+  "star-off": {
+    "uk": [
+      "без зірки"
+    ],
+    "en": [
+      "star off",
+      "unfavorite"
+    ]
+  },
+  "barn": {
+    "uk": [
+      "комора",
+      "ферма"
+    ],
+    "en": [
+      "barn",
+      "farm"
+    ]
+  },
+  "bottle": {
+    "uk": [
+      "пляшка",
+      "вода"
+    ],
+    "en": [
+      "bottle",
+      "water"
+    ]
+  },
+  "bowl": {
+    "uk": [
+      "миска",
+      "суп",
+      "локшина"
+    ],
+    "en": [
+      "bowl",
+      "soup",
+      "noodles"
+    ]
+  },
+  "campfire": {
+    "uk": [
+      "вогнище",
+      "похід"
+    ],
+    "en": [
+      "campfire",
+      "bonfire"
+    ]
+  },
+  "candle": {
+    "uk": [
+      "свічка",
+      "свято"
+    ],
+    "en": [
+      "candle",
+      "birthday"
+    ]
+  },
+  "castle": {
+    "uk": [
+      "замок",
+      "фортеця"
+    ],
+    "en": [
+      "castle",
+      "fortress"
+    ]
+  },
+  "chef-hat": {
+    "uk": [
+      "шеф-кухар",
+      "кухня"
+    ],
+    "en": [
+      "chef hat",
+      "cooking"
+    ]
+  },
+  "church": {
+    "uk": [
+      "церква",
+      "храм"
+    ],
+    "en": [
+      "church",
+      "chapel"
+    ]
+  },
+  "city": {
+    "uk": [
+      "місто",
+      "хмарочоси"
+    ],
+    "en": [
+      "city",
+      "skyline"
+    ]
+  },
+  "cooking-pot": {
+    "uk": [
+      "каструля",
+      "готування"
+    ],
+    "en": [
+      "cooking pot",
+      "saucepan"
+    ]
+  },
+  "feather": {
+    "uk": [
+      "перо",
+      "пір'їна"
+    ],
+    "en": [
+      "feather",
+      "quill"
+    ]
+  },
+  "ferris-wheel": {
+    "uk": [
+      "колесо огляду",
+      "атракціон"
+    ],
+    "en": [
+      "ferris wheel",
+      "amusement park"
+    ]
+  },
+  "igloo": {
+    "uk": [
+      "іглу",
+      "сніг"
+    ],
+    "en": [
+      "igloo",
+      "snow house"
+    ]
+  },
+  "lifebuoy": {
+    "uk": [
+      "рятувальний круг",
+      "допомога"
+    ],
+    "en": [
+      "lifebuoy",
+      "life ring",
+      "support",
+      "life-buoy",
+      "life buoy"
+    ]
+  },
+  "mushroom": {
+    "uk": [
+      "гриб",
+      "ліс"
+    ],
+    "en": [
+      "mushroom",
+      "fungus"
+    ]
+  },
+  "planet": {
+    "uk": [
+      "планета",
+      "сатурн"
+    ],
+    "en": [
+      "planet",
+      "saturn"
+    ]
+  },
+  "potted-plant": {
+    "uk": [
+      "кімнатна рослина",
+      "горщик"
+    ],
+    "en": [
+      "houseplant",
+      "potted plant"
+    ]
+  },
+  "pyramid": {
+    "uk": [
+      "піраміда",
+      "єгипет"
+    ],
+    "en": [
+      "pyramid",
+      "egypt"
+    ]
+  },
+  "restaurant": {
+    "uk": [
+      "ресторан",
+      "виделка і ніж"
+    ],
+    "en": [
+      "restaurant",
+      "fork and knife"
+    ]
+  },
+  "sailboat": {
+    "uk": [
+      "яхта",
+      "вітрильник"
+    ],
+    "en": [
+      "sailboat",
+      "yacht"
+    ]
+  },
+  "skull": {
+    "uk": [
+      "череп",
+      "небезпека"
+    ],
+    "en": [
+      "skull",
+      "danger"
+    ]
+  },
+  "teapot": {
+    "uk": [
+      "чайник",
+      "чай"
+    ],
+    "en": [
+      "teapot",
+      "tea"
+    ]
+  },
+  "torii": {
+    "uk": [
+      "торії",
+      "японія"
+    ],
+    "en": [
+      "torii",
+      "japan"
+    ]
+  },
+  "tulip": {
+    "uk": [
+      "тюльпан",
+      "квітка"
+    ],
+    "en": [
+      "tulip",
+      "flower"
+    ]
+  },
+  "ufo": {
+    "uk": [
+      "нло",
+      "інопланетяни"
+    ],
+    "en": [
+      "ufo",
+      "flying saucer"
+    ]
+  },
+  "waves": {
+    "uk": [
+      "хвилі",
+      "море"
+    ],
+    "en": [
+      "waves",
+      "sea"
+    ]
+  },
+  "square-minus": {
+    "uk": [
+      "частковий вибір"
+    ],
+    "en": [
+      "indeterminate",
+      "minus box"
+    ]
+  },
+  "ellipse": {
+    "uk": [
+      "еліпс",
+      "овал"
+    ],
+    "en": [
+      "ellipse",
+      "oval"
+    ]
+  },
+  "parallelogram": {
+    "uk": [
+      "паралелограм",
+      "фігура"
+    ],
+    "en": [
+      "parallelogram",
+      "shape"
+    ]
+  },
+  "trapezoid": {
+    "uk": [
+      "трапеція",
+      "фігура"
+    ],
+    "en": [
+      "trapezoid",
+      "shape"
+    ]
+  },
+  "semicircle": {
+    "uk": [
+      "півколо",
+      "фігура"
+    ],
+    "en": [
+      "semicircle",
+      "half circle"
+    ]
+  },
+  "dashed-line": {
+    "uk": [
+      "пунктир",
+      "роздільник"
+    ],
+    "en": [
+      "dashed line",
+      "divider"
+    ]
+  },
+  "wavy-line": {
+    "uk": [
+      "хвиляста лінія",
+      "роздільник"
+    ],
+    "en": [
+      "wavy line",
+      "divider"
+    ]
+  },
+  "zigzag": {
+    "uk": [
+      "зигзаг",
+      "ламана лінія"
+    ],
+    "en": [
+      "zigzag",
+      "divider"
+    ]
+  },
+  "dots-vertical": {
+    "uk": [
+      "меню",
+      "три крапки"
+    ],
+    "en": [
+      "menu",
+      "kebab"
+    ]
+  },
+  "battery-low": {
+    "uk": [
+      "акумулятор",
+      "низький заряд"
+    ],
+    "en": [
+      "battery",
+      "low charge"
+    ]
+  },
+  "battery-full": {
+    "uk": [
+      "акумулятор",
+      "повний заряд"
+    ],
+    "en": [
+      "battery",
+      "full charge"
+    ]
+  },
+  "exclamation": {
+    "uk": [
+      "увага",
+      "оклик"
+    ],
+    "en": [
+      "attention",
+      "exclamation"
+    ]
+  },
+  "dashboard": {
+    "uk": [
+      "панель",
+      "розкладка"
+    ],
+    "en": [
+      "dashboard",
+      "layout"
+    ]
+  },
+  "window": {
+    "uk": [
+      "вікно",
+      "браузер"
+    ],
+    "en": [
+      "window",
+      "browser"
+    ]
+  },
+  "alarm-clock": {
+    "uk": [
+      "будильник",
+      "час"
+    ],
+    "en": [
+      "alarm clock",
+      "time"
+    ]
+  },
+  "calendar-days": {
+    "uk": [
+      "календар",
+      "дні"
+    ],
+    "en": [
+      "calendar",
+      "days"
+    ]
+  },
+  "calendar-range": {
+    "uk": [
+      "календар",
+      "період"
+    ],
+    "en": [
+      "calendar",
+      "date range"
+    ]
+  },
+  "dining-table": {
+    "uk": [
+      "стіл",
+      "обідній стіл"
+    ],
+    "en": [
+      "table",
+      "dining"
+    ]
+  },
+  "window-pane": {
+    "uk": [
+      "вікно",
+      "рама"
+    ],
+    "en": [
+      "window",
+      "frame"
+    ]
+  },
+  "hanger": {
+    "uk": [
+      "вішак",
+      "одяг"
+    ],
+    "en": [
+      "hanger",
+      "clothes"
+    ]
+  },
+  "ceiling-light": {
+    "uk": [
+      "люстра",
+      "світильник",
+      "стеля"
+    ],
+    "en": [
+      "ceiling light",
+      "chandelier"
+    ]
+  },
+  "cutlery": {
+    "uk": [
+      "виделка і ложка",
+      "столові прилади"
+    ],
+    "en": [
+      "cutlery",
+      "fork and spoon"
+    ]
+  },
+  "water-glass": {
+    "uk": [
+      "склянка",
+      "вода"
+    ],
+    "en": [
+      "glass",
+      "water"
+    ]
+  },
+  "broom": {
+    "uk": [
+      "мітла",
+      "прибирання"
+    ],
+    "en": [
+      "broom",
+      "cleaning"
+    ]
+  },
+  "bucket": {
+    "uk": [
+      "відро",
+      "прибирання"
+    ],
+    "en": [
+      "bucket",
+      "cleaning"
+    ]
+  },
+  "pump-bottle": {
+    "uk": [
+      "дозатор",
+      "мило"
+    ],
+    "en": [
+      "pump bottle",
+      "soap"
+    ]
+  },
+  "jar": {
+    "uk": [
+      "банка",
+      "слоїк"
+    ],
+    "en": [
+      "jar",
+      "container"
+    ]
+  },
+  "power-socket": {
+    "uk": [
+      "розетка",
+      "електрика"
+    ],
+    "en": [
+      "socket",
+      "outlet"
+    ]
+  },
+  "mitten": {
+    "uk": [
+      "рукавиця",
+      "зима"
+    ],
+    "en": [
+      "mitten",
+      "winter"
+    ]
+  },
+  "bell-curve": {
+    "uk": [
+      "нормальний розподіл",
+      "дзвін"
+    ],
+    "en": [
+      "bell curve",
+      "normal distribution"
+    ]
+  },
+  "graph-curve": {
+    "uk": [
+      "графік функції"
+    ],
+    "en": [
+      "function graph",
+      "plot"
+    ]
+  },
+  "cone": {
+    "uk": [
+      "конус"
+    ],
+    "en": [
+      "cone",
+      "shape"
+    ]
+  },
+  "heart-broken": {
+    "uk": [
+      "розбите серце"
+    ],
+    "en": [
+      "broken heart",
+      "heartbreak"
+    ]
+  },
+  "heart-pulse": {
+    "uk": [
+      "пульс",
+      "серцебиття"
+    ],
+    "en": [
+      "heartbeat",
+      "pulse"
+    ]
+  },
+  "comet": {
+    "uk": [
+      "комета"
+    ],
+    "en": [
+      "comet",
+      "meteor"
+    ]
+  },
+  "square-wave": {
+    "uk": [
+      "прямокутний сигнал"
+    ],
+    "en": [
+      "square wave",
+      "signal"
+    ]
+  },
+  "triangle-wave": {
+    "uk": [
+      "трикутний сигнал"
+    ],
+    "en": [
+      "triangle wave",
+      "signal"
+    ]
+  },
+  "celsius": {
+    "uk": [
+      "градуси цельсія",
+      "температура"
+    ],
+    "en": [
+      "celsius",
+      "temperature"
+    ]
+  },
+  "treemap": {
+    "uk": [
+      "деревоподібна діаграма"
+    ],
+    "en": [
+      "treemap",
+      "chart"
+    ]
+  },
+  "box-plot": {
+    "uk": [
+      "діаграма розмаху"
+    ],
+    "en": [
+      "box plot",
+      "statistics"
+    ]
+  },
+  "bubble-chart": {
+    "uk": [
+      "бульбашкова діаграма"
+    ],
+    "en": [
+      "bubble chart"
+    ]
+  },
+  "calendar-clock": {
+    "uk": [
+      "календар і час",
+      "розклад"
+    ],
+    "en": [
+      "calendar clock",
+      "schedule"
+    ]
+  },
+  "calendar-minus": {
+    "uk": [
+      "прибрати з календаря"
+    ],
+    "en": [
+      "calendar minus",
+      "remove date"
+    ]
+  },
+  "sleep": {
+    "uk": [
+      "сон",
+      "режим сну"
+    ],
+    "en": [
+      "sleep",
+      "zzz"
+    ]
+  },
+  "key-enter": {
+    "uk": [
+      "клавіша enter"
+    ],
+    "en": [
+      "enter key",
+      "return"
+    ]
+  },
+  "key-shift": {
+    "uk": [
+      "клавіша shift"
+    ],
+    "en": [
+      "shift key"
+    ]
+  },
+  "key-tab": {
+    "uk": [
+      "клавіша tab"
+    ],
+    "en": [
+      "tab key"
+    ]
+  },
+  "key-backspace": {
+    "uk": [
+      "клавіша backspace",
+      "видалити символ"
+    ],
+    "en": [
+      "backspace key",
+      "delete left"
+    ]
+  },
+  "key-control": {
+    "uk": [
+      "клавіша control"
+    ],
+    "en": [
+      "control key",
+      "ctrl"
+    ]
+  },
+  "key-option": {
+    "uk": [
+      "клавіша option"
+    ],
+    "en": [
+      "option key",
+      "alt"
+    ]
+  },
+  "key-space": {
+    "uk": [
+      "клавіша пробіл"
+    ],
+    "en": [
+      "space key",
+      "spacebar"
+    ]
+  },
+  "check-double": {
+    "uk": [
+      "двічі виконано",
+      "прочитано"
+    ],
+    "en": [
+      "double check",
+      "done"
+    ]
+  },
+  "alert-square": {
+    "uk": [
+      "попередження"
+    ],
+    "en": [
+      "alert square",
+      "warning"
+    ]
+  },
+  "info-square": {
+    "uk": [
+      "інформація"
+    ],
+    "en": [
+      "info square"
+    ]
+  },
+  "help-square": {
+    "uk": [
+      "допомога"
+    ],
+    "en": [
+      "help square",
+      "question"
+    ]
+  },
+  "alert-diamond": {
+    "uk": [
+      "увага"
+    ],
+    "en": [
+      "alert diamond",
+      "caution"
+    ]
+  },
+  "yin-yang": {
+    "uk": [
+      "інь-ян",
+      "баланс"
+    ],
+    "en": [
+      "yin yang",
+      "balance"
+    ]
+  },
+  "burst": {
+    "uk": [
+      "спалах",
+      "знижка"
+    ],
+    "en": [
+      "starburst",
+      "sale badge"
+    ]
+  },
+  "shapes": {
+    "uk": [
+      "фігури"
+    ],
+    "en": [
+      "shapes",
+      "geometry"
+    ]
+  },
+  "key-capslock": {
+    "uk": [
+      "клавіша caps lock"
+    ],
+    "en": [
+      "caps lock key"
+    ]
+  },
+  "key-delete-forward": {
+    "uk": [
+      "клавіша delete"
+    ],
+    "en": [
+      "delete key",
+      "forward delete"
+    ]
+  },
+  "ambulance": {
+    "uk": [
+      "швидка",
+      "медична допомога"
+    ],
+    "en": [
+      "ambulance",
+      "emergency"
+    ]
+  },
+  "hot-air-balloon": {
+    "uk": [
+      "повітряна куля"
+    ],
+    "en": [
+      "hot air balloon",
+      "balloon ride"
+    ]
+  },
+  "steering-wheel": {
+    "uk": [
+      "кермо"
+    ],
+    "en": [
+      "steering wheel",
+      "drive"
+    ]
+  },
+  "map-pin-plus": {
+    "uk": [
+      "додати мітку"
+    ],
+    "en": [
+      "add pin",
+      "add place"
+    ]
+  },
+  "map-pin-check": {
+    "uk": [
+      "мітка підтверджена"
+    ],
+    "en": [
+      "pin check",
+      "place confirmed"
+    ]
+  },
+  "map-pin-minus": {
+    "uk": [
+      "прибрати мітку"
+    ],
+    "en": [
+      "remove pin",
+      "pin minus"
+    ]
+  },
+  "map-pin-heart": {
+    "uk": [
+      "улюблене місце"
+    ],
+    "en": [
+      "favorite place",
+      "pin heart"
+    ]
+  },
+  "map-pin-x": {
+    "uk": [
+      "видалити мітку"
+    ],
+    "en": [
+      "delete pin",
+      "pin remove"
+    ]
+  },
+  "map-pin-drop": {
+    "uk": [
+      "поставити мітку"
+    ],
+    "en": [
+      "drop pin",
+      "place pin"
+    ]
+  },
+  "signpost": {
+    "uk": [
+      "вказівник",
+      "дороговказ"
+    ],
+    "en": [
+      "signpost",
+      "direction sign"
+    ]
+  },
+  "bridge": {
+    "uk": [
+      "міст"
+    ],
+    "en": [
+      "bridge",
+      "suspension bridge"
+    ]
+  },
+  "tunnel": {
+    "uk": [
+      "тунель"
+    ],
+    "en": [
+      "tunnel"
+    ]
+  },
+  "one-way": {
+    "uk": [
+      "односторонній рух"
+    ],
+    "en": [
+      "one way",
+      "road sign"
+    ]
+  },
+  "helipad": {
+    "uk": [
+      "гелікоптерний майданчик"
+    ],
+    "en": [
+      "helipad",
+      "heliport"
+    ]
+  },
+  "school": {
+    "uk": [
+      "школа"
+    ],
+    "en": [
+      "school"
+    ]
+  },
+  "factory": {
+    "uk": [
+      "завод",
+      "фабрика"
+    ],
+    "en": [
+      "factory",
+      "industry"
+    ]
+  },
+  "lighthouse": {
+    "uk": [
+      "маяк"
+    ],
+    "en": [
+      "lighthouse"
+    ]
+  },
+  "garage": {
+    "uk": [
+      "гараж"
+    ],
+    "en": [
+      "garage"
+    ]
+  },
+  "windmill": {
+    "uk": [
+      "вітряк"
+    ],
+    "en": [
+      "windmill"
+    ]
+  },
+  "storefront": {
+    "uk": [
+      "магазин",
+      "вітрина"
+    ],
+    "en": [
+      "storefront",
+      "store"
+    ]
+  },
+  "fence": {
+    "uk": [
+      "паркан"
+    ],
+    "en": [
+      "fence",
+      "pickets"
+    ]
+  },
+  "eiffel-tower": {
+    "uk": [
+      "ейфелева вежа",
+      "париж"
+    ],
+    "en": [
+      "eiffel tower",
+      "paris"
+    ]
+  },
+  "siren": {
+    "uk": [
+      "сирена",
+      "мигалка",
+      "тривога"
+    ],
+    "en": [
+      "siren",
+      "alarm light",
+      "alert"
+    ]
+  },
+  "blimp": {
+    "uk": [
+      "дирижабль"
+    ],
+    "en": [
+      "blimp",
+      "airship"
+    ]
+  },
+  "car-battery": {
+    "uk": [
+      "автомобільний акумулятор"
+    ],
+    "en": [
+      "car battery",
+      "accumulator"
+    ]
+  },
+  "sign-board": {
+    "uk": [
+      "табличка",
+      "вивіска"
+    ],
+    "en": [
+      "sign board",
+      "signboard"
+    ]
+  },
+  "restroom": {
+    "uk": [
+      "туалет"
+    ],
+    "en": [
+      "restroom",
+      "toilet"
+    ]
+  },
+  "mortar": {
+    "uk": [
+      "ступка",
+      "аптека"
+    ],
+    "en": [
+      "mortar and pestle",
+      "pharmacy"
+    ]
+  },
+  "barrel": {
+    "uk": [
+      "бочка",
+      "діжка"
+    ],
+    "en": [
+      "barrel",
+      "cask"
+    ]
+  },
+  "birdhouse": {
+    "uk": [
+      "шпаківня",
+      "пташиний будиночок"
+    ],
+    "en": [
+      "birdhouse",
+      "nest box"
+    ]
+  },
+  "bow-arrow": {
+    "uk": [
+      "лук",
+      "стрільба з лука"
+    ],
+    "en": [
+      "bow and arrow",
+      "archery"
+    ]
+  },
+  "bubble-tea": {
+    "uk": [
+      "бабл ті",
+      "напій"
+    ],
+    "en": [
+      "bubble tea",
+      "drink"
+    ]
+  },
+  "candy-cane": {
+    "uk": [
+      "льодяникова тростина",
+      "цукерка"
+    ],
+    "en": [
+      "candy cane",
+      "christmas"
+    ]
+  },
+  "chess-bishop": {
+    "uk": [
+      "слон",
+      "шахи"
+    ],
+    "en": [
+      "bishop",
+      "chess"
+    ]
+  },
+  "chess-king": {
+    "uk": [
+      "король",
+      "шахи"
+    ],
+    "en": [
+      "king",
+      "chess"
+    ]
+  },
+  "chess-knight": {
+    "uk": [
+      "кінь",
+      "шахи"
+    ],
+    "en": [
+      "knight",
+      "chess"
+    ]
+  },
+  "chess-queen": {
+    "uk": [
+      "ферзь",
+      "шахи"
+    ],
+    "en": [
+      "queen",
+      "chess"
+    ]
+  },
+  "crystal-ball": {
+    "uk": [
+      "кришталева куля",
+      "ворожіння"
+    ],
+    "en": [
+      "crystal ball",
+      "fortune"
+    ]
+  },
+  "fork": {
+    "uk": [
+      "виделка",
+      "столові прилади"
+    ],
+    "en": [
+      "fork",
+      "cutlery"
+    ]
+  },
+  "frying-pan": {
+    "uk": [
+      "сковорідка",
+      "кухня"
+    ],
+    "en": [
+      "frying pan",
+      "cooking"
+    ]
+  },
+  "oar": {
+    "uk": [
+      "весло",
+      "веслування"
+    ],
+    "en": [
+      "oar",
+      "rowing"
+    ]
+  },
+  "party-hat": {
+    "uk": [
+      "святковий ковпак",
+      "вечірка"
+    ],
+    "en": [
+      "party hat",
+      "birthday"
+    ]
+  },
+  "sewing-button": {
+    "uk": [
+      "ґудзик",
+      "шиття"
+    ],
+    "en": [
+      "sewing button",
+      "button"
+    ]
+  },
+  "spatula": {
+    "uk": [
+      "лопатка",
+      "кухня"
+    ],
+    "en": [
+      "spatula",
+      "kitchen"
+    ]
+  },
+  "takeaway-cup": {
+    "uk": [
+      "стакан з собою",
+      "кава"
+    ],
+    "en": [
+      "takeaway cup",
+      "coffee to go"
+    ]
+  },
+  "tea-cup": {
+    "uk": [
+      "чашка чаю",
+      "чай"
+    ],
+    "en": [
+      "tea cup",
+      "tea"
+    ]
+  },
+  "watering-can": {
+    "uk": [
+      "лійка",
+      "полив"
+    ],
+    "en": [
+      "watering can",
+      "gardening"
+    ]
+  },
+  "whisk": {
+    "uk": [
+      "вінчик",
+      "кухня"
+    ],
+    "en": [
+      "whisk",
+      "baking"
+    ]
+  },
+  "whistle": {
+    "uk": [
+      "свисток",
+      "спорт"
+    ],
+    "en": [
+      "whistle",
+      "referee"
+    ]
+  },
+  "panel-left": {
+    "uk": [
+      "ліва панель",
+      "сайдбар",
+      "панель ліворуч"
+    ],
+    "en": [
+      "panel left",
+      "sidebar",
+      "sidebar left"
+    ]
+  },
+  "panel-right": {
+    "uk": [
+      "права панель",
+      "панель праворуч"
+    ],
+    "en": [
+      "panel right",
+      "sidebar right"
+    ]
+  },
+  "panel-top": {
+    "uk": [
+      "верхня панель",
+      "панель зверху"
+    ],
+    "en": [
+      "panel top",
+      "header",
+      "sidebar top"
+    ]
+  },
+  "panel-bottom": {
+    "uk": [
+      "нижня панель",
+      "панель знизу"
+    ],
+    "en": [
+      "panel bottom",
+      "footer",
+      "sidebar bottom"
+    ]
+  },
+  "sidebar-collapse": {
+    "uk": [
+      "згорнути панель"
+    ],
+    "en": [
+      "sidebar collapse"
+    ]
+  },
+  "columns-2": {
+    "uk": [
+      "дві колонки"
+    ],
+    "en": [
+      "columns",
+      "two columns"
+    ]
+  },
+  "columns-3": {
+    "uk": [
+      "три колонки",
+      "подвійний сайдбар"
+    ],
+    "en": [
+      "three columns",
+      "dual sidebar"
+    ]
+  },
+  "rows-2": {
+    "uk": [
+      "два рядки"
+    ],
+    "en": [
+      "rows",
+      "two rows"
+    ]
+  },
+  "rows-3": {
+    "uk": [
+      "три рядки"
+    ],
+    "en": [
+      "three rows"
+    ]
+  },
+  "layout-masonry": {
+    "uk": [
+      "сітка плиток",
+      "масонрі"
+    ],
+    "en": [
+      "masonry",
+      "grid"
+    ]
+  },
+  "layout-split": {
+    "uk": [
+      "розділений екран"
+    ],
+    "en": [
+      "split view",
+      "layout"
+    ]
+  },
+  "window-maximize": {
+    "uk": [
+      "розгорнути вікно"
+    ],
+    "en": [
+      "maximize",
+      "window"
+    ]
+  },
+  "window-restore": {
+    "uk": [
+      "відновити вікно"
+    ],
+    "en": [
+      "restore window"
+    ]
+  },
+  "grip-horizontal": {
+    "uk": [
+      "горизонтальна ручка"
+    ],
+    "en": [
+      "grip horizontal"
+    ]
+  },
+  "focus-frame": {
+    "uk": [
+      "рамка фокусу"
+    ],
+    "en": [
+      "focus",
+      "frame"
+    ]
+  },
+  "zoom-reset": {
+    "uk": [
+      "скинути масштаб"
+    ],
+    "en": [
+      "zoom reset"
+    ]
+  },
+  "cursor-click": {
+    "uk": [
+      "клік курсора"
+    ],
+    "en": [
+      "cursor",
+      "click"
+    ]
+  },
+  "radio-checked": {
+    "uk": [
+      "радіокнопка вибрана",
+      "радіо-кнопка"
+    ],
+    "en": [
+      "radio checked",
+      "radio button"
+    ]
+  },
+  "checkbox-checked": {
+    "uk": [
+      "прапорець вибраний"
+    ],
+    "en": [
+      "checkbox checked"
+    ]
+  },
+  "checkbox-unchecked": {
+    "uk": [
+      "прапорець порожній"
+    ],
+    "en": [
+      "checkbox unchecked"
+    ]
+  },
+  "slider-horizontal": {
+    "uk": [
+      "повзунок"
+    ],
+    "en": [
+      "slider",
+      "range"
+    ]
+  },
+  "slider-vertical": {
+    "uk": [
+      "вертикальний повзунок"
+    ],
+    "en": [
+      "slider vertical"
+    ]
+  },
+  "stepper": {
+    "uk": [
+      "лічильник кроків"
+    ],
+    "en": [
+      "stepper",
+      "counter"
+    ]
+  },
+  "tabs-ui": {
+    "uk": [
+      "вкладки"
+    ],
+    "en": [
+      "tabs",
+      "browser tabs"
+    ]
+  },
+  "accordion": {
+    "uk": [
+      "акордеон",
+      "список"
+    ],
+    "en": [
+      "accordion",
+      "collapse"
+    ]
+  },
+  "breadcrumb": {
+    "uk": [
+      "хлібні крихти"
+    ],
+    "en": [
+      "breadcrumb",
+      "path"
+    ]
+  },
+  "pagination": {
+    "uk": [
+      "пагінація",
+      "сторінки"
+    ],
+    "en": [
+      "pagination",
+      "dots"
+    ]
+  },
+  "popover": {
+    "uk": [
+      "спливне вікно"
+    ],
+    "en": [
+      "popover",
+      "card"
+    ]
+  },
+  "modal-dialog": {
+    "uk": [
+      "модальне вікно"
+    ],
+    "en": [
+      "modal",
+      "dialog"
+    ]
+  },
+  "toast-alert": {
+    "uk": [
+      "сповіщення тост"
+    ],
+    "en": [
+      "toast",
+      "snackbar"
+    ]
+  },
+  "progress-bar": {
+    "uk": [
+      "індикатор прогресу"
+    ],
+    "en": [
+      "progress bar",
+      "loading"
+    ]
+  },
+  "skeleton-loader": {
+    "uk": [
+      "скелетон завантаження"
+    ],
+    "en": [
+      "skeleton",
+      "placeholder"
+    ]
+  },
+  "divider-horizontal": {
+    "uk": [
+      "розділювач"
+    ],
+    "en": [
+      "divider",
+      "separator"
+    ]
+  },
+  "divider-vertical": {
+    "uk": [
+      "вертикальний розділювач"
+    ],
+    "en": [
+      "divider vertical"
+    ]
+  },
+  "list-tree": {
+    "uk": [
+      "дерево списку"
+    ],
+    "en": [
+      "tree",
+      "hierarchy"
+    ]
+  },
+  "calendar-plus": {
+    "uk": [
+      "додати подію"
+    ],
+    "en": [
+      "calendar plus",
+      "calendar add",
+      "event"
+    ]
+  },
+  "filter-bars": {
+    "uk": [
+      "фільтр"
+    ],
+    "en": [
+      "filter",
+      "funnel"
+    ]
+  },
+  "pin-angled": {
+    "uk": [
+      "шпилька"
+    ],
+    "en": [
+      "pin"
+    ]
+  },
+  "edit-square": {
+    "uk": [
+      "редагувати"
+    ],
+    "en": [
+      "edit",
+      "compose"
+    ]
+  },
+  "window-minimize": {
+    "uk": [
+      "згорнути вікно"
+    ],
+    "en": [
+      "minimize window"
+    ]
+  },
+  "badge-info": {
+    "uk": [
+      "інформація"
+    ],
+    "en": [
+      "info",
+      "badge"
+    ]
+  },
+  "badge-plus": {
+    "uk": [
+      "додати у колі",
+      "нова точка"
+    ],
+    "en": [
+      "plus circle",
+      "add waypoint",
+      "compass-plus",
+      "compass plus"
+    ]
+  },
+  "badge-minus": {
+    "uk": [
+      "відняти у колі",
+      "не турбувати",
+      "зайнятий",
+      "в'їзд заборонено",
+      "цегла"
+    ],
+    "en": [
+      "minus circle",
+      "do not disturb",
+      "busy",
+      "no entry",
+      "do not enter"
+    ]
+  },
+  "tag-version": {
+    "uk": [
+      "тег версії"
+    ],
+    "en": [
+      "version",
+      "tag"
+    ]
+  },
+  "metrics-chart": {
+    "uk": [
+      "метрики"
+    ],
+    "en": [
+      "metrics",
+      "telemetry"
+    ]
+  },
+  "feature-flag": {
+    "uk": [
+      "фіча-флаг"
+    ],
+    "en": [
+      "feature flag",
+      "toggle"
+    ]
+  },
+  "heartbeat-line": {
+    "uk": [
+      "пульс системи"
+    ],
+    "en": [
+      "heartbeat",
+      "health"
+    ]
+  },
+  "table-grid": {
+    "uk": [
+      "таблиця"
+    ],
+    "en": [
+      "table",
+      "grid"
+    ]
+  },
+  "table-plus": {
+    "uk": [
+      "додати рядок"
+    ],
+    "en": [
+      "table plus"
+    ]
+  },
+  "kanban-board": {
+    "uk": [
+      "канбан дошка"
+    ],
+    "en": [
+      "kanban",
+      "board"
+    ]
+  },
+  "gantt-chart": {
+    "uk": [
+      "діаграма Ганта"
+    ],
+    "en": [
+      "gantt",
+      "timeline"
+    ]
+  },
+  "timeline-nodes": {
+    "uk": [
+      "хронологія"
+    ],
+    "en": [
+      "timeline",
+      "events"
+    ]
+  },
+  "funnel-chart": {
+    "uk": [
+      "воронка"
+    ],
+    "en": [
+      "funnel",
+      "chart"
+    ]
+  },
+  "sparkline": {
+    "uk": [
+      "спарклайн"
+    ],
+    "en": [
+      "sparkline",
+      "trend"
+    ]
+  },
+  "bar-stacked": {
+    "uk": [
+      "стовпчикова діаграма"
+    ],
+    "en": [
+      "bar chart"
+    ]
+  },
+  "dashboard-grid": {
+    "uk": [
+      "дашборд"
+    ],
+    "en": [
+      "dashboard",
+      "panels"
+    ]
+  },
+  "command-palette": {
+    "uk": [
+      "палітра команд"
+    ],
+    "en": [
+      "command palette"
+    ]
+  },
+  "shortcut-key": {
+    "uk": [
+      "гаряча клавіша"
+    ],
+    "en": [
+      "shortcut",
+      "key"
+    ]
+  },
+  "context-menu": {
+    "uk": [
+      "контекстне меню"
+    ],
+    "en": [
+      "context menu"
+    ]
+  },
+  "dropdown-list": {
+    "uk": [
+      "випадний список"
+    ],
+    "en": [
+      "dropdown",
+      "select"
+    ]
+  },
+  "multiselect": {
+    "uk": [
+      "множинний вибір"
+    ],
+    "en": [
+      "multiselect"
+    ]
+  },
+  "datepicker": {
+    "uk": [
+      "вибір дати"
+    ],
+    "en": [
+      "datepicker"
+    ]
+  },
+  "timepicker": {
+    "uk": [
+      "вибір часу"
+    ],
+    "en": [
+      "timepicker"
+    ]
+  },
+  "colorpicker": {
+    "uk": [
+      "піпетка кольору"
+    ],
+    "en": [
+      "colorpicker",
+      "eyedropper"
+    ]
+  },
+  "split-pane-h": {
+    "uk": [
+      "горизонтальний спліт"
+    ],
+    "en": [
+      "split pane"
+    ]
+  },
+  "split-pane-v": {
+    "uk": [
+      "вертикальний спліт"
+    ],
+    "en": [
+      "split vertical"
+    ]
+  },
+  "dock-left": {
+    "uk": [
+      "закріпити зліва"
+    ],
+    "en": [
+      "dock left"
+    ]
+  },
+  "dock-right": {
+    "uk": [
+      "закріпити справа"
+    ],
+    "en": [
+      "dock right"
+    ]
+  },
+  "dock-bottom": {
+    "uk": [
+      "закріпити знизу"
+    ],
+    "en": [
+      "dock bottom"
+    ]
+  },
+  "pin-tab": {
+    "uk": [
+      "закріпити вкладку"
+    ],
+    "en": [
+      "pin tab"
+    ]
+  },
+  "close-tab": {
+    "uk": [
+      "закрити вкладку"
+    ],
+    "en": [
+      "close tab"
+    ]
+  },
+  "new-tab": {
+    "uk": [
+      "нова вкладка"
+    ],
+    "en": [
+      "new tab"
+    ]
+  },
+  "fps-counter": {
+    "uk": [
+      "лічильник кадрів"
+    ],
+    "en": [
+      "fps",
+      "performance"
+    ]
+  },
+  "backoff-steps": {
+    "uk": [
+      "експоненційна пауза"
+    ],
+    "en": [
+      "backoff",
+      "retry"
+    ]
+  },
+  "timeout-sand": {
+    "uk": [
+      "таймаут"
+    ],
+    "en": [
+      "timeout",
+      "expire"
+    ]
+  },
+  "sla-badge": {
+    "uk": [
+      "рівень сервісу"
+    ],
+    "en": [
+      "sla",
+      "uptime"
+    ]
+  },
+  "roadmap-path": {
+    "uk": [
+      "дорожня карта"
+    ],
+    "en": [
+      "roadmap",
+      "plan"
+    ]
+  },
+  "issue-open": {
+    "uk": [
+      "відкрита задача"
+    ],
+    "en": [
+      "issue open"
+    ]
+  },
+  "semaphore": {
+    "uk": [
+      "семафор"
+    ],
+    "en": [
+      "semaphore",
+      "signal"
+    ]
+  },
+  "telemetry-eye": {
+    "uk": [
+      "телеметрія"
+    ],
+    "en": [
+      "telemetry",
+      "monitor"
+    ]
+  },
+  "utensils-fork": {
+    "uk": [
+      "їжа",
+      "прибори"
+    ],
+    "en": [
+      "utensils",
+      "food"
+    ]
+  },
+  "ticket-pass": {
+    "uk": [
+      "квиток"
+    ],
+    "en": [
+      "ticket",
+      "pass"
+    ]
+  },
+  "ev-charger": {
+    "uk": [
+      "електрозарядка"
+    ],
+    "en": [
+      "ev",
+      "charger"
+    ]
+  },
+  "wave-water": {
+    "uk": [
+      "хвиля"
+    ],
+    "en": [
+      "wave",
+      "water"
+    ]
+  },
+  "medal-award": {
+    "uk": [
+      "медаль"
+    ],
+    "en": [
+      "medal",
+      "award"
+    ]
+  },
+  "gavel-law": {
+    "uk": [
+      "молоток судді"
+    ],
+    "en": [
+      "gavel",
+      "law"
+    ]
+  },
+  "brush-paint": {
+    "uk": [
+      "пензель"
+    ],
+    "en": [
+      "brush",
+      "paint"
+    ]
+  },
+  "paint-bucket": {
+    "uk": [
+      "відро фарби"
+    ],
+    "en": [
+      "bucket",
+      "fill"
+    ]
+  },
+  "spray-can": {
+    "uk": [
+      "балончик"
+    ],
+    "en": [
+      "spray",
+      "paint"
+    ]
+  },
+  "stamp-seal": {
+    "uk": [
+      "печатка"
+    ],
+    "en": [
+      "stamp",
+      "approve"
+    ]
+  },
+  "swatch-palette": {
+    "uk": [
+      "палітра зразків"
+    ],
+    "en": [
+      "swatches",
+      "colors"
+    ]
+  },
+  "easel-canvas": {
+    "uk": [
+      "мольберт"
+    ],
+    "en": [
+      "easel",
+      "canvas"
+    ]
+  },
+  "grid-rule": {
+    "uk": [
+      "правило третин"
+    ],
+    "en": [
+      "rule of thirds"
+    ]
+  },
+  "lasso-select": {
+    "uk": [
+      "ласо виділення"
+    ],
+    "en": [
+      "lasso",
+      "select"
+    ]
+  },
+  "marquee-box": {
+    "uk": [
+      "рамка виділення"
+    ],
+    "en": [
+      "marquee",
+      "select"
+    ]
+  },
+  "shadow-drop": {
+    "uk": [
+      "тінь"
+    ],
+    "en": [
+      "shadow",
+      "drop"
+    ]
+  },
+  "blur-circle": {
+    "uk": [
+      "розмиття"
+    ],
+    "en": [
+      "blur",
+      "effect"
+    ]
+  },
+  "align-top": {
+    "uk": [
+      "вирівняти вгору"
+    ],
+    "en": [
+      "align top"
+    ]
+  },
+  "align-bottom": {
+    "uk": [
+      "вирівняти вниз"
+    ],
+    "en": [
+      "align bottom"
+    ]
+  },
+  "align-center-h": {
+    "uk": [
+      "центрувати горизонтально"
+    ],
+    "en": [
+      "align center"
+    ]
+  },
+  "align-center-v": {
+    "uk": [
+      "центрувати вертикально"
+    ],
+    "en": [
+      "align middle"
+    ]
+  },
+  "distribute-h": {
+    "uk": [
+      "розподілити горизонтально"
+    ],
+    "en": [
+      "distribute h"
+    ]
+  },
+  "distribute-v": {
+    "uk": [
+      "розподілити вертикально"
+    ],
+    "en": [
+      "distribute v"
+    ]
+  },
+  "scale-resize": {
+    "uk": [
+      "масштабування"
+    ],
+    "en": [
+      "resize",
+      "scale"
+    ]
+  },
+  "package-check": {
+    "uk": [
+      "посилка доставлена"
+    ],
+    "en": [
+      "package check"
+    ]
+  },
+  "route-path": {
+    "uk": [
+      "маршрут"
+    ],
+    "en": [
+      "route",
+      "path"
+    ]
+  },
+  "watch-smart": {
+    "uk": [
+      "смарт-годинник"
+    ],
+    "en": [
+      "smartwatch"
+    ]
+  },
+  "puzzle-piece": {
+    "uk": [
+      "пазл"
+    ],
+    "en": [
+      "puzzle",
+      "piece"
+    ]
+  },
+  "gradient-fill": {
+    "uk": [
+      "градієнт"
+    ],
+    "en": [
+      "gradient"
+    ]
+  },
+  "opacity-grid": {
+    "uk": [
+      "прозорість"
+    ],
+    "en": [
+      "opacity",
+      "alpha"
+    ]
+  },
+  "box-open": {
+    "uk": [
+      "відкрита коробка"
+    ],
+    "en": [
+      "open box"
+    ]
+  },
+  "clock-alert": {
+    "uk": [
+      "терміново"
+    ],
+    "en": [
+      "clock alert"
+    ]
+  },
+  "smartphone-shake": {
+    "uk": [
+      "вібрація"
+    ],
+    "en": [
+      "vibrate",
+      "phone"
+    ]
+  },
+  "tablet-pen": {
+    "uk": [
+      "планшет зі стилусом"
+    ],
+    "en": [
+      "tablet",
+      "stylus"
+    ]
+  },
+  "mouse-scroll": {
+    "uk": [
+      "коліщатко миші"
+    ],
+    "en": [
+      "mouse",
+      "scroll"
+    ]
+  },
+  "keyboard-hide": {
+    "uk": [
+      "сховати клавіатуру"
+    ],
+    "en": [
+      "keyboard hide"
+    ]
+  },
+  "flag-checkered": {
+    "uk": [
+      "фініш"
+    ],
+    "en": [
+      "finish",
+      "race"
+    ]
+  },
+  "heart-hand": {
+    "uk": [
+      "турбота"
+    ],
+    "en": [
+      "care",
+      "charity"
+    ]
+  },
+  "star-half": {
+    "uk": [
+      "половина зірки"
+    ],
+    "en": [
+      "star half"
+    ]
+  },
+  "trash-restore": {
+    "uk": [
+      "відновити з кошика"
+    ],
+    "en": [
+      "restore trash"
+    ]
+  },
+  "eye-plus": {
+    "uk": [
+      "показати деталі"
+    ],
+    "en": [
+      "eye plus"
+    ]
+  },
+  "layers-plus": {
+    "uk": [
+      "додати шар"
+    ],
+    "en": [
+      "add layer"
+    ]
+  },
+  "layers-minus": {
+    "uk": [
+      "видалити шар"
+    ],
+    "en": [
+      "remove layer"
+    ]
+  },
+  "grid-3x3": {
+    "uk": [
+      "сітка 3 на 3",
+      "теплова карта"
+    ],
+    "en": [
+      "grid 3x3",
+      "heatmap",
+      "heatmap-grid",
+      "heatmap grid"
+    ]
+  },
+  "panel-floating": {
+    "uk": [
+      "плаваюче вікно"
+    ],
+    "en": [
+      "floating panel"
+    ]
+  },
+  "sidebar-left-open": {
+    "uk": [
+      "відкрити сайдбар",
+      "розгорнути панель"
+    ],
+    "en": [
+      "open sidebar",
+      "sidebar expand",
+      "sidebar-expand"
+    ]
+  },
+  "sidebar-right-open": {
+    "uk": [
+      "правий сайдбар"
+    ],
+    "en": [
+      "right sidebar"
+    ]
+  },
+  "window-close": {
+    "uk": [
+      "закрити вікно"
+    ],
+    "en": [
+      "close window"
+    ]
+  },
+  "tab-plus": {
+    "uk": [
+      "нова вкладка плюс"
+    ],
+    "en": [
+      "add tab"
+    ]
+  },
+  "clock-history": {
+    "uk": [
+      "історія"
+    ],
+    "en": [
+      "history"
+    ]
+  },
+  "timer-reset": {
+    "uk": [
+      "скинути таймер"
+    ],
+    "en": [
+      "reset timer"
+    ]
+  },
+  "tag-plus": {
+    "uk": [
+      "додати тег"
+    ],
+    "en": [
+      "add tag"
+    ]
+  },
+  "tag-x": {
+    "uk": [
+      "видалити тег"
+    ],
+    "en": [
+      "remove tag"
+    ]
+  },
+  "capture": {
+    "uk": [
+      "захоплення",
+      "знімок",
+      "скріншот",
+      "область"
+    ],
+    "en": [
+      "capture",
+      "screenshot",
+      "crop",
+      "frame"
+    ]
+  },
+  "card-view": {
+    "uk": [
+      "картки",
+      "вигляд карток",
+      "список карток"
+    ],
+    "en": [
+      "card view",
+      "cards",
+      "list cards"
+    ]
+  }
 }

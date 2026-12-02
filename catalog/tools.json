@@ -1,0 +1,357 @@
+{
+  "calipers": {
+    "uk": [
+      "штангенциркуль",
+      "вимірювання"
+    ],
+    "en": [
+      "calipers",
+      "measurement"
+    ]
+  },
+  "screwdriver": {
+    "uk": [
+      "викрутка",
+      "гвинт"
+    ],
+    "en": [
+      "screwdriver",
+      "screw"
+    ]
+  },
+  "pliers": {
+    "uk": [
+      "плоскогубці",
+      "затискач"
+    ],
+    "en": [
+      "pliers",
+      "grip"
+    ]
+  },
+  "drill": {
+    "uk": [
+      "дриль",
+      "свердління"
+    ],
+    "en": [
+      "drill",
+      "power tool"
+    ]
+  },
+  "level": {
+    "uk": [
+      "рівень",
+      "будівництво"
+    ],
+    "en": [
+      "level",
+      "spirit level"
+    ]
+  },
+  "measuring-tape": {
+    "uk": [
+      "рулетка",
+      "вимірювання"
+    ],
+    "en": [
+      "measuring tape",
+      "tape measure"
+    ]
+  },
+  "soldering-iron": {
+    "uk": [
+      "паяльник",
+      "пайка"
+    ],
+    "en": [
+      "soldering iron",
+      "solder"
+    ]
+  },
+  "clamp": {
+    "uk": [
+      "струбцина",
+      "затискач"
+    ],
+    "en": [
+      "clamp",
+      "workholding"
+    ]
+  },
+  "trowel": {
+    "uk": [
+      "кельма",
+      "садова лопатка"
+    ],
+    "en": [
+      "trowel",
+      "hand tool"
+    ]
+  },
+  "vise": {
+    "uk": [
+      "лещата",
+      "тиски"
+    ],
+    "en": [
+      "vise",
+      "bench vice"
+    ]
+  },
+  "nut": {
+    "uk": [
+      "гайка",
+      "кріплення"
+    ],
+    "en": [
+      "nut",
+      "hardware",
+      "hex",
+      "nut-bolt",
+      "nut bolt"
+    ]
+  },
+  "paint-roller": {
+    "uk": [
+      "валик",
+      "фарбування"
+    ],
+    "en": [
+      "paint roller",
+      "painting"
+    ]
+  },
+  "shovel": {
+    "uk": [
+      "лопата",
+      "інструмент"
+    ],
+    "en": [
+      "shovel",
+      "tool"
+    ]
+  },
+  "set-square": {
+    "uk": [
+      "косинець",
+      "креслення"
+    ],
+    "en": [
+      "set square",
+      "drafting"
+    ]
+  },
+  "wrench": {
+    "uk": [
+      "ключ",
+      "інструмент",
+      "гайковий ключ"
+    ],
+    "en": [
+      "wrench",
+      "tool",
+      "fix"
+    ]
+  },
+  "hammer": {
+    "uk": [
+      "молоток"
+    ],
+    "en": [
+      "hammer",
+      "tool",
+      "build"
+    ]
+  },
+  "rake": {
+    "uk": [
+      "граблі",
+      "садівництво"
+    ],
+    "en": [
+      "rake",
+      "gardening"
+    ]
+  },
+  "anvil": {
+    "uk": [
+      "ковадло",
+      "ковальство"
+    ],
+    "en": [
+      "anvil",
+      "blacksmithing"
+    ]
+  },
+  "chainsaw": {
+    "uk": [
+      "бензопила",
+      "пиляння дерева"
+    ],
+    "en": [
+      "chainsaw",
+      "wood cutting"
+    ]
+  },
+  "hacksaw": {
+    "uk": [
+      "ножівка по металу",
+      "пилка"
+    ],
+    "en": [
+      "hacksaw",
+      "metal saw"
+    ]
+  },
+  "mallet": {
+    "uk": [
+      "киянка",
+      "деревяний молоток"
+    ],
+    "en": [
+      "mallet",
+      "wooden hammer"
+    ]
+  },
+  "pickaxe": {
+    "uk": [
+      "кирка",
+      "гірничий інструмент"
+    ],
+    "en": [
+      "pickaxe",
+      "mining tool"
+    ]
+  },
+  "hand-saw": {
+    "uk": [
+      "ручна пилка",
+      "пила"
+    ],
+    "en": [
+      "hand saw",
+      "wood saw"
+    ]
+  },
+  "socket-wrench": {
+    "uk": [
+      "торцевий ключ",
+      "гайковий інструмент"
+    ],
+    "en": [
+      "socket wrench",
+      "ratchet"
+    ]
+  },
+  "toolbox": {
+    "uk": [
+      "ящик для інструментів",
+      "інструменти"
+    ],
+    "en": [
+      "toolbox",
+      "tool case"
+    ]
+  },
+  "wheelbarrow": {
+    "uk": [
+      "тачка",
+      "садовий візок"
+    ],
+    "en": [
+      "wheelbarrow",
+      "garden cart"
+    ]
+  },
+  "welding-mask": {
+    "uk": [
+      "зварювальна маска",
+      "зварювання"
+    ],
+    "en": [
+      "welding mask",
+      "welding helmet"
+    ]
+  },
+  "chisel": {
+    "uk": [
+      "долото"
+    ],
+    "en": [
+      "chisel"
+    ]
+  },
+  "pipe-cutter": {
+    "uk": [
+      "труборіз"
+    ],
+    "en": [
+      "pipe cutter"
+    ]
+  },
+  "caulking-gun": {
+    "uk": [
+      "пістолет для герметика"
+    ],
+    "en": [
+      "caulking gun"
+    ]
+  },
+  "paint-scraper": {
+    "uk": [
+      "скребок для фарби"
+    ],
+    "en": [
+      "paint scraper"
+    ]
+  },
+  "bolt-cutter": {
+    "uk": [
+      "болторіз"
+    ],
+    "en": [
+      "bolt cutter"
+    ]
+  },
+  "wire-strippers": {
+    "uk": [
+      "кліщі для зняття ізоляції"
+    ],
+    "en": [
+      "wire strippers"
+    ]
+  },
+  "pruning-saw": {
+    "uk": [
+      "садова пилка"
+    ],
+    "en": [
+      "pruning saw"
+    ]
+  },
+  "sledgehammer": {
+    "uk": [
+      "кувалда"
+    ],
+    "en": [
+      "sledgehammer"
+    ]
+  },
+  "whetstone": {
+    "uk": [
+      "точильний камінь"
+    ],
+    "en": [
+      "whetstone"
+    ]
+  },
+  "hand-drill": {
+    "uk": [
+      "ручний дриль"
+    ],
+    "en": [
+      "hand drill"
+    ]
+  }
+}

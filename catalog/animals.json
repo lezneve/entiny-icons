@@ -1,0 +1,553 @@
+{
+  "ant": {
+    "uk": [
+      "мураха",
+      "комаха"
+    ],
+    "en": [
+      "ant",
+      "insect"
+    ]
+  },
+  "jellyfish": {
+    "uk": [
+      "медуза",
+      "морська тварина"
+    ],
+    "en": [
+      "jellyfish",
+      "marine animal"
+    ]
+  },
+  "lobster": {
+    "uk": [
+      "омар",
+      "морська тварина"
+    ],
+    "en": [
+      "lobster",
+      "crustacean"
+    ]
+  },
+  "mantis": {
+    "uk": [
+      "богомол",
+      "комаха"
+    ],
+    "en": [
+      "praying mantis",
+      "insect"
+    ]
+  },
+  "field-mouse": {
+    "uk": [
+      "польова миша",
+      "гризун"
+    ],
+    "en": [
+      "field mouse",
+      "rodent"
+    ]
+  },
+  "rhinoceros": {
+    "uk": [
+      "носоріг",
+      "тварина"
+    ],
+    "en": [
+      "rhinoceros",
+      "rhino"
+    ]
+  },
+  "seal": {
+    "uk": [
+      "тюлень",
+      "морська тварина"
+    ],
+    "en": [
+      "seal",
+      "marine mammal"
+    ]
+  },
+  "sloth": {
+    "uk": [
+      "лінивець",
+      "тварина"
+    ],
+    "en": [
+      "sloth",
+      "animal"
+    ]
+  },
+  "tiger": {
+    "uk": [
+      "тигр",
+      "тварина"
+    ],
+    "en": [
+      "tiger",
+      "animal"
+    ]
+  },
+  "wolf": {
+    "uk": [
+      "вовк",
+      "тварина"
+    ],
+    "en": [
+      "wolf",
+      "animal"
+    ]
+  },
+  "bat": {
+    "uk": [
+      "кажан",
+      "нічна тварина"
+    ],
+    "en": [
+      "bat",
+      "nocturnal animal"
+    ]
+  },
+  "crocodile": {
+    "uk": [
+      "крокодил",
+      "рептилія"
+    ],
+    "en": [
+      "crocodile",
+      "reptile"
+    ]
+  },
+  "flamingo": {
+    "uk": [
+      "фламінго",
+      "птах"
+    ],
+    "en": [
+      "flamingo",
+      "bird"
+    ]
+  },
+  "hedgehog": {
+    "uk": [
+      "їжак",
+      "тварина"
+    ],
+    "en": [
+      "hedgehog",
+      "animal"
+    ]
+  },
+  "parrot": {
+    "uk": [
+      "папуга",
+      "птах"
+    ],
+    "en": [
+      "parrot",
+      "bird"
+    ]
+  },
+  "peacock": {
+    "uk": [
+      "павич",
+      "птах"
+    ],
+    "en": [
+      "peacock",
+      "bird"
+    ]
+  },
+  "seahorse": {
+    "uk": [
+      "морський коник",
+      "морська тварина"
+    ],
+    "en": [
+      "seahorse",
+      "marine animal"
+    ]
+  },
+  "shark": {
+    "uk": [
+      "акула",
+      "морська тварина"
+    ],
+    "en": [
+      "shark",
+      "marine animal"
+    ]
+  },
+  "squirrel": {
+    "uk": [
+      "білка",
+      "гризун"
+    ],
+    "en": [
+      "squirrel",
+      "rodent"
+    ]
+  },
+  "raccoon": {
+    "uk": [
+      "єнот",
+      "тварина"
+    ],
+    "en": [
+      "raccoon",
+      "animal"
+    ]
+  },
+  "elephant": {
+    "uk": [
+      "слон",
+      "тварина"
+    ],
+    "en": [
+      "elephant",
+      "animal"
+    ]
+  },
+  "giraffe": {
+    "uk": [
+      "жирафа",
+      "тварина"
+    ],
+    "en": [
+      "giraffe",
+      "animal"
+    ]
+  },
+  "kangaroo": {
+    "uk": [
+      "кенгуру",
+      "тварина"
+    ],
+    "en": [
+      "kangaroo",
+      "animal"
+    ]
+  },
+  "koala": {
+    "uk": [
+      "коала",
+      "тварина"
+    ],
+    "en": [
+      "koala",
+      "animal"
+    ]
+  },
+  "lion": {
+    "uk": [
+      "лев",
+      "тварина"
+    ],
+    "en": [
+      "lion",
+      "animal"
+    ]
+  },
+  "octopus": {
+    "uk": [
+      "восьминіг",
+      "морська тварина"
+    ],
+    "en": [
+      "octopus",
+      "sea animal"
+    ]
+  },
+  "snail": {
+    "uk": [
+      "равлик",
+      "молюск"
+    ],
+    "en": [
+      "snail",
+      "mollusk"
+    ]
+  },
+  "snake": {
+    "uk": [
+      "змія",
+      "рептилія"
+    ],
+    "en": [
+      "snake",
+      "reptile"
+    ]
+  },
+  "zebra": {
+    "uk": [
+      "зебра",
+      "тварина"
+    ],
+    "en": [
+      "zebra",
+      "animal"
+    ]
+  },
+  "whale": {
+    "uk": [
+      "кит",
+      "морська тварина"
+    ],
+    "en": [
+      "whale",
+      "marine animal"
+    ]
+  },
+  "bear": {
+    "uk": [
+      "ведмідь",
+      "тварина"
+    ],
+    "en": [
+      "bear",
+      "teddy"
+    ]
+  },
+  "butterfly": {
+    "uk": [
+      "метелик",
+      "комаха"
+    ],
+    "en": [
+      "butterfly",
+      "insect"
+    ]
+  },
+  "bee": {
+    "uk": [
+      "бджола",
+      "комаха",
+      "мед"
+    ],
+    "en": [
+      "bee",
+      "insect",
+      "honey"
+    ]
+  },
+  "crab": {
+    "uk": [
+      "краб",
+      "морська тварина"
+    ],
+    "en": [
+      "crab",
+      "sea animal",
+      "crustacean"
+    ]
+  },
+  "cat": {
+    "uk": [
+      "кіт",
+      "кішка",
+      "тварина"
+    ],
+    "en": [
+      "cat",
+      "kitten",
+      "pet"
+    ]
+  },
+  "deer": {
+    "uk": [
+      "олень",
+      "роги",
+      "тварина"
+    ],
+    "en": [
+      "deer",
+      "antlers",
+      "animal"
+    ]
+  },
+  "dolphin": {
+    "uk": [
+      "дельфін",
+      "морська тварина"
+    ],
+    "en": [
+      "dolphin",
+      "sea animal",
+      "marine"
+    ]
+  },
+  "fish": {
+    "uk": [
+      "риба",
+      "риболовля"
+    ],
+    "en": [
+      "fish",
+      "fishing"
+    ]
+  },
+  "fox": {
+    "uk": [
+      "лисиця",
+      "тварина"
+    ],
+    "en": [
+      "fox",
+      "animal"
+    ]
+  },
+  "horse": {
+    "uk": [
+      "кінь",
+      "коняка",
+      "тварина"
+    ],
+    "en": [
+      "horse",
+      "equine",
+      "animal"
+    ]
+  },
+  "owl": {
+    "uk": [
+      "сова",
+      "птах"
+    ],
+    "en": [
+      "owl",
+      "bird"
+    ]
+  },
+  "paw": {
+    "uk": [
+      "лапа",
+      "тварини"
+    ],
+    "en": [
+      "paw",
+      "animals"
+    ]
+  },
+  "penguin": {
+    "uk": [
+      "пінгвін",
+      "птах"
+    ],
+    "en": [
+      "penguin",
+      "bird"
+    ]
+  },
+  "rabbit": {
+    "uk": [
+      "кролик",
+      "заєць"
+    ],
+    "en": [
+      "rabbit",
+      "bunny"
+    ]
+  },
+  "swan": {
+    "uk": [
+      "лебідь",
+      "птах"
+    ],
+    "en": [
+      "swan",
+      "bird"
+    ]
+  },
+  "turtle": {
+    "uk": [
+      "черепаха",
+      "панцир"
+    ],
+    "en": [
+      "turtle",
+      "tortoise",
+      "reptile"
+    ]
+  },
+  "badger": {
+    "uk": [
+      "борсук"
+    ],
+    "en": [
+      "badger"
+    ]
+  },
+  "camel": {
+    "uk": [
+      "верблюд"
+    ],
+    "en": [
+      "camel"
+    ]
+  },
+  "chameleon": {
+    "uk": [
+      "хамелеон"
+    ],
+    "en": [
+      "chameleon"
+    ]
+  },
+  "donkey": {
+    "uk": [
+      "осел"
+    ],
+    "en": [
+      "donkey"
+    ]
+  },
+  "eagle": {
+    "uk": [
+      "орел"
+    ],
+    "en": [
+      "eagle"
+    ]
+  },
+  "frog": {
+    "uk": [
+      "жаба"
+    ],
+    "en": [
+      "frog"
+    ]
+  },
+  "otter": {
+    "uk": [
+      "видра"
+    ],
+    "en": [
+      "otter"
+    ]
+  },
+  "moose": {
+    "uk": [
+      "лось"
+    ],
+    "en": [
+      "moose"
+    ]
+  },
+  "panda": {
+    "uk": [
+      "панда"
+    ],
+    "en": [
+      "panda"
+    ]
+  },
+  "woodpecker": {
+    "uk": [
+      "дятел"
+    ],
+    "en": [
+      "woodpecker"
+    ]
+  }
+}

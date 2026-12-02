@@ -1,0 +1,427 @@
+{
+  "cable-car": {
+    "uk": [
+      "канатна дорога",
+      "кабінка"
+    ],
+    "en": [
+      "cable car",
+      "gondola lift"
+    ]
+  },
+  "electric-car": {
+    "uk": [
+      "електромобіль",
+      "зарядка авто"
+    ],
+    "en": [
+      "electric car",
+      "ev"
+    ]
+  },
+  "fire-truck": {
+    "uk": [
+      "пожежна машина",
+      "пожежна служба"
+    ],
+    "en": [
+      "fire truck",
+      "fire engine"
+    ]
+  },
+  "forklift": {
+    "uk": [
+      "навантажувач",
+      "складський транспорт"
+    ],
+    "en": [
+      "forklift",
+      "warehouse vehicle"
+    ]
+  },
+  "motorcycle": {
+    "uk": [
+      "мотоцикл",
+      "мото"
+    ],
+    "en": [
+      "motorcycle",
+      "motorbike"
+    ]
+  },
+  "police-car": {
+    "uk": [
+      "поліцейська машина",
+      "поліція"
+    ],
+    "en": [
+      "police car",
+      "patrol car"
+    ]
+  },
+  "snowmobile": {
+    "uk": [
+      "снігохід",
+      "зимовий транспорт"
+    ],
+    "en": [
+      "snowmobile",
+      "winter vehicle"
+    ]
+  },
+  "monorail": {
+    "uk": [
+      "монорейка",
+      "монорейковий потяг"
+    ],
+    "en": [
+      "monorail",
+      "rail transit"
+    ]
+  },
+  "dump-truck": {
+    "uk": [
+      "самоскид",
+      "вантажівка"
+    ],
+    "en": [
+      "dump truck",
+      "tipper truck"
+    ]
+  },
+  "tow-truck": {
+    "uk": [
+      "евакуатор",
+      "техдопомога"
+    ],
+    "en": [
+      "tow truck",
+      "recovery vehicle"
+    ]
+  },
+  "airplane": {
+    "uk": [
+      "літак",
+      "режим польоту"
+    ],
+    "en": [
+      "airplane",
+      "flight"
+    ]
+  },
+  "airplane-landing": {
+    "uk": [
+      "посадка",
+      "приліт"
+    ],
+    "en": [
+      "landing",
+      "arrival"
+    ]
+  },
+  "airplane-off": {
+    "uk": [
+      "режим польоту вимкнено"
+    ],
+    "en": [
+      "airplane off",
+      "flight mode off"
+    ]
+  },
+  "airplane-takeoff": {
+    "uk": [
+      "зліт",
+      "виліт"
+    ],
+    "en": [
+      "takeoff",
+      "departure"
+    ]
+  },
+  "bicycle": {
+    "uk": [
+      "велосипед"
+    ],
+    "en": [
+      "bicycle",
+      "bike",
+      "travel"
+    ]
+  },
+  "bus": {
+    "uk": [
+      "автобус"
+    ],
+    "en": [
+      "bus",
+      "transport",
+      "travel",
+      "transit"
+    ]
+  },
+  "car": {
+    "uk": [
+      "авто",
+      "подорожі"
+    ],
+    "en": [
+      "car",
+      "travel"
+    ]
+  },
+  "car-front": {
+    "uk": [
+      "авто спереду",
+      "машина"
+    ],
+    "en": [
+      "car front",
+      "vehicle"
+    ]
+  },
+  "drone-quad": {
+    "uk": [
+      "дрон"
+    ],
+    "en": [
+      "drone",
+      "quadcopter"
+    ]
+  },
+  "fuel": {
+    "uk": [
+      "заправка"
+    ],
+    "en": [
+      "fuel",
+      "gas station",
+      "car"
+    ]
+  },
+  "helicopter": {
+    "uk": [
+      "вертоліт"
+    ],
+    "en": [
+      "helicopter",
+      "chopper"
+    ]
+  },
+  "parking": {
+    "uk": [
+      "паркінг",
+      "паркування"
+    ],
+    "en": [
+      "parking",
+      "car",
+      "p"
+    ]
+  },
+  "road": {
+    "uk": [
+      "дорога",
+      "шосе"
+    ],
+    "en": [
+      "road",
+      "highway"
+    ]
+  },
+  "road-barrier": {
+    "uk": [
+      "шлагбаум",
+      "огорожа дороги"
+    ],
+    "en": [
+      "road barrier",
+      "roadblock"
+    ]
+  },
+  "scooter": {
+    "uk": [
+      "самокат"
+    ],
+    "en": [
+      "scooter",
+      "kick scooter",
+      "travel"
+    ]
+  },
+  "ship": {
+    "uk": [
+      "корабель",
+      "пором"
+    ],
+    "en": [
+      "ship",
+      "ferry"
+    ]
+  },
+  "submarine": {
+    "uk": [
+      "підводний човен"
+    ],
+    "en": [
+      "submarine",
+      "sub"
+    ]
+  },
+  "subway": {
+    "uk": [
+      "метро"
+    ],
+    "en": [
+      "subway",
+      "metro"
+    ]
+  },
+  "taxi": {
+    "uk": [
+      "таксі",
+      "авто"
+    ],
+    "en": [
+      "taxi",
+      "cab"
+    ]
+  },
+  "tractor": {
+    "uk": [
+      "трактор",
+      "ферма"
+    ],
+    "en": [
+      "tractor",
+      "farm"
+    ]
+  },
+  "traffic-cone": {
+    "uk": [
+      "конус",
+      "дорожні роботи"
+    ],
+    "en": [
+      "traffic cone",
+      "road works"
+    ]
+  },
+  "traffic-light": {
+    "uk": [
+      "світлофор"
+    ],
+    "en": [
+      "traffic light"
+    ]
+  },
+  "train": {
+    "uk": [
+      "потяг"
+    ],
+    "en": [
+      "train",
+      "transport",
+      "travel",
+      "rail"
+    ]
+  },
+  "tram": {
+    "uk": [
+      "трамвай"
+    ],
+    "en": [
+      "tram",
+      "streetcar"
+    ]
+  },
+  "van": {
+    "uk": [
+      "фургон",
+      "мікроавтобус"
+    ],
+    "en": [
+      "van",
+      "minivan"
+    ]
+  },
+  "car-wheel": {
+    "uk": [
+      "автомобільне колесо"
+    ],
+    "en": [
+      "car wheel"
+    ]
+  },
+  "headlight-beam": {
+    "uk": [
+      "автомобільна фара"
+    ],
+    "en": [
+      "headlight beam"
+    ]
+  },
+  "rear-view-mirror": {
+    "uk": [
+      "дзеркало заднього виду"
+    ],
+    "en": [
+      "rear view mirror"
+    ]
+  },
+  "tire-pressure": {
+    "uk": [
+      "тиск у шинах"
+    ],
+    "en": [
+      "tire pressure"
+    ]
+  },
+  "car-seat": {
+    "uk": [
+      "автомобільне сидіння"
+    ],
+    "en": [
+      "car seat"
+    ]
+  },
+  "windshield-wiper": {
+    "uk": [
+      "склоочисник"
+    ],
+    "en": [
+      "windshield wiper"
+    ]
+  },
+  "gearshift": {
+    "uk": [
+      "важіль перемикання передач"
+    ],
+    "en": [
+      "gearshift"
+    ]
+  },
+  "parking-brake": {
+    "uk": [
+      "стоянкове гальмо"
+    ],
+    "en": [
+      "parking brake"
+    ]
+  },
+  "charging-cable-car": {
+    "uk": [
+      "кабель заряджання авто"
+    ],
+    "en": [
+      "car charging cable"
+    ]
+  },
+  "license-plate": {
+    "uk": [
+      "номерний знак"
+    ],
+    "en": [
+      "license plate"
+    ]
+  }
+}

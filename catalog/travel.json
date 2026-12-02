@@ -1,0 +1,382 @@
+{
+  "airport-gate": {
+    "uk": [
+      "вихід на посадку",
+      "аеропорт"
+    ],
+    "en": [
+      "airport gate",
+      "departure gate"
+    ]
+  },
+  "caravan": {
+    "uk": [
+      "житловий причіп",
+      "автодім"
+    ],
+    "en": [
+      "caravan",
+      "travel trailer"
+    ]
+  },
+  "campsite": {
+    "uk": [
+      "місце для кемпінгу",
+      "табір"
+    ],
+    "en": [
+      "campsite",
+      "campground"
+    ]
+  },
+  "hotel": {
+    "uk": [
+      "готель",
+      "подорож"
+    ],
+    "en": [
+      "hotel",
+      "accommodation"
+    ]
+  },
+  "kayak": {
+    "uk": [
+      "каяк",
+      "байдарка"
+    ],
+    "en": [
+      "kayak",
+      "paddle boat"
+    ]
+  },
+  "luggage-cart": {
+    "uk": [
+      "багажний візок",
+      "аеропорт"
+    ],
+    "en": [
+      "luggage cart",
+      "baggage trolley"
+    ]
+  },
+  "mountain-pass": {
+    "uk": [
+      "гірський перевал",
+      "маршрут"
+    ],
+    "en": [
+      "mountain pass",
+      "alpine route"
+    ]
+  },
+  "tourist-sign": {
+    "uk": [
+      "туристичний вказівник",
+      "напрямок"
+    ],
+    "en": [
+      "tourist sign",
+      "trail sign"
+    ]
+  },
+  "travel-lock": {
+    "uk": [
+      "замок для багажу",
+      "захист валізи"
+    ],
+    "en": [
+      "travel lock",
+      "luggage lock"
+    ]
+  },
+  "travel-mug": {
+    "uk": [
+      "дорожня чашка",
+      "термокружка"
+    ],
+    "en": [
+      "travel mug",
+      "thermos cup"
+    ]
+  },
+  "anchor": {
+    "uk": [
+      "якір"
+    ],
+    "en": [
+      "anchor",
+      "sea",
+      "travel",
+      "anchor-2",
+      "anchor 2"
+    ]
+  },
+  "backpack": {
+    "uk": [
+      "рюкзак",
+      "похід"
+    ],
+    "en": [
+      "backpack",
+      "hiking"
+    ]
+  },
+  "binoculars": {
+    "uk": [
+      "бінокль"
+    ],
+    "en": [
+      "binoculars",
+      "search"
+    ]
+  },
+  "boarding-pass": {
+    "uk": [
+      "посадковий талон",
+      "авіапереліт",
+      "реєстрація"
+    ],
+    "en": [
+      "boarding pass",
+      "flight ticket",
+      "air travel"
+    ]
+  },
+  "camping-lantern": {
+    "uk": [
+      "кемпінговий ліхтар",
+      "похід"
+    ],
+    "en": [
+      "camping lantern",
+      "camp light"
+    ]
+  },
+  "carabiner": {
+    "uk": [
+      "карабін",
+      "скелелазіння",
+      "туризм"
+    ],
+    "en": [
+      "carabiner",
+      "climbing",
+      "outdoor"
+    ]
+  },
+  "compass": {
+    "uk": [
+      "компас",
+      "навігація"
+    ],
+    "en": [
+      "compass",
+      "navigate",
+      "explore"
+    ]
+  },
+  "hiking-boot": {
+    "uk": [
+      "черевик для походів",
+      "трекінг"
+    ],
+    "en": [
+      "hiking boot",
+      "trekking",
+      "outdoor footwear"
+    ]
+  },
+  "luggage": {
+    "uk": [
+      "валіза",
+      "багаж"
+    ],
+    "en": [
+      "luggage",
+      "suitcase",
+      "travel"
+    ]
+  },
+  "luggage-scale": {
+    "uk": [
+      "багажні ваги",
+      "зважування валізи"
+    ],
+    "en": [
+      "luggage scale",
+      "suitcase weight",
+      "travel scale"
+    ]
+  },
+  "luggage-tag": {
+    "uk": [
+      "бирка багажу",
+      "ідентифікація валізи"
+    ],
+    "en": [
+      "luggage tag",
+      "baggage label"
+    ]
+  },
+  "map": {
+    "uk": [
+      "карта",
+      "мапа"
+    ],
+    "en": [
+      "map",
+      "navigation"
+    ]
+  },
+  "neck-pillow": {
+    "uk": [
+      "дорожня подушка",
+      "подушка для шиї"
+    ],
+    "en": [
+      "travel pillow",
+      "neck pillow"
+    ]
+  },
+  "parachute": {
+    "uk": [
+      "парашут"
+    ],
+    "en": [
+      "parachute",
+      "skydive"
+    ]
+  },
+  "passport": {
+    "uk": [
+      "паспорт",
+      "подорож"
+    ],
+    "en": [
+      "passport",
+      "travel"
+    ]
+  },
+  "sleeping-bag": {
+    "uk": [
+      "спальний мішок",
+      "кемпінг"
+    ],
+    "en": [
+      "sleeping bag",
+      "camping",
+      "outdoors"
+    ]
+  },
+  "tent": {
+    "uk": [
+      "намет"
+    ],
+    "en": [
+      "tent",
+      "camping",
+      "travel",
+      "camp"
+    ]
+  },
+  "travel-adapter": {
+    "uk": [
+      "дорожній адаптер",
+      "універсальний перехідник"
+    ],
+    "en": [
+      "travel adapter",
+      "universal plug adapter"
+    ]
+  },
+  "trekking-poles": {
+    "uk": [
+      "трекінгові палиці",
+      "палиці для походу"
+    ],
+    "en": [
+      "trekking poles",
+      "hiking poles"
+    ]
+  },
+  "cabin": {
+    "uk": [
+      "будиночок"
+    ],
+    "en": [
+      "cabin"
+    ]
+  },
+  "ferry": {
+    "uk": [
+      "пором"
+    ],
+    "en": [
+      "ferry"
+    ]
+  },
+  "hostel": {
+    "uk": [
+      "хостел"
+    ],
+    "en": [
+      "hostel"
+    ]
+  },
+  "luggage-lock": {
+    "uk": [
+      "валіза із замком"
+    ],
+    "en": [
+      "locked luggage"
+    ]
+  },
+  "passport-stamp": {
+    "uk": [
+      "паспортний штамп"
+    ],
+    "en": [
+      "passport stamp"
+    ]
+  },
+  "scenic-overlook": {
+    "uk": [
+      "оглядовий майданчик"
+    ],
+    "en": [
+      "scenic overlook"
+    ]
+  },
+  "trail-marker": {
+    "uk": [
+      "маршрутний вказівник"
+    ],
+    "en": [
+      "trail marker"
+    ]
+  },
+  "travel-journal": {
+    "uk": [
+      "дорожній щоденник"
+    ],
+    "en": [
+      "travel journal"
+    ]
+  },
+  "car-rental-key": {
+    "uk": [
+      "ключ від орендованого авто"
+    ],
+    "en": [
+      "car rental key"
+    ]
+  },
+  "travel-suitcase-tag": {
+    "uk": [
+      "валіза з багажною биркою"
+    ],
+    "en": [
+      "suitcase tag"
+    ]
+  }
+}

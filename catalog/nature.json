@@ -1,0 +1,419 @@
+{
+  "canyon": {
+    "uk": [
+      "каньйон",
+      "скелястий ландшафт"
+    ],
+    "en": [
+      "canyon",
+      "cavern landscape"
+    ]
+  },
+  "forest": {
+    "uk": [
+      "ліс",
+      "дерева"
+    ],
+    "en": [
+      "forest",
+      "woodland"
+    ]
+  },
+  "lake": {
+    "uk": [
+      "озеро",
+      "гори і вода"
+    ],
+    "en": [
+      "lake",
+      "mountain lake"
+    ]
+  },
+  "lotus": {
+    "uk": [
+      "лотос",
+      "водяна квітка"
+    ],
+    "en": [
+      "lotus",
+      "water lily"
+    ]
+  },
+  "pinecone": {
+    "uk": [
+      "шишка",
+      "хвойне дерево"
+    ],
+    "en": [
+      "pine cone",
+      "conifer"
+    ]
+  },
+  "river": {
+    "uk": [
+      "річка",
+      "течія"
+    ],
+    "en": [
+      "river",
+      "stream"
+    ]
+  },
+  "root": {
+    "uk": [
+      "корінь",
+      "коріння дерева"
+    ],
+    "en": [
+      "root",
+      "tree roots"
+    ]
+  },
+  "tidepool": {
+    "uk": [
+      "прибережна калюжа",
+      "припливна зона"
+    ],
+    "en": [
+      "tide pool",
+      "rock pool"
+    ]
+  },
+  "wildflower": {
+    "uk": [
+      "польова квітка",
+      "дика квітка"
+    ],
+    "en": [
+      "wildflower",
+      "meadow flower"
+    ]
+  },
+  "cattail": {
+    "uk": [
+      "рогіз",
+      "очерет"
+    ],
+    "en": [
+      "cattail",
+      "bulrush"
+    ]
+  },
+  "acorn": {
+    "uk": [
+      "жолудь",
+      "дуб"
+    ],
+    "en": [
+      "acorn",
+      "oak"
+    ]
+  },
+  "bamboo": {
+    "uk": [
+      "бамбук",
+      "стебло",
+      "тропіки"
+    ],
+    "en": [
+      "bamboo",
+      "stalk",
+      "tropical"
+    ]
+  },
+  "bonsai": {
+    "uk": [
+      "бонсай",
+      "карликове дерево",
+      "рослина"
+    ],
+    "en": [
+      "bonsai",
+      "miniature tree",
+      "plant"
+    ]
+  },
+  "cactus": {
+    "uk": [
+      "кактус",
+      "пустеля"
+    ],
+    "en": [
+      "cactus",
+      "desert"
+    ]
+  },
+  "cave": {
+    "uk": [
+      "печера",
+      "грот",
+      "скеля"
+    ],
+    "en": [
+      "cave",
+      "cavern",
+      "grotto"
+    ]
+  },
+  "coral": {
+    "uk": [
+      "корал",
+      "кораловий риф",
+      "морська природа"
+    ],
+    "en": [
+      "coral",
+      "reef",
+      "marine nature"
+    ]
+  },
+  "fern": {
+    "uk": [
+      "папороть",
+      "листя"
+    ],
+    "en": [
+      "fern",
+      "frond",
+      "plant"
+    ]
+  },
+  "flower": {
+    "uk": [
+      "квітка",
+      "рослина"
+    ],
+    "en": [
+      "flower",
+      "bloom"
+    ]
+  },
+  "flower-bloom": {
+    "uk": [
+      "квітка"
+    ],
+    "en": [
+      "flower",
+      "bloom"
+    ]
+  },
+  "glacier": {
+    "uk": [
+      "льодовик",
+      "крига",
+      "лід"
+    ],
+    "en": [
+      "glacier",
+      "ice field",
+      "ice"
+    ]
+  },
+  "ivy": {
+    "uk": [
+      "плющ",
+      "витка рослина"
+    ],
+    "en": [
+      "ivy",
+      "climbing plant",
+      "vine"
+    ]
+  },
+  "leaf": {
+    "uk": [
+      "листок",
+      "природа"
+    ],
+    "en": [
+      "leaf",
+      "nature",
+      "emoji"
+    ]
+  },
+  "mangrove": {
+    "uk": [
+      "мангрове дерево",
+      "корені",
+      "узбережжя"
+    ],
+    "en": [
+      "mangrove",
+      "prop roots",
+      "coastal tree"
+    ]
+  },
+  "mountain": {
+    "uk": [
+      "гори"
+    ],
+    "en": [
+      "mountain",
+      "travel",
+      "emoji"
+    ]
+  },
+  "palm-tree": {
+    "uk": [
+      "пальма",
+      "тропіки"
+    ],
+    "en": [
+      "palm tree",
+      "tropical"
+    ]
+  },
+  "pine": {
+    "uk": [
+      "ялина",
+      "ялинка",
+      "ліс"
+    ],
+    "en": [
+      "pine",
+      "fir tree",
+      "christmas tree"
+    ]
+  },
+  "shell": {
+    "uk": [
+      "мушля",
+      "пляж"
+    ],
+    "en": [
+      "shell",
+      "seashell"
+    ]
+  },
+  "seaweed": {
+    "uk": [
+      "водорості",
+      "морська рослина"
+    ],
+    "en": [
+      "seaweed",
+      "kelp",
+      "marine plant"
+    ]
+  },
+  "sprout": {
+    "uk": [
+      "росток"
+    ],
+    "en": [
+      "sprout",
+      "plant",
+      "grow"
+    ]
+  },
+  "tree": {
+    "uk": [
+      "дерево"
+    ],
+    "en": [
+      "tree",
+      "nature"
+    ]
+  },
+  "volcano": {
+    "uk": [
+      "вулкан",
+      "виверження"
+    ],
+    "en": [
+      "volcano",
+      "eruption"
+    ]
+  },
+  "waterfall": {
+    "uk": [
+      "водоспад",
+      "потік води"
+    ],
+    "en": [
+      "waterfall",
+      "cascade",
+      "water"
+    ]
+  },
+  "ginkgo-leaf": {
+    "uk": [
+      "лист гінкго"
+    ],
+    "en": [
+      "ginkgo leaf"
+    ]
+  },
+  "maple-leaf": {
+    "uk": [
+      "кленовий листок"
+    ],
+    "en": [
+      "maple leaf"
+    ]
+  },
+  "willow-tree": {
+    "uk": [
+      "верба"
+    ],
+    "en": [
+      "willow tree"
+    ]
+  },
+  "cypress-tree": {
+    "uk": [
+      "кипарис"
+    ],
+    "en": [
+      "cypress tree"
+    ]
+  },
+  "lily-pad": {
+    "uk": [
+      "лист латаття"
+    ],
+    "en": [
+      "lily pad"
+    ]
+  },
+  "moss-rock": {
+    "uk": [
+      "мох на камені"
+    ],
+    "en": [
+      "mossy rock"
+    ]
+  },
+  "driftwood": {
+    "uk": [
+      "корч"
+    ],
+    "en": [
+      "driftwood"
+    ]
+  },
+  "algae": {
+    "uk": [
+      "водорості"
+    ],
+    "en": [
+      "algae"
+    ]
+  },
+  "pine-forest": {
+    "uk": [
+      "сосновий ліс"
+    ],
+    "en": [
+      "pine forest"
+    ]
+  },
+  "clover": {
+    "uk": [
+      "конюшина"
+    ],
+    "en": [
+      "clover"
+    ]
+  }
+}
