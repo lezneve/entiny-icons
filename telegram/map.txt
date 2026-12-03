@@ -250,7 +250,7 @@ list_unmute volume 2.14 2.143 19.714 19.714
 list_warning_sign warning 1.416 1.512 21.167 21.167
 live_stream broadcast
 media_button_erase eraser
-media_button_restore undo-arrow
+media_button_restore rotate-left
 media_crop crop
 media_download download
 media_draw pen
@@ -350,7 +350,7 @@ menu_quote_delete message-quote
 menu_quote_specific quote
 menu_random shuffle
 menu_reaction_delete_24 trash
-menu_refund undo-arrow
+menu_refund rotate-left
 menu_reply reply
 menu_rewrite edit
 menu_select_quote select-all
@@ -654,7 +654,7 @@ msg_photo_blur drop
 msg_photo_cropfix crop
 msg_photo_curve curves
 msg_photo_flip flip-horizontal
-msg_photo_rotate rotate-cw
+msg_photo_rotate rotate-right
 msg_photo_settings settings
 msg_photo_sticker sticker
 msg_photo_switch2 swap-horizontal
